@@ -1,8 +1,208 @@
 {
-  "generated_at_utc": "2026-12-01T15:22:27.797633Z",
+  "generated_at_utc": "2026-12-02T21:00:40.361288Z",
   "search_query": "(\"large language model\" OR LLM OR RAG) AND (biostatistics OR medical OR clinical)",
   "count": 15,
   "papers": [
+    {
+      "title": "AutoCon: A Multi-Agent System for Autonomous Clinical Model Post-Training",
+      "authors": [
+        "Akshat Choube",
+        "Mohsen Sharifi Renani",
+        "Meysam Ghaffari",
+        "Junda Wang",
+        "Varun Mishra",
+        "Carlos Morato"
+      ],
+      "abstract": "Autonomous post-training has the potential to reduce the manual effort required to adapt foundation models to specialized clinical tasks, but it must operate under practical deployment constraints common in healthcare, including restricted internet access, reliance on open-source tooling, fixed computational budgets, and the need for reproducible experimentation. We present AutoCon, a multi-agent framework for autonomous post-training that separates experiment proposal, budget admission, execution, and diagnosis while preserving the ability to implement open-ended methods. Within this constrained setting, we compare three autonomy regimes under a common five-hour wall-clock budget: an unconstrained coding-agent baseline, literature-open AutoCon-OE, and template-based AutoCon-T. We evaluate a Sparse-EHR mixture-of-experts model for longitudinal ICD-code prediction on MIMIC-IV, running for each target metric (macro $F_1$, precision, and recall). AutoCon-T achieves the highest mean result across all three metrics. The baseline fails to produce a score for 48% of initiated experiments, compared with 9% for AutoCon-OE and 0% for AutoCon-T. AutoCon-T and AutoCon-OE also consume approximately $72\\times$ and $11\\times$ fewer LLM tokens than the baseline, respectively. Our findings suggest that, in this clinical post-training task, structured orchestration improved operational reliability and resource efficiency relative to a fully autonomous coding-agent baseline. Within the controlled workflow, template access encouraged exploitation of working methods, whereas literature access encouraged broader exploration.",
+      "pdf_url": "https://arxiv.org/pdf/2612.02354v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.02354v1",
+      "published": "2026-12-01T18:12:05Z",
+      "updated": "2026-12-01T18:12:05Z",
+      "categories": [
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "SynPath-MAS: Multi-Agent Generation of Patient-Specific Clinical Pathways After Emergency Department Admission",
+      "authors": [
+        "Jingyao Cai",
+        "Bao Huarui",
+        "William Poulett",
+        "Jonathan Pearson",
+        "Xiaowan Li",
+        "Xiaosong Yang"
+      ],
+      "abstract": "Care after emergency department (ED) assessment can involve multiple clinical services, interdependent activities and alternative management routes. Generating structured pathways could support the exploration of complex care scenarios and provide synthetic examples of possible care processes. We present the SynPath multi-agent system (SynPath-MAS), which generates patient-specific clinical pathways from information available after ED assessment. A registry based on the National Health Service (NHS) Treatment Function Code (TFC) framework links clinical needs to relevant services. Clinical Agents generate specialist activities that undergo multidisciplinary review, revision and integration. The pathways specify service responsibilities, clinical dependencies, sequential and parallel activities, and alternative or contingency routes supported by the case. Clinician and large language model (LLM) evaluations indicated favourable overall pathway quality on clinician-reviewed synthetic ED cases. These findings support the feasibility of structured pathway generation within the evaluated setting. The framework could support clinical scenario exploration, while its outputs could provide synthetic pathway data for demonstrating and comparing care options. With further validation and adaptation for patients, these outputs may also support clearer communication about anticipated care.",
+      "pdf_url": "https://arxiv.org/pdf/2612.01897v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.01897v1",
+      "published": "2026-12-01T14:24:24Z",
+      "updated": "2026-12-01T14:24:24Z",
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    {
+      "title": "Silent Blending in Cross-Paradigm Health Agents: Paradigm-Aware Retrieval for Disclosing Disagreement Across Allopathic, Ayurvedic and Fitness Knowledge",
+      "authors": [
+        "Harshul Jain",
+        "Parv Khatri",
+        "Tanya Sah",
+        "Mohammed Abraar",
+        "Sreedath Panat"
+      ],
+      "abstract": "Health questions often span allopathic medicine, Ayurveda and fitness advice. An agent that retrieves from all three can merge their disagreeing positions into one confident answer without saying so; we call this silent blending. We test whether tracking each passage's paradigm helps disclose it. We build a 710-chunk provenance-tagged corpus and a frozen 315-question test set (87 with disagreeing paradigms); an LLM judge detects disagreement and a selective policy discloses it. Against generic RAG with the same six-chunk budget, paradigm-aware retrieval raises conflict F1 from 45.8 to 51.7, lowers silent blending from 62.1% to 57.5% and false disclosure from 10.5% to 8.3%, and raises paradigm F1 from 86.8 to 88.7, but no difference is significant (exact McNemar p = 0.52). The configuration was chosen after a gated variant tied generic RAG, and an AI workflow wrote the questions and labels. In a blind check of 50 judge inputs by two annotators (Cohen's kappa = 0.56 between them), the judge agrees with their consensus only weakly (kappa = 0.30), mostly by calling differences in evidence strength disagreements. Gold evidence is lost earlier too: retrieval finds it for 111 of 175 needed paradigm slots, and showing the judge one chunk per paradigm leaves 67.",
+      "pdf_url": "https://arxiv.org/pdf/2612.01547v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.01547v1",
+      "published": "2026-12-01T11:12:18Z",
+      "updated": "2026-12-01T11:12:18Z",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    {
+      "title": "ClassTell: Universal Text-Promptable Finding Classification in 3D Medical Images",
+      "authors": [
+        "Moritz Langenberg",
+        "Raphael Stock",
+        "Jonathan Suprijadi",
+        "Yannick Kirchhoff",
+        "Maximilian Rokuss",
+        "Tassilo Wald",
+        "Benjamin Hamm",
+        "David Zimmerer",
+        "Aditya Rastogi",
+        "Kai Schlamp",
+        "Philipp Vollmuth",
+        "Fabian Isensee",
+        "Constantin Ulrich Harsy",
+        "Klaus H. Maier-Hein"
+      ],
+      "abstract": "A radiologist reads a 3D scan at full resolution and chooses, for each finding, where to look: the kidney for a small cyst, the whole spleen to judge whether it is enlarged. Yet models that recognise many findings read all of them from the same views, fixed in advance: usually either the whole scan shrunk to a fixed grid, which loses fine detail, or a fixed list of organ crops. We introduce ClassTell, a universal text-promptable classifier for 3D medical images that reads each finding in its own window. Given a free-text finding such as \"steatosis\", it segments the structure where the finding would be seen (\"liver\"), named by an LLM or by the user, and scores the finding in a window around its own mask at native resolution. Trained only on public data, 65k annotated CT and MR images for segmentation and 38k report-CT pairs for classification, ClassTell sets a new state of the art in mean macro AUROC over five public test sets and an external cohort from University Hospital Bonn: its 82.4 exceeds the 77.4 of the strongest baseline, which trains mostly on private data. In our ablations, letting the encoder see a window around the structure instead of only its mask adds 3.2 points, while letting it see the whole scan shrunk to a fixed grid instead adds nothing; segmentation pre-training adds 7.7. Segmentation thus helps twice: it places the view and makes the features diagnostic. Code is available at: https://github.com/MIC-DKFZ/ClassTell",
+      "pdf_url": "https://arxiv.org/pdf/2612.01524v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.01524v1",
+      "published": "2026-12-01T10:58:52Z",
+      "updated": "2026-12-01T10:58:52Z",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "SPIRE: Spatially-grounded Progressive Injection with Reciprocal Exchange for Medical Reasoning Segmentation",
+      "authors": [
+        "Xinting Zhang",
+        "Jiayuan Xie",
+        "Yangyang Xu",
+        "Jun Yu"
+      ],
+      "abstract": "Medical reasoning segmentation aims to generate precise target masks and spatially consistent positional explanations from natural-language queries. However, existing approaches often lack progressively refined spatial guidance for accurate target localization and delineation, while effective guidance injection remains challenging due to the insufficient correspondence between spatial maps and their associated semantic conditions. Moreover, limited or unidirectional vision-language interaction prevents intermediate segmentation evidence from informing shared representations for mask and text generation. To address these limitations, we propose SPIRE, a unified framework that couples a multimodal large language model with diffusion-based mask generation through three complementary modules. Multi-Granularity Spatial Reasoning supervises successive, interdependent latent states, yielding paired spatial probability maps and semantic conditions at complementary granularities. Mask-Guided Attention Injection then modulates each condition's diffusion attention with its paired map, preserving semantic--spatial correspondence during mask generation. Furthermore, Reciprocal Vision--Language Exchange returns intermediate segmentation features to the language model, whose updated representations guide mask completion and positional explanation, promoting spatial consistency between them. Experiments across six imaging modalities demonstrate state-of-the-art segmentation quality and mask--text spatial consistency, while ablations support the effectiveness of all three modules.",
+      "pdf_url": "https://arxiv.org/pdf/2612.01507v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.01507v1",
+      "published": "2026-12-01T10:45:34Z",
+      "updated": "2026-12-01T10:45:34Z",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "MedResearch: A Screening-Guided Agent for Medical Deep Research",
+      "authors": [
+        "Chunze Yang",
+        "Qidong Liu",
+        "Wenjie Zhao",
+        "Jiusong Ge",
+        "Di Zhang",
+        "Jiashuai Liu",
+        "Lei Wu",
+        "Junbo Lu",
+        "Ni Zhang",
+        "Xian Wu",
+        "Zeyu Gao",
+        "Chen Li"
+      ],
+      "abstract": "Medical deep research collects evidence that meets predefined eligibility criteria and synthesizes it into reports to support medical decision-making. A well-supported report, however, does not ensure comprehensive coverage of eligible evidence. Task-trained methods require additional supervision, while training-free methods reuse existing models but often use screening mainly to select sources rather than guide subsequent actions. Acting on screening judgments poses two challenges: exclusions may be incorrect, and the amount of undiscovered eligible evidence is unknown. To face these challenges, we introduce MedResearch, a training-free agent built around Screen-to-Steer: screening judgments guide both evidence retention and subsequent agent actions. Its Protocol Reader reassesses first-pass exclusions with additional text from the same source; Eligibility Memory preserves the resulting judgments and search progress; and the Search Controller uses this state to direct further retrieval, trigger one-shot recovery, or stop. The retained evidence is then synthesized into a structured research report, with all model weights kept frozen throughout execution. Experiments on MetaSyn and CLEF show higher evidence-selection recall and F1 than the evaluated RAG and deep research baselines, alongside consistent gains in conclusion-direction alignment and expert-assessed synthesis quality. Ablations and evidence-flow analysis further highlight the complementary roles of reassessment, memory, and action control in collecting and retaining evidence for synthesis. Code is available at https://github.com/Pureeeee/MedResearch.",
+      "pdf_url": "https://arxiv.org/pdf/2612.01212v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.01212v1",
+      "published": "2026-12-01T07:51:59Z",
+      "updated": "2026-12-01T07:51:59Z",
+      "categories": [
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "NeuroBlu Medication Insights Model: Expert-Reviewed LLM Pre-Annotation and Quantization for Efficient Medication Extraction from Clinical Notes",
+      "authors": [
+        "Deepali Kulkarni",
+        "Amey Girdhari",
+        "Padmagirisan Sai Subramanian",
+        "Mayowa Oyesanya",
+        "Leslie Way",
+        "Sarah Davison"
+      ],
+      "abstract": "Medication information in psychiatric records, such as dose changes, reasons for change and side effects, is documented as free text. Fine-tuned language models can extract it, but expert or clinician annotation time and the cost of serving 27B-parameter models limit their use. We tested whether (1) training on expert-reviewed LLM pre-annotations matches manual annotation at equal size, (2) more hybrid data improves extraction, and (3) FP8 and NVFP4 quantization preserve quality within a prespecified margin. The NeuroBlu medication insights model is MedGemma-27B fine-tuned with the same recipe on Gold (522 manually annotated notes), Hybrid (522 notes, few-shot LLM pre-annotation with expert review) and Gold+Hybrid (2,571 notes). We compared F1 with paired bootstrap confidence intervals over notes on a 256-note Gold test set, and BF16, FP8 and NVFP4 versions of Gold+Hybrid on 1,133 test notes, with non-inferiority tested at a 3-point F1 margin. Hybrid-only matched Gold-only for drug F1 (0.875 vs 0.869; +0.6, 95% CI -2.4 to +3.9) and was superior for changed drug status (+18.2, CI +10.8 to +25.5) and change reasons (+22.3, CI +13.8 to +30.5). Annotating 2,926 Hybrid notes took as long as 778 Gold notes (3.8 times the throughput). Gold+Hybrid (drug F1 0.912) beat Gold-only on seven of eight fields. FP8 and NVFP4 cut model size from 50.31 GB to 27.03 and 16.62 GB and raised throughput 1.5 and 2.1 times. FP8 was non-inferior to BF16 on seven of eight fields; NVFP4 on four. Expert-reviewed LLM pre-annotation matched manual annotation at equal size, improved context-dependent fields and sped annotation. More data improved the extraction fields but not changed drug status or change reasons beyond Hybrid-only. FP8 preserved quality within the margin, whereas NVFP4 lost accuracy on change reasons. The main limitation is the small Gold test set (256 notes); larger independent sets are needed.",
+      "pdf_url": "https://arxiv.org/pdf/2612.01198v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.01198v1",
+      "published": "2026-12-01T07:42:39Z",
+      "updated": "2026-12-01T07:42:39Z",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    {
+      "title": "KQT-Med: Medical Question Answering via Knowledge Quantum Transformers",
+      "authors": [
+        "Peng Guo",
+        "Yujian Liang",
+        "Xiang Zhu"
+      ],
+      "abstract": "The advent of Large Language Models (LLMs) and other advances in Artificial Intelligence (AI) has revolutionized natural language processing across a wide range of domains. However, applying these to high-stakes domains, such as medical question answering, presents significant challenges, particularly in ensuring factual accuracy and navigating complex, multi-step reasoning. This paper explores the use of KQT-Med, a system that utilizes specialized quantum machine learning to collaborate and automate the Medical Question Answering task. We integrate the generative capabilities of LLMs with the structured reasoning of quantum technique to retrieve information, generate answers, and confirm their accuracy. Our method achieves strong performance on the MedQA-USMLE and MedMCQA datasets, demonstrating notable performances of 90.40% on MedQA-USMLE and 81.40% on MedMCQA, highlighting its reliability and consistency in high-stakes medical applications.",
+      "pdf_url": "https://arxiv.org/pdf/2612.01114v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.01114v1",
+      "published": "2026-12-01T06:50:20Z",
+      "updated": "2026-12-01T06:50:20Z",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "DiagRare-Bench: Separating Disease Priors from Patient Evidence in Language Models for Clinical Diagnosis",
+      "authors": [
+        "Dharini Raghavan",
+        "Amritpal Singh"
+      ],
+      "abstract": "A differential diagnosis depends on both the findings of an individual patient and the prevalence of competing diseases. We introduce DiagRare-Bench to quantify how large language models (LLMs) weigh these two sources of information. We fit a Plackett--Luce model to ranked diagnoses, with disease prevalence and case-specific evidence as covariates. Its evidence coefficient, $\u03b3_{\\mathrm{evidence}}$, measures the change in fitted pairwise log odds per unit evidence contrast at a fixed prevalence contrast. The estimator requires only generated rankings, enabling black-box evaluation.\n  We evaluate 25 open-weight LLMs on 984 cases spanning 82 diseases and nine organ systems. Evidence responsiveness estimated from static rankings correlates with responses to independently varied evidence strength ($r=0.689$) and diagnostic recovery after new findings arrive ($r=0.860$). The coefficient also correlates with top-1 accuracy ($r=0.843$). Across 3,562 CUPCase reports and 22,901 RareArena cases, evidence coefficients correlate with those from the primary benchmark ($r=0.662$ and $r=0.790$, respectively). Changing the referral context shifts 7--50\\% of top-ranked diagnoses across six LLMs, while aggregate accuracy changes by less than 3.3 percentage points per model. These findings show how ranked differentials and controlled interventions can complement diagnostic accuracy in evaluating LLM behavior. Code, data, and an expanded leaderboard of 32 LLMs are publicly available at https://github.com/rdharini2001/DiagRare",
+      "pdf_url": "https://arxiv.org/pdf/2612.01020v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.01020v1",
+      "published": "2026-12-01T05:41:21Z",
+      "updated": "2026-12-01T05:41:21Z",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    {
+      "title": "DiffDiag: Diffusion-Guided Symptom Inquiry for LLM-based Medical Consultation",
+      "authors": [
+        "Jianlei Wang",
+        "Enming Wang",
+        "Kangjun Liu",
+        "Jiasheng Si",
+        "Hongjiao Guan",
+        "Muyun Yang",
+        "Guoqiang Chen",
+        "Wenpeng Lu"
+      ],
+      "abstract": "Medical Consultation (MC) aims to automate symptom inquiry and disease diagnosis through multi-turn doctor-patient interactions. Existing MC methods mainly rely on reinforcement learning-based (RL) policy optimization or autoregressive symptom generation, but they still face challenges in large and sparse symptom spaces. RL-based methods are sensitive to reward design and exploration quality, while autoregressive generation imposes a linear order on symptoms that may not naturally follow a fixed sequence. Meanwhile, recent LLM-based methods often diagnose diseases through free-form generation, which may introduce verbalization bias and unstable predictions. To address these limitations, we propose DiffDiag, a diffusion-guided framework for LLM-based medical consultation. DiffDiag models symptom inquiry as state-conditioned relevance estimation, where a latent diffusion generator denoises symptom representations and selects informative symptoms for inquiry. For disease diagnosis, DiffDiag probes internal LLM representations with a linear classifier instead of relying on output-level disease verbalization. Experiments on three real-world MC datasets show that DiffDiag improves both symptom acquisition and disease diagnosis over representative baselines, while maintaining a very small number of trainable parameters. Our code and datasets can be found at https://github.com/xiaoyaoiii/DiffDiag .",
+      "pdf_url": "https://arxiv.org/pdf/2612.00744v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.00744v1",
+      "published": "2026-12-01T02:20:06Z",
+      "updated": "2026-12-01T02:20:06Z",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
     {
       "title": "MedSceneBench: Evaluating Clinical Issue Discovery in Full-Length Medical Drama Episodes",
       "authors": [
@@ -98,197 +298,6 @@
       "arxiv_url": "https://arxiv.org/abs/2611.39723v1",
       "published": "2026-11-29T14:46:20Z",
       "updated": "2026-11-29T14:46:20Z",
-      "categories": [
-        "cs.CL"
-      ]
-    },
-    {
-      "title": "EXACT: executable answer contracts for tool-augmented medical visual reasoning",
-      "authors": [
-        "Zhenyu Yi",
-        "Zhenhao Li",
-        "Zelin Liu",
-        "Jiaxuan Zhao",
-        "Junqiao Wang",
-        "Juntao Jiang",
-        "Yusong Sun",
-        "Lichi Zhang"
-      ],
-      "abstract": "Reliable medical image reasoning requires connecting anatomical observations and quantitative evidence to the conclusions they support. While multimodal large language models (MLLMs) can leverage specialized imaging tools to acquire such evidence, free-form tool use leaves the relationship between evidence and candidate answers implicit. We introduce EXACT, a training-free contract-execution harness that compiles candidate answers into a shared bounded program with explicit evidence requirements and option-specific predicates. These contracts guide targeted evidence acquisition, organize tool observations in a typed evidence ledger, and enable deterministic answer admission when one option is supported and all alternatives are refuted. On DeepTumorVQA, EXACT improves accuracy over direct inference by 3.76-8.16 percentage points across five general-purpose and medical backbones. It further achieves gains of 4.97 and 2.74 percentage points over same-tool ReAct on Qwen3.5-9B and Hulu-Med-7B, respectively. Fixed-evidence replay across three backbones independently demonstrates a 0.88-0.96-point improvement from deterministic admission. These results establish executable answer contracts as a practical mechanism for grounding CT visual question answering in verifiable evidence. Codes will be released upon publication.",
-      "pdf_url": "https://arxiv.org/pdf/2611.39450v1",
-      "arxiv_url": "https://arxiv.org/abs/2611.39450v1",
-      "published": "2026-11-29T08:30:39Z",
-      "updated": "2026-11-29T08:30:39Z",
-      "categories": [
-        "cs.AI",
-        "cs.CV"
-      ]
-    },
-    {
-      "title": "Where to Decompose: Expert Composition and Structured Prediction for Electrodiagnostic Interpretation",
-      "authors": [
-        "Jongwoon Lee",
-        "Zhenghong Zhou",
-        "Jon Nutt",
-        "Eric L. Logigian",
-        "Jiebo Luo"
-      ],
-      "abstract": "Disease-specific specialization may improve medical interpretation, but simply combining specialized models does not necessarily improve a strong domain-adapted model. We study when specialization helps on a cohort of 15,247 real electrodiagnostic (EDX) studies. We augment a domain-adapted Qwen3-8B backbone with 4 selected disease-specific experts, whose claims are checked against the study measurements before combination. This improves diagnosis-slot F1 from 0.848 for the backbone alone to 0.883 (+0.034, 95% CI [+0.021, +0.049]). Under reference-only F1, which counts every prediction absent from the physician report as an error, the gain is +0.003 (95% CI [-0.013, +0.020]) and not significant. Ablations show why each design choice matters. Replacing the backbone with all 6 trained experts reduces F1 to 0.808, and adding unchecked expert claims to the backbone gives 0.855, no significant gain over the backbone alone. Backbone preservation contributes +0.049 F1 along the ablation path, and claim checking contributes +0.028 when the backbone is kept. Frontier LLMs do not provide a better fusion mechanism: given both the backbone prediction and expert claims, GPT-5.6 and Sonnet-4.6 reach only 0.805 and 0.807, respectively. We further use the predicted diagnostic slots as an explicit intermediate state for report generation. Providing these slots improves diagnosis preservation, the agreement of report diagnoses with the physician reference, from 0.749 to 0.799 for GPT-5.6 and from 0.604 to 0.758 for Sonnet-4.6. These results support selective expert augmentation of a domain-adapted backbone and structured diagnosis before report generation.",
-      "pdf_url": "https://arxiv.org/pdf/2611.39223v1",
-      "arxiv_url": "https://arxiv.org/abs/2611.39223v1",
-      "published": "2026-11-29T01:42:56Z",
-      "updated": "2026-11-29T01:42:56Z",
-      "categories": [
-        "cs.CL"
-      ]
-    },
-    {
-      "title": "Adaptive Sequence Modeling for Progressive Emergency Medical Service Protocol Prediction Under Streaming Information",
-      "authors": [
-        "Pasan Dineth Gunawardena",
-        "Liuyi Jin",
-        "Radu Stoleru",
-        "Michael Middleton"
-      ],
-      "abstract": "Emergency Medical Technicians (EMTs) must select treatment protocols under time and cognitive constraints as patient information accumulates. Existing Emergency Medical Services (EMS) prediction systems typically evaluate completed records, leaving early-stage protocol discrimination and progressive evidence accumulation underexplored. We present a framework for progressive EMS protocol prediction and matched-evidence evaluation. Progressive Clinical Feature Learning (PCFL) formulates protocol ranking across six cumulative, workflow-informed stages. Stage-wise Ensembles for Temporal Pooling (STEP) integrates current-stage, earlier-stage, and modality-specific predictions through cross-fitted logarithmic pooling and confidence-conditioned Temporal Feature Aggregation (TFA). Staged-Evidence Prompting (SEP) enables fair comparisons with large language models (LLMs) under identical stage-specific observability. The Dispatch--Protocol Confidence Score (DPCS) explores contextual reliability through stage-dependent tiers derived from validation protocol recall and dispatch-conditioned accuracy. Across 82 protocols in the 2024 National Emergency Medical Services Information System (NEMSIS) dataset, accuracy increases from 20.72\\% top-1 (38.34\\% top-3) at dispatch to 59.31\\% top-1 (79.82\\% top-3) after provider impressions, with structured predictors outperforming zero-shot and few-shot LLMs at every stage. Controlled experiments demonstrate late-stage pooling gains over three-seed ensembles across seed replications, cross-year transfer, and timing-restricted vitals, while twelve-seed joint ensembling achieves comparable accuracy and adaptive gating improves log-likelihood. DPCS stratifies observed accuracy, although posterior confidence provides stronger error detection. These findings inform the design of progressive clinical decision support under evolving information availability.",
-      "pdf_url": "https://arxiv.org/pdf/2611.38357v1",
-      "arxiv_url": "https://arxiv.org/abs/2611.38357v1",
-      "published": "2026-11-27T23:12:37Z",
-      "updated": "2026-11-27T23:12:37Z",
-      "categories": [
-        "cs.LG"
-      ]
-    },
-    {
-      "title": "Similar patients make language models predict death less often, not better",
-      "authors": [
-        "Pengyu Zhan",
-        "Shansong Wang",
-        "Mojtaba Safari",
-        "Mingzhe Hu",
-        "Suyang Xi",
-        "Xiaofeng Yang"
-      ],
-      "abstract": "Large language models can estimate prognosis from clinical notes without task-specific training, and showing them the notes and outcomes of similar patients, a strategy known as dynamic few-shot prompting, reportedly improves such predictions. This comparison, however, changes the wording of the prompt, the presence of labelled examples and their similarity to the patient at once, and in-context examples can shift a model's answers through the labels they display. Here we show, in a controlled replication across 11 cancer cohorts (14,164 records; 2,282 deaths) from a publicly accessible single-centre database, that similar patients did not help a language model rank patients by their risk of death within 90 days of discharge. With the retriever of the original method, similar examples were equivalent within the pre-specified margin to random ones, and both lowered discrimination relative to the discharge summary alone; a stronger retriever and a larger model reduced this loss but did not reverse it. Examples nonetheless raised accuracy at the default threshold because the zero-shot prompt over-predicted death and examples made that prediction less frequent, and a threshold fitted to zero-shot scores raised accuracy further. The model's answers followed the number of deaths among the examples shown. Evaluations of retrieval-based prompting therefore need random-example and wording-matched controls and threshold-free metrics.",
-      "pdf_url": "https://arxiv.org/pdf/2611.38231v1",
-      "arxiv_url": "https://arxiv.org/abs/2611.38231v1",
-      "published": "2026-11-27T19:48:00Z",
-      "updated": "2026-11-27T19:48:00Z",
-      "categories": [
-        "cs.AI"
-      ]
-    },
-    {
-      "title": "A Proactive Longitudinal Clinical Agent for ICU Monitoring",
-      "authors": [
-        "Qian Yang",
-        "Pengcheng Qiu",
-        "Qiaoyu Zheng",
-        "Kai Wang",
-        "Shanhua Tang",
-        "Yue Qiu",
-        "Weidi Xie",
-        "Ya Zhang",
-        "Chaoyi Wu"
-      ],
-      "abstract": "Intensive care unit (ICU) monitoring requires continuous integration of evolving patient records, yet conventional alarm systems lack comprehensive contextual explanations and patient-specific adaptability, generating redundant alerts and still burdening clinicians with repeated review. We developed ICUGuardian, a longitudinal clinical agentic assistant powered by large-language models. It is a multi-agent system with chronological clinical memory that coordinates ICU-specific tools and draws on clinical guidelines to support proactive monitoring and free-text interaction with clinicians. In time-gated replay evaluation with 317.5 patient-days (7,742 hourly decision points) from MIMIC-IV, eICU-CRD and NWICU, ICUGuardian achieved the highest F1 for intervention anticipation and deterioration detection among rule-based, machine-learning and five single-agent LLM baselines. Compared with the GPT-5.5 single-agent baseline with basic memory support, Qwen3.5-based ICUGuardian increased intervention recall from 54.1% to 78.7% with 43.9% fewer alerts and reduced question-answering hard failures from 16.9% to 7.6%, alongside consistent improvements over the same-backbone Qwen3.5 baseline. In source-blinded manual review, ICU physicians judged 82.6% of alert times appropriate, typically hours before treatment, and in interactive use rated 93.7% of answers usable and 97.6% free of safety concerns. These results support language-model agents with persistent memory as clinician-supervised assistants for ICU monitoring.",
-      "pdf_url": "https://arxiv.org/pdf/2611.37906v1",
-      "arxiv_url": "https://arxiv.org/abs/2611.37906v1",
-      "published": "2026-11-27T18:48:28Z",
-      "updated": "2026-11-27T18:48:28Z",
-      "categories": [
-        "cs.AI"
-      ]
-    },
-    {
-      "title": "EchoMERIT: Unifying Clinical Experience, Tool Correction, and Deterministic Verification for Echocardiography Agents",
-      "authors": [
-        "Xinyue Liang",
-        "Yue Zhou",
-        "Dianye Huang",
-        "Zhongliang Jiang"
-      ],
-      "abstract": "Quantitative echocardiography requires synthesizing multiple cine views, executing guideline equations, and deferring when an exam cannot support a query. Multimodal large language models answer coarse visual questions, but end-to-end measurement regression and formula chaining remain unreliable. Tool-augmented agents delegate measurement to specialist cardiac encoders, yet frozen encoders drift and conflict unnoticed, clinical experience is rarely reusable across planners, and stochastic LLM critics miss deterministic execution errors. We present EchoMERIT (Memory-Enhanced Reasoning with Integrated Tool Verification), a closed-loop echocardiography agent framework with three components. An asymmetric deterministic verification harness audits tool outputs, physiological consistency, formulas, units, and evidence citations through bounded self-correction, refuses out-of-scope queries, and supplies process signals for policy learning, all without an auxiliary verifier LLM. Embedded in the harness, attribution-conditioned visual error calibration (Attr-Corr) pairs frozen-encoder gradient attribution maps with raw predictions to correct residual errors without retraining foundation models. A read-only clinical experience memory distills calibration priors and workflow playbooks offline. On a four-scope benchmark we construct from MIMIC-IV-Echo and EchoNet, these modules improve local and frontier planners without weight updates; with verification-guided training, an 8B planner rises from 56.6% to 70.3% concept-grounded Study accuracy, matching frontier configurations, while invalid tool calls drop from 0.56 to 0.01 per query. On EchoNet-Dynamic, Attr-Corr outperforms scalar and shuffled-attribution controls and reduces ejection-fraction error 5.2 times more than LoRA-tuned VLMs. EchoMERIT further generalizes to held-out tasks while reliably refusing unsupported queries.",
-      "pdf_url": "https://arxiv.org/pdf/2611.37877v1",
-      "arxiv_url": "https://arxiv.org/abs/2611.37877v1",
-      "published": "2026-11-27T18:31:14Z",
-      "updated": "2026-11-27T18:31:14Z",
-      "categories": [
-        "cs.CV"
-      ]
-    },
-    {
-      "title": "Value-grounded schema-graph reasoning for auditable Text-to-SQL in electronic medical records",
-      "authors": [
-        "Weikuan Qiu",
-        "Chongzhao Xu",
-        "Xijian Zhuo",
-        "Jinlian Ma"
-      ],
-      "abstract": "Electronic medical records (EMRs) store longitudinal patient data in relational databases, which are queried with structured query language (SQL), a language unfamiliar to most clinicians. While large language models (LLMs) can generate SQL from natural language questions, clinicians without SQL expertise still lack the means to audit how a generated query is grounded. We therefore address this gap with VGSG-CoT (Value-Grounded Schema-Graph Chain-of-Thought), a knowledge-grounded Text-to-SQL framework whose explicit chain of thought (CoT) exposes table, column, value, join, and aggregation decisions as auditable steps. Because explicit CoT can degrade accuracy in compact models, VGSG-CoT couples the CoT with a grounded evidence module (GEM) that retrieves value- and schema-level evidence from the database, and leverages grounded CoT distillation to train 1.5B and 7B generators that jointly produce the CoT and SQL. On MIMICSQL, VGSG-CoT achieves execution accuracies of 0.943 and 0.956 using the 1.5B and 7B generators, respectively, while the reasoning steps remain consistent with the final SQL. These results indicate that database-grounded evidence can offset the accuracy cost of explicit reasoning and enable auditable decision support for EMRs.",
-      "pdf_url": "https://arxiv.org/pdf/2611.37363v1",
-      "arxiv_url": "https://arxiv.org/abs/2611.37363v1",
-      "published": "2026-11-27T12:39:11Z",
-      "updated": "2026-11-27T12:39:11Z",
-      "categories": [
-        "cs.CL"
-      ]
-    },
-    {
-      "title": "Schema-Guided LLM Verification and Conflict Resolution between LLM-Based and Data-Driven Causal Discovery",
-      "authors": [
-        "Amana Batool",
-        "Zhangchi Qiu",
-        "Christopher P. Carty",
-        "Michael Schwartz",
-        "Alan Wee-Chung Liew"
-      ],
-      "abstract": "Learning causal structure from observational data requires more than statistical association. Data-driven causal discovery methods can recover unsupported edges when their assumptions are violated, or samples are limited. Large language models (LLMs) can interpret variable semantics but may produce judgments unsupported by the data. We introduce LLM-based conflict resolution (LLM-CR), a hybrid causal discovery framework that reconciles these complementary sources of evidence. LLM-CR separately constructs a schema-guided, verified LLM graph and a data-driven causal graph, retains agreed edges, and evaluates disputed directions using an uncertainty-aware conflict-resolution score that combines statistical fit, nonlinear dependence evidence, and an LLM prior calibrated by semantic entropy. It further revisits plausible missing edges while preserving acyclicity. We evaluate LLM-CR on five primary causal-structure benchmarks, one auxiliary benchmark treated as potentially contaminated (Sachs), and one clinical prediction dataset derived from MIMIC-IV. Extensive experiments show that LLM-CR generally improves causal structure recovery over data-driven, LLM-only, and hybrid baselines, while producing useful causal graphs for downstream clinical prediction.",
-      "pdf_url": "https://arxiv.org/pdf/2611.37328v1",
-      "arxiv_url": "https://arxiv.org/abs/2611.37328v1",
-      "published": "2026-11-27T12:05:18Z",
-      "updated": "2026-11-27T12:05:18Z",
-      "categories": [
-        "cs.CL"
-      ]
-    },
-    {
-      "title": "MERLIN-DDx: Learning Clinical Diagnostic Reasoning from Reference-Filtered Traces",
-      "authors": [
-        "Jan Frick",
-        "Dennis Fast",
-        "Conor Fallon",
-        "Konstantin Schl\u00fcter",
-        "Roseli Neusch\u00e4fer",
-        "Jonas Antonio Cittadino",
-        "Felix Gers",
-        "Alexander L\u00f6ser"
-      ],
-      "abstract": "Large language models reason step by step in mathematics and code, but in clinical differential diagnosis (DDx) they still map notes straight to answers. One reason is that the supervision needed to teach clinical reasoning is largely missing, because clinical notes record conclusions rather than the reasoning traces behind them. We present a four-stage generator-verifier pipeline that builds this supervision. It generates diagnostic reasoning traces over real hospital admissions and checks the structured answer of every intermediate step against an external clinical reference (WikiDoc) and the recorded patient outcome (MIMIC-IV). The result is MERLIN-DDx, a dataset of 124,510 stage records over 10,400 admissions whose discharge diagnosis WikiDoc covers, of which 117,580 carry a verifier score; clinicians confirm the reference diagnosis in 77% of reviewed cases (inter-rater kappa = 0.91). We evaluate two admission-time tasks, differential diagnosis and ICD coding, predicting discharge codes from what was known on arrival. This is harder than coding finished discharge summaries, and closer to real decision support. Fine-tuning Qwen3 models (0.6B-32B) on MERLIN-DDx improves long-tail ICD performance (macro-F1) over the untuned base at every scale. Case-matched label-only controls, trained on the same cases and gold codes without traces, isolate what the traces add: 1.7 to 6.9 macro-F1 points at every scale, though not consistently on micro-F1. A data ablation at 8B shows macro-F1 rising with verifier-filter strictness, although stricter filtering retains fewer traces. An error analysis shows the gain reaches every frequency stratum and is especially large on low-frequency codes, which are improved but not solved. We release the dataset, pipeline, and prompts.",
-      "pdf_url": "https://arxiv.org/pdf/2611.37309v1",
-      "arxiv_url": "https://arxiv.org/abs/2611.37309v1",
-      "published": "2026-11-27T11:40:11Z",
-      "updated": "2026-11-27T11:40:11Z",
-      "categories": [
-        "cs.CL",
-        "cs.AI",
-        "cs.LG"
-      ]
-    },
-    {
-      "title": "Evaluating Retrieval-Augmented Large Language Models for Causal Discovery in Cerebral Palsy",
-      "authors": [
-        "Amana Batool",
-        "Zhangchi Qiu",
-        "Christopher P. Carty",
-        "Michael Schwartz",
-        "Alan Wee-Chung Liew"
-      ],
-      "abstract": "Understanding how neuromuscular impairments affect gait and functional outcomes is a key goal of cerebral palsy research. Identifying these causal relationships requires careful interpretation of clinical data, domain knowledge, and modeling assumptions. Large language models (LLMs) offer a potential source of this background knowledge, but their responses may lack the specialized information and supporting evidence needed for reliable causal judgments. Retrieval from scientific literature provides supplementary domain knowledge and evidence to inform these judgments. We investigate this approach through a comparative study of retrieval-free LLMs, text-based retrieval, and graph-based retrieval, using a curated corpus of cerebral palsy literature and two causal discovery benchmarks involving metabolic power and gait kinematics. Results show that retrieval improves performance on the metabolic power task but does not outperform retrieval-free reasoning on the gait kinematics task, indicating improved causal discovery in some settings, but inconsistent benefits across tasks, and that additional context does not necessarily improve performance. These findings highlight both the value and limitations of scientific literature as a source of knowledge for LLM-based causal discovery in cerebral palsy.",
-      "pdf_url": "https://arxiv.org/pdf/2611.37284v1",
-      "arxiv_url": "https://arxiv.org/abs/2611.37284v1",
-      "published": "2026-11-27T11:18:53Z",
-      "updated": "2026-11-27T11:18:53Z",
       "categories": [
         "cs.CL"
       ]

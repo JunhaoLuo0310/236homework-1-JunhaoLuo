@@ -1,8 +1,152 @@
 {
-  "generated_at_utc": "2026-12-06T06:51:38.593717Z",
+  "generated_at_utc": "2026-12-07T07:24:00.237308Z",
   "search_query": "(\"large language model\" OR LLM OR RAG) AND (biostatistics OR medical OR clinical)",
   "count": 15,
   "papers": [
+    {
+      "title": "Private in Isolation, Revealing in Sequence: Privacy Games for Multi-Turn LLM Prompts",
+      "authors": [
+        "Ahmad Mohammadi",
+        "Ivan Habernal"
+      ],
+      "abstract": "People interact with large language models (LLMs) across many turns about sensitive topics such as medical conditions, legal disputes, and workplace problems. Each prompt can look harmless on its own, but the prompts together often reveal a fixed secret. Existing defenses, from sensitive-word removal to formal single-turn privacy mechanisms, treat each prompt in isolation and do not bound this sequence-level leakage. We ask how much a mechanism can limit what a whole session reveals, and whether a mechanism that runs one turn at a time can get close to that limit.\n  We formalize this setting as fixed-secret sequential obfuscation. At each turn a mechanism releases a prompt drawn from a public candidate set. An adversary who knows the mechanism watches the whole sequence and updates its guess about the secret. The goal is to bound the privacy leakage of the whole session, not of any single prompt. We propose two mechanisms: a globally optimal mechanism whose complexity grows exponentially with the number of turns, and a sequential mechanism that optimizes one turn at a time. It stays practically deployable but is only locally optimal. We prove that its per-turn constraints still imply a lower bound on the adversary's final error over the whole session.\n  We test our methods on biomedical and legal question-answering tasks. The guarantee covers the mechanism's selection among public candidate prompts. The sequential mechanism keeps the Bayes-optimal adversary close to the prior floor, improves the privacy-utility tradeoff over simple rewrites and single-constraint mechanisms, and stays within a few percent of the globally optimal mechanism's utility cost.",
+      "pdf_url": "https://arxiv.org/pdf/2612.07555v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.07555v1",
+      "published": "2026-12-04T14:31:28Z",
+      "updated": "2026-12-04T14:31:28Z",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    {
+      "title": "FrontierDrugBench: Benchmarking Intrinsic LLM Capabilities Across Drug Discovery and Development",
+      "authors": [
+        "Duo An",
+        "Lei Bai",
+        "Mingchen Chen",
+        "Yongxing Dai",
+        "Guoping Fan",
+        "Qiang Gao",
+        "Jiayu Gu",
+        "Yaowei Jin",
+        "Zenghui Lao",
+        "Wenbin Liang",
+        "Jun Li",
+        "Shuya Li",
+        "Xiangyu Li",
+        "Peicong Lin",
+        "Qi Lin",
+        "Dong Liu",
+        "Xiaodong Liu",
+        "Yuehua Liu",
+        "Qian Shi",
+        "Qingya Shi",
+        "Zhen Song",
+        "Siqi Sun",
+        "Miao Tao",
+        "Luyi Tian",
+        "Dingyan Wang",
+        "Haojie Wang",
+        "Ke Wang",
+        "Penglei Wang",
+        "Junqi Wu",
+        "Cuicui Xie",
+        "Junda Xie",
+        "Tian Xu",
+        "Chuhua Yang",
+        "Yi You",
+        "Yeqing Yu",
+        "Bo Yuan",
+        "Jian Zhang",
+        "Zhiqing Zhang",
+        "Ziqiao Zhang",
+        "Shuangjia Zheng",
+        "Kaixiong Zhou"
+      ],
+      "abstract": "General-purpose large language models (LLMs) are beginning to predict biological outcomes directly from sequences and experimental context, yet whether these intrinsic capabilities extend across end-to-end drug discovery and development remains unclear. We introduce FrontierDrugBench, an expert-designed benchmark of 1,154 tasks across five domains from disease biology to clinical research, grounded in experimental measurements, structural references and clinical annotations. We evaluate 12 frontier LLMs without retrieval, code execution or specialist prediction tools. Leading models outperform the evaluated specialist pipelines on selected ADMET, pharmacokinetic and binding-site tasks. On pharmacokinetic tasks, the highest-scoring LLM achieves a normalized score of 52.4, compared with 43.9 for the strongest specialized model. However, LLMs remain far behind specialized models in challenging tasks like protein structure prediction, potency ranking and quantitative in vivo prediction. Notably, newer LLMs score approximately 8% higher on average than those released six months earlier, reflecting greater emphasis on biomedical data during training. FrontierDrugBench provides a common framework for tracking these capabilities and testing whether advances on individual tasks translate into broader competence across drug discovery and development.",
+      "pdf_url": "https://arxiv.org/pdf/2612.06918v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.06918v1",
+      "published": "2026-12-04T06:02:02Z",
+      "updated": "2026-12-04T06:02:02Z",
+      "categories": [
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "Evaluating the Efficacy of Emotion Steering in Large Language Model-Based Virtual Patients",
+      "authors": [
+        "Yining Wu",
+        "Reyhaneh Hosseinpour",
+        "Max Bareither",
+        "Tianshu Du",
+        "Caitlyn Pratt",
+        "Richard M. Golden",
+        "Ying Ding"
+      ],
+      "abstract": "Clinical communication training requires learners to recognize and respond to patients' emotional cues. Large language model (LLM)-based virtual patients offer scalable opportunities to practice with different emotional scenarios, but it remains unclear whether they can be steered to express specific emotions at different intensities while preserving the underlying clinical case. We evaluate the efficacy of emotion steering along two primary dimensions: target-emotion alignment and intensity control. We compare three prompt-based strategies (zero-shot, descriptive, and few-shot prompting) with activation-based vector injection for fear, sadness, and anger at mild and strong intensities in respiratory history-taking dialogues. The comparison is conducted on Qwen2.5-7B-Instruct (Qwen), with prompting additionally evaluated on two other models. Across 927 held-out clinician turns, GPT-5 evaluation shows higher overall target-emotion alignment for vector injection than the best prompt-based strategy on Qwen (51.4% versus 34.8%). However, few-shot prompting achieves higher intensity distinguishability for fear (83.0% versus 43.8%) and anger (78.9% versus 64.3%), whereas vector injection performs better for sadness. Steering efficacy also varies with dialogue position and emotion compatibility. Supplementary evaluation reveals lower clinical faithfulness under vector injection than the uninstructed baseline. These findings show that emotion-steering efficacy varies across methods, emotions, and dialogue contexts, and that stronger emotion alignment does not necessarily translate into better intensity control or clinical faithfulness.",
+      "pdf_url": "https://arxiv.org/pdf/2612.06575v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.06575v1",
+      "published": "2026-12-03T21:59:11Z",
+      "updated": "2026-12-03T21:59:11Z",
+      "categories": [
+        "cs.CL",
+        "cs.HC"
+      ]
+    },
+    {
+      "title": "Bayesian Models for Clinical Decisions over Multi-Modal Data in Oncology",
+      "authors": [
+        "Marija Pizurica",
+        "Max Van Puyvelde",
+        "Ibrahim Gulluk",
+        "Olivier Gevaert"
+      ],
+      "abstract": "Large language models (LLMs) are increasingly evaluated as clinical reasoners, but studies comparing them with Bayesian decision models and domain-specific foundation models are lacking. We propose BRYCE, a small Bayesian network that integrates multimodal clinical modalities through modality-specific foundation models. We compare BRYCE with MedGemma in an agentic setup, where they are evaluated on two costly decisions in oncology: adjuvant pembrolizumab after surgery for clear-cell renal cell carcinoma (ccRCC), and standard or short-course chemoradiation for glioblastoma (GBM). They start from clinical parameters (e.g., stage/grade) and CT/MRI imaging where available, and decide whether further modalities are worth their price to improve prediction performance: virtual RNA, predicted from a digitized pathology slide (USD~25), or sequenced RNA (USD~1,500). Both agents receive the same evidence, harms and prices. Across all combinations of modalities, MedGemma predicts the clinical outcome less accurately than BRYCE (on average, by 0.05 in AUC and 0.05 in C-index on TCGA). In addition, MedGemma overestimates the risk in both cancers: it treats 78% of ccRCC patients against 30%, and gives 99% of GBM patients the short course against 26%. When it chooses which modalities to acquire, MedGemma's decisions cost USD~19.6k more per ccRCC patient than BRYCE's, and 2.1k more per GBM patient. While medical knowledge present within MedGemma enables it to predict clinical outcomes to a good extent, it cannot decide whom to treat or when a modality is worth paying for.",
+      "pdf_url": "https://arxiv.org/pdf/2612.06564v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.06564v1",
+      "published": "2026-12-03T21:48:50Z",
+      "updated": "2026-12-03T21:48:50Z",
+      "categories": [
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "Same Diagnosis, Different Evidence Maps: A \"Rashomon Effect\" in Clinical Evidence Appraisal",
+      "authors": [
+        "Yining Wu",
+        "Pengze Li",
+        "Jinrui Fang",
+        "Cui Tao",
+        "Ying Ding"
+      ],
+      "abstract": "Agreement on a correct diagnosis can conceal disagreement about the evidence supporting it. We examine this gap across eight large language models on diagnosis questions from MedQA and MedMCQA. Using Script Concordance Test--style ratings, we construct finding-by-option evidence maps and compare them on questions answered correctly by both models in each pair. Despite shared correct answers, models differed in the relevance, strength, and diagnostic specificity they assigned to individual findings. Agreement that a finding supported the correct diagnosis did not ensure agreement on whether it also supported competing diagnoses. Removing findings rated as strongly supportive reduced accuracy more than removing those rated as neutral, suggesting that these appraisals reflected differences in diagnostic sensitivity. This \"Rashomon effect\" shows that a shared correct answer does not establish a shared interpretation of clinical evidence.",
+      "pdf_url": "https://arxiv.org/pdf/2612.06563v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.06563v1",
+      "published": "2026-12-03T21:45:49Z",
+      "updated": "2026-12-03T21:45:49Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "Acquiring Formal Temporal-Abstraction and Therapy-Planning Knowledge from Free-Text Clinical Guidelines Using Large Language Models",
+      "authors": [
+        "Nevo Levi",
+        "Yuval Shahar"
+      ],
+      "abstract": "Guideline-based decision support requires the knowledge in free-text clinical guidelines to be converted into explicit, machine-comprehensible form. We developed and evaluated a language-model-assisted process for acquiring declarative Temporal Abstraction Knowledge (TAK) and, in an exploratory extension, procedural knowledge represented as Asbru plans. Language models author structured intermediate descriptions, which deterministic software converts into linked XML definitions and validates. We compared three organizations of TAK extraction requests (direct, independent ontological-type and sequential ontological-type extraction) and tested source preannotation, worked examples, domain retrieval, segmented concept discovery, semantic consolidation and guarded structural repair. Evaluation used an atrial-fibrillation (AF) protocol and a pre-eclampsia/eclampsia (PET) guideline with GPT-5.4 mini and Gemini 3.7 Flash, and measured completeness, structural correctness and clinical correctness separately against knowledge-engineered references. Mean TAK completeness was 73.9% for direct, 85.5% for independent and 82.0% for sequential extraction; clinical correctness ranged from 86.5% to 87.9% and structural correctness from 96.9% to 98.8%. In a matched comparison, a combined sequential pipeline increased PET completeness from 82.3% to 94.7% (GPT-5.4 mini) and from 68.8% to 83.7% (Gemini), with higher clinical and lower structural correctness, at higher cost. An exploratory Asbru revision raised structurally valid plans from 12/54 to 46/54, with unchanged completeness. Language-model authoring combined with deterministic construction can acquire reviewable temporal-abstraction definitions and procedural plan structures from free-text guidelines; knowledge recovery, formal validity and clinical fidelity must be evaluated separately, and expert verification remains necessary.",
+      "pdf_url": "https://arxiv.org/pdf/2612.06494v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.06494v1",
+      "published": "2026-12-03T20:13:25Z",
+      "updated": "2026-12-03T20:13:25Z",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
     {
       "title": "MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs",
       "authors": [
@@ -168,132 +312,6 @@
       "categories": [
         "cs.AI",
         "cs.CV"
-      ]
-    },
-    {
-      "title": "MedInstructBench: Vision-Audio-Language Benchmark Towards Procedural Step Segmentation and Captioning in Medical Instructional Videos",
-      "authors": [
-        "Zihao Chen",
-        "Fr\u00e9d\u00e9ric Li",
-        "Falco Lentzsch",
-        "Miho Ohsaki",
-        "Marcin Grzegorzek",
-        "Kimiaki Shirahama"
-      ],
-      "abstract": "Medical instructional videos are one of the main ways to learn health-related procedures. Yet, understanding them requires more than recognizing what is shown: a procedure unfolds as a sequence of steps that may be demonstrated on screen, spoken in narration, or shown as on-screen text, each at a precise moment in time. Existing medical video benchmarks focus on answer localization or vision-only captioning, and lack both a precise, modality-aware definition of a procedural step and training data at scale. To bridge this gap, we present MedInstructBench, a vision-audio-language benchmark for dense procedural video captioning. We define an explicit omni-modal step protocol, covering atomic instructions, a step's onset at its first appearance in any modality, and strict temporal continuity. Under this protocol, we build a test set of 1,974 question-clip pairs from 737 videos through a human-anchored pipeline, in which up to three human annotations per clip are fused with automatic boundary signals by an LLM, checked by an LLM judge and verified by human annotators. We further build a training corpus of 10.4K question-clip pairs, named MedInstruct10K. To provide a robust evaluation for our benchmark, we define a comprehensive framework with evaluation metrics measuring temporal grounding, annotation granularity and captioning quality of the models. We evaluate baseline models based on the Qwen2.5-Omni family, leveraging our corpus for supervised fine-tuning followed by GRPO with temporal, semantic, and granularity rewards. Comparative experiments show the importance of a holistic evaluation of the models' generated outputs, and that state-of-the-art open-source omni LLMs are outperformed by our fine-tuned ones.",
-      "pdf_url": "https://arxiv.org/pdf/2612.03656v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.03656v1",
-      "published": "2026-12-02T11:33:29Z",
-      "updated": "2026-12-02T11:33:29Z",
-      "categories": [
-        "cs.CV",
-        "cs.CL",
-        "cs.LG",
-        "cs.MM"
-      ]
-    },
-    {
-      "title": "AMSAgent: An End-to-End Framework for Blood-Culture Review and Antimicrobial Stewardship",
-      "authors": [
-        "Minghan Wang",
-        "Ye Bai",
-        "Kirsty Sim",
-        "Philip Rawson-Harris",
-        "Iain Abbott",
-        "Yasmeen George"
-      ],
-      "abstract": "Review of positive blood cultures for treatment advice and antimicrobial stewardship (AMS) requires clinicians to combine microbiology findings with longitudinal patient records and clinical guidance. Existing clinical LLM applications often address individual questions rather than the complete review workflow. We present AMSAgent, an end-to-end framework that adapts heterogeneous clinical data and supports blood-culture review through either task-level LLM Reasoning or tool-using Agentic Reasoning. Both modes follow a shared 24-task specification and produce a structured Clinical Review Report. A clinician-facing interface allows reviewers to inspect patient evidence and Clinical Knowledge citations, record task-level clinical assessments, and examine execution diagnostics. We evaluate AMSAgent on 100 retrospective cases: 50 from MIMIC-IV and 50 from Alfred data. Both modes achieved high patient-evidence factuality and task completeness. In a preliminary clinician assessment of the Alfred cases, Agentic Reasoning achieved higher agreement than LLM Reasoning on antimicrobial coverage (88% vs. 70%) and the need for treatment changes (94% vs. 86%).",
-      "pdf_url": "https://arxiv.org/pdf/2612.03028v2",
-      "arxiv_url": "https://arxiv.org/abs/2612.03028v2",
-      "published": "2026-12-02T02:45:54Z",
-      "updated": "2026-12-03T05:04:09Z",
-      "categories": [
-        "cs.AI"
-      ]
-    },
-    {
-      "title": "AutoCon: A Multi-Agent System for Autonomous Clinical Model Post-Training",
-      "authors": [
-        "Akshat Choube",
-        "Mohsen Sharifi Renani",
-        "Meysam Ghaffari",
-        "Junda Wang",
-        "Varun Mishra",
-        "Carlos Morato"
-      ],
-      "abstract": "Autonomous post-training has the potential to reduce the manual effort required to adapt foundation models to specialized clinical tasks, but it must operate under practical deployment constraints common in healthcare, including restricted internet access, reliance on open-source tooling, fixed computational budgets, and the need for reproducible experimentation. We present AutoCon, a multi-agent framework for autonomous post-training that separates experiment proposal, budget admission, execution, and diagnosis while preserving the ability to implement open-ended methods. Within this constrained setting, we compare three autonomy regimes under a common five-hour wall-clock budget: an unconstrained coding-agent baseline, literature-open AutoCon-OE, and template-based AutoCon-T. We evaluate a Sparse-EHR mixture-of-experts model for longitudinal ICD-code prediction on MIMIC-IV, running for each target metric (macro $F_1$, precision, and recall). AutoCon-T achieves the highest mean result across all three metrics. The baseline fails to produce a score for 48% of initiated experiments, compared with 9% for AutoCon-OE and 0% for AutoCon-T. AutoCon-T and AutoCon-OE also consume approximately $72\\times$ and $11\\times$ fewer LLM tokens than the baseline, respectively. Our findings suggest that, in this clinical post-training task, structured orchestration improved operational reliability and resource efficiency relative to a fully autonomous coding-agent baseline. Within the controlled workflow, template access encouraged exploitation of working methods, whereas literature access encouraged broader exploration.",
-      "pdf_url": "https://arxiv.org/pdf/2612.02354v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.02354v1",
-      "published": "2026-12-01T18:12:05Z",
-      "updated": "2026-12-01T18:12:05Z",
-      "categories": [
-        "cs.AI"
-      ]
-    },
-    {
-      "title": "SynPath-MAS: Multi-Agent Generation of Patient-Specific Clinical Pathways After Emergency Department Admission",
-      "authors": [
-        "Jingyao Cai",
-        "Bao Huarui",
-        "William Poulett",
-        "Jonathan Pearson",
-        "Xiaowan Li",
-        "Xiaosong Yang"
-      ],
-      "abstract": "Care after emergency department (ED) assessment can involve multiple clinical services, interdependent activities and alternative management routes. Generating structured pathways could support the exploration of complex care scenarios and provide synthetic examples of possible care processes. We present the SynPath multi-agent system (SynPath-MAS), which generates patient-specific clinical pathways from information available after ED assessment. A registry based on the National Health Service (NHS) Treatment Function Code (TFC) framework links clinical needs to relevant services. Clinical Agents generate specialist activities that undergo multidisciplinary review, revision and integration. The pathways specify service responsibilities, clinical dependencies, sequential and parallel activities, and alternative or contingency routes supported by the case. Clinician and large language model (LLM) evaluations indicated favourable overall pathway quality on clinician-reviewed synthetic ED cases. These findings support the feasibility of structured pathway generation within the evaluated setting. The framework could support clinical scenario exploration, while its outputs could provide synthetic pathway data for demonstrating and comparing care options. With further validation and adaptation for patients, these outputs may also support clearer communication about anticipated care.",
-      "pdf_url": "https://arxiv.org/pdf/2612.01897v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.01897v1",
-      "published": "2026-12-01T14:24:24Z",
-      "updated": "2026-12-01T14:24:24Z",
-      "categories": [
-        "cs.AI",
-        "cs.MA"
-      ]
-    },
-    {
-      "title": "Silent Blending in Cross-Paradigm Health Agents: Paradigm-Aware Retrieval for Disclosing Disagreement Across Allopathic, Ayurvedic and Fitness Knowledge",
-      "authors": [
-        "Harshul Jain",
-        "Parv Khatri",
-        "Tanya Sah",
-        "Mohammed Abraar",
-        "Sreedath Panat"
-      ],
-      "abstract": "Health questions often span allopathic medicine, Ayurveda and fitness advice. An agent that retrieves from all three can merge their disagreeing positions into one confident answer without saying so; we call this silent blending. We test whether tracking each passage's paradigm helps disclose it. We build a 710-chunk provenance-tagged corpus and a frozen 315-question test set (87 with disagreeing paradigms); an LLM judge detects disagreement and a selective policy discloses it. Against generic RAG with the same six-chunk budget, paradigm-aware retrieval raises conflict F1 from 45.8 to 51.7, lowers silent blending from 62.1% to 57.5% and false disclosure from 10.5% to 8.3%, and raises paradigm F1 from 86.8 to 88.7, but no difference is significant (exact McNemar p = 0.52). The configuration was chosen after a gated variant tied generic RAG, and an AI workflow wrote the questions and labels. In a blind check of 50 judge inputs by two annotators (Cohen's kappa = 0.56 between them), the judge agrees with their consensus only weakly (kappa = 0.30), mostly by calling differences in evidence strength disagreements. Gold evidence is lost earlier too: retrieval finds it for 111 of 175 needed paradigm slots, and showing the judge one chunk per paradigm leaves 67.",
-      "pdf_url": "https://arxiv.org/pdf/2612.01547v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.01547v1",
-      "published": "2026-12-01T11:12:18Z",
-      "updated": "2026-12-01T11:12:18Z",
-      "categories": [
-        "cs.CL"
-      ]
-    },
-    {
-      "title": "ClassTell: Universal Text-Promptable Finding Classification in 3D Medical Images",
-      "authors": [
-        "Moritz Langenberg",
-        "Raphael Stock",
-        "Jonathan Suprijadi",
-        "Yannick Kirchhoff",
-        "Maximilian Rokuss",
-        "Tassilo Wald",
-        "Benjamin Hamm",
-        "David Zimmerer",
-        "Aditya Rastogi",
-        "Kai Schlamp",
-        "Philipp Vollmuth",
-        "Fabian Isensee",
-        "Constantin Ulrich Harsy",
-        "Klaus H. Maier-Hein"
-      ],
-      "abstract": "A radiologist reads a 3D scan at full resolution and chooses, for each finding, where to look: the kidney for a small cyst, the whole spleen to judge whether it is enlarged. Yet models that recognise many findings read all of them from the same views, fixed in advance: usually either the whole scan shrunk to a fixed grid, which loses fine detail, or a fixed list of organ crops. We introduce ClassTell, a universal text-promptable classifier for 3D medical images that reads each finding in its own window. Given a free-text finding such as \"steatosis\", it segments the structure where the finding would be seen (\"liver\"), named by an LLM or by the user, and scores the finding in a window around its own mask at native resolution. Trained only on public data, 65k annotated CT and MR images for segmentation and 38k report-CT pairs for classification, ClassTell sets a new state of the art in mean macro AUROC over five public test sets and an external cohort from University Hospital Bonn: its 82.4 exceeds the 77.4 of the strongest baseline, which trains mostly on private data. In our ablations, letting the encoder see a window around the structure instead of only its mask adds 3.2 points, while letting it see the whole scan shrunk to a fixed grid instead adds nothing; segmentation pre-training adds 7.7. Segmentation thus helps twice: it places the view and makes the features diagnostic. Code is available at: https://github.com/MIC-DKFZ/ClassTell",
-      "pdf_url": "https://arxiv.org/pdf/2612.01524v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.01524v1",
-      "published": "2026-12-01T10:58:52Z",
-      "updated": "2026-12-01T10:58:52Z",
-      "categories": [
-        "cs.CV",
-        "cs.AI"
       ]
     }
   ]

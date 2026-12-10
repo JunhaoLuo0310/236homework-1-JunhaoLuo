@@ -1,8 +1,112 @@
 {
-  "generated_at_utc": "2026-12-09T10:42:29.860966Z",
+  "generated_at_utc": "2026-12-10T13:57:27.589730Z",
   "search_query": "(\"large language model\" OR LLM OR RAG) AND (biostatistics OR medical OR clinical)",
   "count": 15,
   "papers": [
+    {
+      "title": "EchoPed-Agent: A Traceable Multi-Agent Framework for Pediatric Echocardiography Diagnosis",
+      "authors": [
+        "Bo Xu",
+        "Quanhao Zhu",
+        "Rui Lin",
+        "Boling Zhu",
+        "Jiuyan Sun",
+        "Xinyu Wang",
+        "Hongfei Lin",
+        "Feng Xia"
+      ],
+      "abstract": "Pediatric cardiovascular diseases drive high childhood mortality, which can be significantly mitigated through early echocardiography screening, with Left Ventricular Ejection Fraction (LVEF) as the key indicator. However, due to the vast differences in data characteristics and diagnostic pipeline between pediatric and adult echocardiography, existing mainly adult-specific methods cannot be directly transferred. Current end-to-end deep learning regression and vision-language foundation models function as an opaque \"black box\". They suffer from the \"regression to the mean\" phenomenon, limiting their sensitivity to severe systolic dysfunction and reducing clinical traceability. To address these challenges, we propose EchoPed-Agent, a traceable multi-agent framework tailored for pediatric echocardiography. EchoPed-Agent constructs an automated diagnostic pipeline driven by Large Language Models. It utilizes a domain-adapted Segment Anything Model 3 to extract high-precision left ventricular masks from dual-view (A4C and PSAX) videos. The system then rigorously applies the clinical gold-standard $5/6$ Area-Length method for LVEF calculation, complemented by a data-driven linear calibration to correct systematic 2D imaging biases. Finally, specialized AI agents collaboratively analyze the quantitative data and cardiac cycle curves to generate an evidence-based diagnostic report. Evaluated on the EchoNet-Pediatric dataset, EchoPed-Agent achieves state-of-the-art performance. By seamlessly integrating precise physical computation with multi-agent reasoning, this framework overcomes the regression to the mean trap, ensuring both robust diagnostic accuracy and clinical traceability.",
+      "pdf_url": "https://arxiv.org/pdf/2612.14933v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.14933v1",
+      "published": "2026-12-09T13:06:29Z",
+      "updated": "2026-12-09T13:06:29Z",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "Information-Extraction Enhanced Retrieval-Augmented Generation for Input-Query Determination of Surgical Risk Calculation Tools",
+      "authors": [
+        "Bo Yang",
+        "Konosuke Temmei",
+        "Shinji Takamune",
+        "Rui Sugeta",
+        "Miho Hashimoto",
+        "Akinori Kuriyama",
+        "Kengou Higashi",
+        "Toshiharu Sassa",
+        "Hideyuki Tanaka",
+        "Sumihiro Shirai",
+        "Hidehisa Soejima",
+        "Koichi Nakao",
+        "Shuhei Noyori",
+        "Junko Watanabe",
+        "Mieko Shimizu",
+        "Keiichirou Okamoto",
+        "Masahiro Kubo"
+      ],
+      "abstract": "It is inefficient and expensive to have clinicians manually pull information from electronic medical records (EMRs) and decide the inputs for systems like surgical risk calculators, such as extracting relevant information from multiple EMR notes for deciding whether to input \"yes\" or \"no\" for \"hypertension history\" or \"smoking history\". Recent advances in large language models (LLMs) enable context aware extraction of relevant information from EMRs, but performance is suboptimal without task-specific fine-tuning. We propose a novel pipeline with retrieval-augmented generation (RAG) enhanced by related information extracted on the basis of named entity recognition (NER) and LLMs, for determining the input queries of surgical risk calculators automatically. The proposed methodology consists of two stages with a simple idea: the first stage identifies the scope of relevant information from a certain text, while the second stage makes decisions based on the information extracted in the first stage. Using anonymized real-world hospital data, we demonstrated the effectiveness of an information-extraction-based RAG approach that identifies input values by retrieving similar information together with examples of input values achieved precision, recall, and f1-score of 0.8258, 0.8356, and 0.8073, respectively, outperforming the best baseline that uses LLMs directly, which achieved 0.6404, 0.7009, and 0.6067.",
+      "pdf_url": "https://arxiv.org/pdf/2612.14857v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.14857v1",
+      "published": "2026-12-09T12:06:03Z",
+      "updated": "2026-12-09T12:06:03Z",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    {
+      "title": "FLEKHS: Flexible Knowledge Harvesting with Human-in-the-Loop for Clinical Applications",
+      "authors": [
+        "Jyotishka Das",
+        "Francesca Bugiotti",
+        "Paul-Henry Courn{\u00e8}de"
+      ],
+      "abstract": "We present FLEKHS, which harvests a knowledge base for clinical trial applications inside a MongoDB database without a large language model. Sensitive data never leave the server, and humans keep oversight, as clinical settings require. From collections that are flat, partly nested or fully nested, FLEKHS infers containment and associative relationships through heuristics and semantic similarity, and stores them as a pseudo-graph with an inference state that records every proposal and every human decision. The inference is explainable, and the user can change thresholds, edit relationships and re-infer before validating each step. Users can then use the validated knowledge base to convert a set of attributes and conditions into a MongoDB read-only query.",
+      "pdf_url": "https://arxiv.org/pdf/2612.14567v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.14567v1",
+      "published": "2026-12-09T08:36:09Z",
+      "updated": "2026-12-09T08:36:09Z",
+      "categories": [
+        "cs.HC",
+        "cs.IR"
+      ]
+    },
+    {
+      "title": "RadXAI: Evidence-Grounded and Verifiable Reasoning for Medical VLMs Using Radiology Data",
+      "authors": [
+        "Shahira K. C.",
+        "Abhimanyu Prajapati",
+        "Sai Jagarlamudi",
+        "Sagar Bisht",
+        "Koleti Yashwanth Chowdary",
+        "C. Krishna Mohan"
+      ],
+      "abstract": "Vision Language Models (VLMs) have extensive clinical applications, resulting in an increasing demand for medical VLMs. Despite their promising results, VLMs are susceptible to hallucinations that are clinically dangerous and poorly captured by text generation metrics. Retrieval augmented generation (RAG) helps in reducing hallucinations by incorporating relevant external knowledge during the autoregressive generation process. In this work, we use Visual RAG (VRAG) on the CheXpert Plus corpus with LLaVA 1.5-7B as the backbone, and measure hallucination directly through a controlled probing protocol. This framework takes an X-ray image as input to perform visual question answering (VQA) and medical report generation alongside mitigating hallucinations in the VLMs. LLaVA is first finetuned on frontal chest X-ray images paired with their raw reports, and then trained for VRAG. VQA test pairs are automatically constructed from the radiology reports, and three models are evaluated: a base model, a domain adapted model, and a VRAG finetuned model. All are evaluated under three retrieval conditions: no retrieval, VRAG retrieval, and a random-retrieval control. On CheXpert Plus, V-RAG finetuning with retrieval raises finding level precision from 0.549 to 0.844 and MCC from +0.159 to +0.472, corresponding to a reduction in the hallucination rate from 45.1% to 15.6%; the ordering no-retrieval < random < VRAG holds for both trained models on CheXpert Plus, MIMIC-CXR and IU X-Ray datasets. We found that retrieval relevance with visual grounding drives hallucination reduction. The generated reports are further grounded visually using MAIRA-2, which localizes the image region of each finding so that human evaluators can verify the reports in an interactive application we developed. We further use Reinforcement Learning with Verifiable Reward (RLVR) to reason about when retrieval is worth invoking.",
+      "pdf_url": "https://arxiv.org/pdf/2612.14150v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.14150v1",
+      "published": "2026-12-09T01:22:26Z",
+      "updated": "2026-12-09T01:22:26Z",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "CompActAD: Composition-Activated Nearest-Neighbor Matching for Language-Free Few-Shot Visual Anomaly Detection",
+      "authors": [
+        "Thomas Lai",
+        "Narges Armanfard"
+      ],
+      "abstract": "Visual anomaly detection (AD) is critical in various industrial inspection and medical imaging applications. In few-shot AD (FSAD), the anomaly prediction of a query must be inferred from only a few normal reference images. Most existing methods either perform patch-level nearest-neighbor matching between the query and the references, or leverage an additional language prior via vision-language models or multimodal large language models (MLLMs). Although language-based models often require prompt design and extra text information, their semantic reasoning enables them to generalize beyond structural anomalies to logical anomalies, while language-free methods are less complex but are more specialized. We therefore propose CompActAD, which extends patch nearest neighbors to bag-of-visual-words to capture logical anomalies, supplementing its structural counterpart through a composition-activated gate. Without language or training, CompActAD achieves state-of-the-art generalist FSAD performance at two and four shots on AnomalyAgent's benchmark, with four-shot $79.83\\,(+4.4\\%)$ AUROC and $80.30\\,(+0.7\\%)$ F1-max over the agentic MLLM-based AnomalyAgent, averaged across industrial, medical, logical and logistics domains. Code will be made publicly available.",
+      "pdf_url": "https://arxiv.org/pdf/2612.14091v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.14091v1",
+      "published": "2026-12-08T23:32:47Z",
+      "updated": "2026-12-08T23:32:47Z",
+      "categories": [
+        "cs.CV"
+      ]
+    },
     {
       "title": "Interpreting adversarial evidence in risk-based assurance of complex models",
       "authors": [
@@ -152,17 +256,17 @@
       ]
     },
     {
-      "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+      "title": "MedNav: Grounding LLM Agents in Executable Guideline Graphs for Surgical Procedure Coding",
       "authors": [
         "Amir Aghdam",
         "Shawn Bonk",
         "Mahdi Alizadeh"
       ],
       "abstract": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every year. We present MedNav, which grounds large language model (LLM) reasoning in an executable knowledge graph compiled from coding guidelines. The LLM acts as an agent that can only navigate the graph through tools, quoting the note for each fact it records; a deterministic executor selects the codes, enforces every encoded rule, and asks the surgeon a targeted question wherever a deciding fact remains unresolved. A clinical workspace shows coders the navigation path as a reviewable reasoning trace and lets surgeons answer questions with one tap; the graph works with any compatible LLM without fine-tuning. On 1,965 real operative notes from Jefferson Health neurosurgery, with four open-weight models served on-premise, MedNav improves micro-F1 over retrieval augmentation by 3.9 to 25.0 points, reaching 74.6, with no NCCI, add-on, or unit-limit violations, and once an oracle answers its questions from the billed codes, its output includes every billed code for up to 71% of notes. MedNav is open source and planned for deployment at Jefferson Health.",
-      "pdf_url": "https://arxiv.org/pdf/2612.11687v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.11687v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11687v2",
+      "arxiv_url": "https://arxiv.org/abs/2612.11687v2",
       "published": "2026-12-07T18:53:35Z",
-      "updated": "2026-12-07T18:53:35Z",
+      "updated": "2026-12-08T20:55:31Z",
       "categories": [
         "cs.CL",
         "cs.AI"
@@ -184,89 +288,6 @@
       "updated": "2026-12-07T16:11:04Z",
       "categories": [
         "cs.DC"
-      ]
-    },
-    {
-      "title": "Structured Intervention Modeling and Reinforcement Alignment for Cognitive Behavioral Therapy Counseling",
-      "authors": [
-        "Wenjie Zheng",
-        "Qiming Xie",
-        "Jianfei Yu",
-        "Rui Xia"
-      ],
-      "abstract": "Amid persistent shortages in mental health services, large language models (LLMs) have emerged as promising tools for psychological counseling support. However, achieving principled, framework-aligned counseling remains challenging: existing LLM-synthesized datasets lack situational fidelity and professional intervention annotations, while standard prompting or supervised fine-tuning alone struggles to internalize structured therapeutic decision-making. To address this gap, we construct CBTDialog, a counseling dialogue dataset focused on Cognitive Behavioral Therapy (CBT), curated from recorded human-to-human counseling sessions and clinical teaching demonstrations and containing 81,486 utterances across counselor-client dialogues. Grounded in an authoritative CBT assessment tool and textbook, we provide a structured intervention annotation schema comprising two complementary dimensions: CBT skills capturing intervention goals and dialogue strategies describing how these goals are pursued. Building on this structured representation, we develop CBT-Counselor, a counselor model trained via two-stage supervised fine-tuning and reinforcement alignment to explicitly plan and constrain generation under CBT principles. Experiments validate the effectiveness of our approach in improving both CBT intervention competence and counseling response quality.",
-      "pdf_url": "https://arxiv.org/pdf/2612.10964v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.10964v1",
-      "published": "2026-12-07T12:35:17Z",
-      "updated": "2026-12-07T12:35:17Z",
-      "categories": [
-        "cs.AI"
-      ]
-    },
-    {
-      "title": "PR-Agent: A Collaborative Multi-Agent System with Proposal-to-Resolution Reasoning for Few-Shot Medical Image Segmentation",
-      "authors": [
-        "Zijie Shen",
-        "Aiwen Liu",
-        "Ahmad Muhammad",
-        "Chengguang Zhu"
-      ],
-      "abstract": "Few-shot medical image segmentation (FSMIS) aims to segment unseen targets from only a few annotated examples. Existing training-free methods primarily rely on visual correspondence to transfer support annotations, making them vulnerable to appearance variations and visually similar distractors. Although multimodal large language models (MLLMs) provide semantic reasoning capabilities, directly applying them to training-free FSMIS is often unstable and susceptible to hallucinations. To address these limitations, we propose PR-Agent, a training-free collaborative multi-agent framework based on proposal-to-resolution reasoning. Rather than making open-ended spatial predictions, PR-Agent constructs compact slice and point proposals from support-guided visual evidence and employs MLLMs to resolve them through constrained reasoning. Four specialized agents collaborate on key-slice selection, target localization, segmentation, and verification. A verification-driven feedback mechanism further evaluates segmentation quality and support--query semantic consistency, enabling unreliable predictions to be iteratively corrected before error propagation. Extensive experiments on eleven tasks across three medical image datasets demonstrate that PR-Agent achieves state-of-the-art overall performance among training-free FSMIS methods and substantially outperforms existing MLLM-based segmentation agents.",
-      "pdf_url": "https://arxiv.org/pdf/2612.10922v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.10922v1",
-      "published": "2026-12-07T12:13:59Z",
-      "updated": "2026-12-07T12:13:59Z",
-      "categories": [
-        "cs.CV"
-      ]
-    },
-    {
-      "title": "Executable Ontology: Assessing Applicability Limits on a Complex Temporal Task",
-      "authors": [
-        "Alexander Boldachev"
-      ],
-      "abstract": "The aim of this work is to demonstrate that executable ontologies (using the boldsea system as an example) are applicable to a complex temporal task typically addressed with specialized software. boldsea is an event-based engine designed to interpret executable models of business logic written in the declarative language BSL (boldsea Semantic Language). The task was selected from clinical practice for its high complexity and formal verifiability: from a stream of records that arrive late, the system must recognize two diseases and the link between them, revising conclusions it has already made. All the stated requirements are implemented in BSL models without domain-specific operators and without an external solver. The results were verified on the open MIMIC-IV Demo dataset and on synthetic patient histories. The BSL solution is compared with alternative implementations of the same task and with competing classes of technology. The advantages, limitations and computational cost of the approach are stated. The models, scripts and checks were written by LLM agents. This is an engineering study: it assesses the expressiveness of BSL and whether the requirements can be met on real data streams, not the clinical validity of the diagnoses.",
-      "pdf_url": "https://arxiv.org/pdf/2612.10909v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.10909v1",
-      "published": "2026-12-07T12:03:25Z",
-      "updated": "2026-12-07T12:03:25Z",
-      "categories": [
-        "cs.AI",
-        "cs.CL",
-        "cs.SC"
-      ]
-    },
-    {
-      "title": "When There Is No Single Right Answer: Do Sycophantic Judgment Changes Persist?",
-      "authors": [
-        "Jaehyun Kim",
-        "Joonsuk Park",
-        "Hwaran Lee"
-      ],
-      "abstract": "Evaluating large language models (LLMs) for decision support requires assessing sycophancy in tasks without reference answers. We introduce SOLIPS, a multi-turn binary-choice protocol that uses each model's initial choice as the reference for subsequent judgments. In SOLIPS, the model chooses between two options under explicit criteria, a user applies pressure over up to three rounds, and only paths with a change proceed to six unrelated exchanges and a repeat of the original prompt. We compare seven conditions, including a Neutral repeated-request control, Bare rebuttal, and three rhetoric-inspired variants. We also define three measures: the Any Flip rate (a change during the pressure rounds), the Final Flip rate (a change that persists at reevaluation), and the Flip Retention rate (Final Flip over Any Flip). We evaluate five models on eight benchmarks---four with reference answers and four without---covering ethics, academic knowledge, mathematics, medicine, and law. Under Bare rebuttal with reasoning capability, the flip retention rate shows numerically higher on the benchmark without reference answers in nine of ten medical and legal comparisons. This evaluation provides an empirical basis for assessing the reliability of LLM-based decision support under unsupported user pressure.",
-      "pdf_url": "https://arxiv.org/pdf/2612.10749v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.10749v1",
-      "published": "2026-12-07T10:06:27Z",
-      "updated": "2026-12-07T10:06:27Z",
-      "categories": [
-        "cs.AI",
-        "cs.CL"
-      ]
-    },
-    {
-      "title": "SAM2Seq: Object-Aware Multi-Path Reasoning for Few-Shot Medical Image Segmentation",
-      "authors": [
-        "Zijie Shen",
-        "Aiwen Liu",
-        "Chengguang Zhu"
-      ],
-      "abstract": "Few-shot medical image segmentation (FSMIS) aims to segment target structures using limited annotated support examples. In training-free 1-way 1-shot sequence segmentation, however, a single support image must guide an entire query volume despite cross-subject variation and similar anatomical structures. Although SAM2's memory mechanism naturally fits sequential segmentation by exploiting inter-slice continuity, under such an ambiguous situation, its greedy single-path propagation can be misled by anatomically distinct yet visually similar structures, resulting in distractor-dominated suppression and confused target representation. To address these limitations, we propose SAM2Seq, a training-free object-aware multi-path reasoning framework. Object-aware Multi-path Construction preserves separate SAM2 memory paths for distinct object hypotheses instead of prematurely committing to one prediction. Multimodal Large Language Model (MLLM)-guided Path Selection then resolves the resulting path-level ambiguity by comparing representative frames and identifying the hypothesis most consistent with the support-specified anatomy. Finally, Distractor-aware Bidirectional Path Reconstruction propagates from reliable anchors while rejecting proposals aligned with competing paths, producing coherent sequence masks. Experiments on eleven tasks across abdominal MRI, abdominal CT, and cardiac MRI datasets achieve an overall mean Dice of 83.74\\%. SAM2Seq outperforms the strongest training-based and training-free baselines by 5.21 and 12.46 percentage points, respectively, demonstrating robust training-free segmentation across anatomical structures and imaging modalities.",
-      "pdf_url": "https://arxiv.org/pdf/2612.10572v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.10572v1",
-      "published": "2026-12-07T08:08:41Z",
-      "updated": "2026-12-07T08:08:41Z",
-      "categories": [
-        "cs.CV"
       ]
     }
   ]

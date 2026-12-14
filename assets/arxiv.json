@@ -1,8 +1,61 @@
 {
-  "generated_at_utc": "2026-12-13T12:47:08.828516Z",
+  "generated_at_utc": "2026-12-14T13:26:31.242783Z",
   "search_query": "(\"large language model\" OR LLM OR RAG) AND (biostatistics OR medical OR clinical)",
   "count": 15,
   "papers": [
+    {
+      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+      "authors": [
+        "Jo\u00e3o Viterbo Vieira",
+        "Jos\u00e9 P. Carvalho",
+        "A. Pedro Aguiar"
+      ],
+      "abstract": "Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit. The performance of LLM-based systems depends both on model weights and on their harness, the set of mechanisms that determines what information is stored, retrieved, and presented to the model. Context engineering seeks to optimize these inputs at inference time, but harness design still depends heavily on manual decisions. We introduce HarnessKG, a method that improves an LLM's performance by evolving its external memory, structured as a knowledge hypergraph. The system uses an evolutionary loop in which memory candidates are modified, evaluated by the model itself on validation data, and selected only when there is empirical evidence that the change improves performance. In this way, the structure and content of memory themselves become objects of search and optimization. Across medical, chemical, and legal benchmarks, HarnessKG improves accuracy over prompting the frozen model without memory. It achieves the highest observed accuracy on each benchmark among the retrieval methods evaluated and the highest average accuracy among the harness optimization methods evaluated under a shared protocol. The selected knowledge hypergraphs also improve a second frozen model's average accuracy when transferred unchanged. These findings show that task knowledge acquired through experience can be inspected and reused across models.",
+      "pdf_url": "https://arxiv.org/pdf/2612.19018v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.19018v1",
+      "published": "2026-12-11T18:56:09Z",
+      "updated": "2026-12-11T18:56:09Z",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "LesionCompass: Probing Location Understanding in Text-Prompted 3D Medical Models",
+      "authors": [
+        "Th\u00e9o Danielou",
+        "Antoine Saporta",
+        "Pierre Manceron",
+        "Corentin Dancette"
+      ],
+      "abstract": "In medical imaging, text-prompted 3D segmentation models and 3D vision--language models (VLMs) promise natural-language interaction for radiologists, yet their benchmarks name organs or lesion classes or use whole reports, so whether they use anything beyond a class name remains untested. We test this with prompts that differ only in the location they state, following radiological conventions. LesionCompass converts lesion segmentation datasets into prompts and questions built so that each designates exactly its target lesions, and a model ignoring the location is penalized. Applied to AbdomenAtlas 3.0 and LIDC-IDRI, it yields LesionLoc-BodyCT: 4,257 CT scans, 14,737 lesions across five thoracic and abdominal organs, 60,877 text--mask pairs and 37,167 questions. Zero-shot, most dedicated models we tested fail to use the stated location, whereas a frontier LLM agent can, and training on LesionLoc-BodyCT partly closes this gap. LesionCompass' code and LesionLoc-BodyCT's data are publicly available at https://github.com/raidium-med/LesionCompass.",
+      "pdf_url": "https://arxiv.org/pdf/2612.18862v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.18862v1",
+      "published": "2026-12-11T17:15:46Z",
+      "updated": "2026-12-11T17:15:46Z",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "HPV vaccine hesitancy in Reddit discussions before, during, and after the COVID-19 pandemic: An analysis using large language models",
+      "authors": [
+        "Seok Won Jin",
+        "Seojin Kim",
+        "Chad Melton",
+        "Sohye Lee",
+        "Yong Yang",
+        "Myounggyu Won"
+      ],
+      "abstract": "Background: Human papillomavirus (HPV) causes six types of cancer, yet U.S. HPV vaccine uptake remains suboptimal, which has been associated with vaccine hesitancy. The COVID-19 pandemic may have exacerbated hesitancy, but few studies have examined HPV vaccine hesitancy before, during, and after the pandemic. Measuring hesitancy on social media relies on manual coding; open-weight large language models (LLMs) may reduce this burden. We compared HPV vaccine hesitancy on Reddit across these periods and assessed how consistently open-weight LLMs classify it.\n  Methods: In this retrospective study, we collected 10,195 HPV-related entries from 27 Reddit communities and retained 7,687 after relevance screening. Entries were assigned to pre-COVID (January 2018-January 2020), COVID (February 2020-May 5, 2023), and post-COVID (May 6, 2023-December 2024) periods. Four open-weight LLMs classified confidence and complacency hesitancy as defined in the 3Cs (confidence, complacency, convenience) model. Models were validated against two coders on 100 held-out entries.\n  Results: Hesitancy declined from 29.6% (95% CI 27.5-31.7) pre-COVID to 25.2% (23.6-26.8) during COVID and 21.5% (20.1-23.0) post-COVID; all four models showed this decline. The COVID-period decline mostly reflected a shift in community mix; the post-COVID decline did not. Hesitancy halved in medical communities but remained high in vaccine-focused communities. Replies to hesitant comments were more often hesitant, but no more than expected from shared community and period. Ensemble-coder kappa was 0.38 and 0.46 for confidence (coder-coder 0.24) and 0.03 and 0.18 for complacency.\n  Conclusions: Small open-weight LLMs guided by the 3Cs model may be a promising approach to monitoring HPV vaccine hesitancy on social media, particularly confidence hesitancy. Complacency classification needs clearer coding frameworks and validation.",
+      "pdf_url": "https://arxiv.org/pdf/2612.17620v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.17620v1",
+      "published": "2026-12-10T20:13:43Z",
+      "updated": "2026-12-10T20:13:43Z",
+      "categories": [
+        "cs.CY"
+      ]
+    },
     {
       "title": "Do LLMs Notice Implausible Tabular Values During Prediction?",
       "authors": [
@@ -243,57 +296,6 @@
       "categories": [
         "cs.CV",
         "cs.AI"
-      ]
-    },
-    {
-      "title": "CompActAD: Composition-Activated Nearest-Neighbor Matching for Language-Free Few-Shot Visual Anomaly Detection",
-      "authors": [
-        "Thomas Lai",
-        "Narges Armanfard"
-      ],
-      "abstract": "Visual anomaly detection (AD) is critical in various industrial inspection and medical imaging applications. In few-shot AD (FSAD), the anomaly prediction of a query must be inferred from only a few normal reference images. Most existing methods either perform patch-level nearest-neighbor matching between the query and the references, or leverage an additional language prior via vision-language models or multimodal large language models (MLLMs). Although language-based models often require prompt design and extra text information, their semantic reasoning enables them to generalize beyond structural anomalies to logical anomalies, while language-free methods are less complex but are more specialized. We therefore propose CompActAD, which extends patch nearest neighbors to bag-of-visual-words to capture logical anomalies, supplementing its structural counterpart through a composition-activated gate. Without language or training, CompActAD achieves state-of-the-art generalist FSAD performance at two and four shots on AnomalyAgent's benchmark, with four-shot $79.83\\,(+4.4\\%)$ AUROC and $80.30\\,(+0.7\\%)$ F1-max over the agentic MLLM-based AnomalyAgent, averaged across industrial, medical, logical and logistics domains. Code will be made publicly available.",
-      "pdf_url": "https://arxiv.org/pdf/2612.14091v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.14091v1",
-      "published": "2026-12-08T23:32:47Z",
-      "updated": "2026-12-08T23:32:47Z",
-      "categories": [
-        "cs.CV"
-      ]
-    },
-    {
-      "title": "Interpreting adversarial evidence in risk-based assurance of complex models",
-      "authors": [
-        "Domenic Di Francesco",
-        "Adam Sobey",
-        "Christopher Nathan"
-      ],
-      "abstract": "Complex models, including deep neural networks, reinforcement learning policies, learned surrogates, large language models and other foundation models are increasingly deployed where their outputs have significant consequences: interpreting medical images, controlling vehicles, screening inspection data, or acting as agents that write and execute code. AI policy states what assurance of such models should achieve, but generally not how to demonstrate it. Adversarial methods, which deliberately search for conditions that cause failure, can provide part of this missing technical detail.\n  This paper makes two contributions. Firstly, it provides a review of methods within a single formulation, grouped into four families by the information they provide: finding, characterising, estimating and bounding failures. Secondly, it relates this information to the requirements of an assurance case: that risk (combining reliability and resilience analyses) is tolerable.\n  Robustness, widely reported in scientific literature, is an insufficient measure for risk-based assurance, and evidence from an adversarial method is limited by its capability, analogously to how the value of inspection of a physical asset is limited by the performance of its sensing technology. Explainability complements adversarial testing, by revealing structure that testing can then quantify.\n  In a worked example of two competing models, it was demonstrated that a rank-ordering of competing models by robustness will not necessarily match their reliability ordering.",
-      "pdf_url": "https://arxiv.org/pdf/2612.13586v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.13586v1",
-      "published": "2026-12-08T17:45:40Z",
-      "updated": "2026-12-08T17:45:40Z",
-      "categories": [
-        "stat.AP"
-      ]
-    },
-    {
-      "title": "Multimodal large language models can match human raters when comparing the quality of photoacoustic images",
-      "authors": [
-        "Janek Gr\u00f6hl",
-        "Bruna Cotrufo",
-        "Rakshana Murugan",
-        "Francis Kalloor Joseph",
-        "Kristen Meiburger"
-      ],
-      "abstract": "Multimodal large language models (MLLMs) increasingly read medical images, but photoacoustic (PA) images are rare in training data. We benchmarked eleven MLLMs on 436 human-labelled images from nine PA datasets, rating single images and comparing two versions of an object (two-alternative forced choice, 2AFC). The models named PA as the modality in only 6\\% of answers, mostly taking it for ultrasound, MRI or CT. Rating single images, open models agreed weakly with human rankings (Kendall $\u03c4_b$ = 0.13--0.26) and proprietary models moderately (0.33--0.51), below the within-object agreement between raters (0.67). In 2AFC, some proprietary models reached human level (0.59--0.75). Agreement was highest for image-domain degradations and lowest for reconstruction methods, for models and raters alike. Fine-tuning two small open models raised agreement on their training datasets (median 0.15 to 0.95), but not on unseen ones. MLLMs compare PA image quality like humans but cannot yet rate single images reliably.",
-      "pdf_url": "https://arxiv.org/pdf/2612.13242v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.13242v1",
-      "published": "2026-12-08T14:14:17Z",
-      "updated": "2026-12-08T14:14:17Z",
-      "categories": [
-        "cs.CV",
-        "eess.IV",
-        "physics.med-ph"
       ]
     }
   ]

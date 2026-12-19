@@ -1,301 +1,329 @@
 {
-  "generated_at_utc": "2026-12-14T13:26:31.242783Z",
+  "generated_at_utc": "2026-12-19T04:40:58.676482Z",
   "search_query": "(\"large language model\" OR LLM OR RAG) AND (biostatistics OR medical OR clinical)",
   "count": 15,
   "papers": [
     {
-      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+      "title": "Comparing approaches to screening for cognitive impairment during sleep studies in the George B. Moody PhysioNet Challenge 2026",
       "authors": [
-        "Jo\u00e3o Viterbo Vieira",
-        "Jos\u00e9 P. Carvalho",
-        "A. Pedro Aguiar"
+        "Xavier A Velez",
+        "Audrey Weigle",
+        "Qichen Li",
+        "Zuzana Koscova",
+        "Haoqi Sun",
+        "Shenghan Wen",
+        "Umakanth Katwa",
+        "Robert Thomas",
+        "Dennis Hwang",
+        "Lynn M Trotti",
+        "Emmanuel Mignot",
+        "Reza Sameni",
+        "Samaneh Nasiri",
+        "M Brandon Westover",
+        "Yashar Kiarashi",
+        "Matthew A Reyna",
+        "Gari D Clifford"
       ],
-      "abstract": "Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit. The performance of LLM-based systems depends both on model weights and on their harness, the set of mechanisms that determines what information is stored, retrieved, and presented to the model. Context engineering seeks to optimize these inputs at inference time, but harness design still depends heavily on manual decisions. We introduce HarnessKG, a method that improves an LLM's performance by evolving its external memory, structured as a knowledge hypergraph. The system uses an evolutionary loop in which memory candidates are modified, evaluated by the model itself on validation data, and selected only when there is empirical evidence that the change improves performance. In this way, the structure and content of memory themselves become objects of search and optimization. Across medical, chemical, and legal benchmarks, HarnessKG improves accuracy over prompting the frozen model without memory. It achieves the highest observed accuracy on each benchmark among the retrieval methods evaluated and the highest average accuracy among the harness optimization methods evaluated under a shared protocol. The selected knowledge hypergraphs also improve a second frozen model's average accuracy when transferred unchanged. These findings show that task knowledge acquired through experience can be inspected and reused across models.",
-      "pdf_url": "https://arxiv.org/pdf/2612.19018v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.19018v1",
-      "published": "2026-12-11T18:56:09Z",
-      "updated": "2026-12-11T18:56:09Z",
+      "abstract": "Sleep disturbances are associated with early neurodegeneration, and polysomnography (PSG) captures electrocortical, motor, autonomic, and respiratory physiology that may contain biomarkers of cognitive decline. The George B. Moody PhysioNet Challenge 2026 asked teams to predict mild cognitive impairment, Alzheimer's disease, or dementia one to six years after a clinical PSG. Submissions were evaluated using age-conditioned AUROC (AC-AUROC) on data from a held-out institution. Identical data and evaluation across teams enabled comparison of modeling choices. We analyzed 41 submissions by tracing training and inference code with large language model assistance and manual verification. A 26-item rubric captured architecture, training objectives, signal and annotation inputs, and demographics. A five-class architectural taxonomy explained 26% of performance-rank variance, and we profiled 700 library calls. Teams combining classical machine learning with custom neural networks, without pretrained foundation models, achieved the highest AC-AUROC (mean 0.70 vs. 0.61-0.65; FDR-adjusted q = 0.018). Custom representation learning had the strongest positive association with performance (FDR-adjusted q = 0.002), whereas frozen foundation models showed no detectable association. Electrooculography input was negatively associated with performance, potentially reflecting broad multimodal input without an effective integration strategy. Fusion modeling with ECG or EMG was positively associated with performance. Similarity in library calls tracked similarity in performance (Mantel r = 0.20; p = 0.002). The best submissions achieved AC-AUROC below 0.75, suggesting that a single night of PSG contains information associated with future cognitive impairment but may not yet support reliable screening.",
+      "pdf_url": "https://arxiv.org/pdf/2612.29308v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.29308v1",
+      "published": "2026-12-17T18:15:51Z",
+      "updated": "2026-12-17T18:15:51Z",
+      "categories": [
+        "q-bio.QM",
+        "cs.LG",
+        "eess.SP"
+      ]
+    },
+    {
+      "title": "ClinTRACE: Benchmarking Clinical Reasoning as Evidence Accumulates",
+      "authors": [
+        "Zhiwen You",
+        "Austin C. Rezigh",
+        "Zihui Yun",
+        "Alec B. Rezigh",
+        "Saman Nematollahi",
+        "Yue Guo"
+      ],
+      "abstract": "AI-assisted clinical decision support requires large language models (LLMs) to reason and make decisions as evidence accumulates, rather than merely predict final diagnoses. However, existing benchmarks rarely provide expert reasoning traces aligned with the evidence available at each stage, making it difficult to assess how models reason and adapt to new information. To address this gap, we introduce ClinTRACE, a longitudinal clinical reasoning benchmark built from live, multi-expert discussions of real-world cases. Unlike retrospective rationales, these discussions capture physicians' reasoning before subsequent findings are revealed, providing a direct reference for evaluating how clinical reasoning evolves over time. Using a physician co-designed taxonomy and an audited data-extraction pipeline, we structure these discussions into time-aligned trajectories that link available evidence to expert interpretations, hypothesis updates, and proposed actions. The dataset includes 1,464 public cases with 84,044 atomic reasoning steps, plus 184 non-public cases reserved for evaluation. We formulate five complementary tasks to evaluate longitudinal clinical reasoning, covering progressive diagnosis and reasoning, action planning, hypothesis tracking, evidence--hypothesis relation prediction, and clinical statement typing. Evaluation of 11 general-purpose and medical LLMs reveals a substantial gap between diagnostic accuracy and the ability to capture expert reasoning. The leading model achieves 76.7% top-5 diagnostic accuracy but only 33.3% reasoning comprehensiveness. Supervised fine-tuning improves selected longitudinal reasoning capabilities and shows promising transfer beyond ClinTRACE, with diagnostic gains on two external benchmarks.",
+      "pdf_url": "https://arxiv.org/pdf/2612.29148v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.29148v1",
+      "published": "2026-12-17T17:04:41Z",
+      "updated": "2026-12-17T17:04:41Z",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    {
+      "title": "Artificial intelligence assistant versus manual search of national and local clinical guidelines by doctors (Clinical Arena): randomised crossover study",
+      "authors": [
+        "Samuel Thio",
+        "David Tang",
+        "Gordon Forbes",
+        "James Roberts",
+        "Joseph Mayhew",
+        "Armaan Wallia",
+        "Titus Murphy",
+        "Justin Healy",
+        "Saif Latifi",
+        "Daniel Stahl",
+        "Thomas Searle",
+        "James T H Teo",
+        "Yali Du",
+        "Richard Dobson"
+      ],
+      "abstract": "Objective: To evaluate the effect of an artificial intelligence (AI) assistant that retrieves national and local guidelines, compared with manual search of the same guidelines, on the speed, accuracy and safety of doctors' answers to clinical questions. Design: Randomised, counterbalanced crossover study using written clinical vignettes. Setting: Online, United Kingdom, August to November 2026. Participants: 156 practising doctors (60 general practitioners, 68 general practice trainees, 28 in other specialties). Interventions: Each doctor was assigned six vignettes: three with a large language model assistant that retrieved and cited the guidance, and three matched vignettes by manual search of the same guidance. Main outcome measures: Time to answer (primary); accuracy (scored 0 to 2, non-inferiority margin odds ratio 0.67), safety and confidence. Markers were masked to study arm. Results: Doctors gave 842 answers; a timer fault left time recorded for 453 (54%). Median time was 121 seconds with the assistant and 158 seconds with manual search (time ratio 0.74, 95% CI 0.63 to 0.88). Answers were fully correct in 243/420 (58%) v 196/422 (46%) (odds ratio 1.78, 1.30 to 2.44), meeting non-inferiority and superiority. Unsafe answers were less common with the assistant (3.3% v 7.6%; odds ratio for a safe answer 3.38, 1.50 to 7.64), and doctors were more confident (odds ratio 1.82, 1.27 to 2.60). In an exploratory analysis, the assistant's own advice was fully correct in 312/353 conversations (88%). Conclusion: In doctors answering written vignettes, an AI assistant that retrieved and cited national and local guidelines reduced time to answer, improved accuracy and safety, and increased confidence, compared with manual search. Time was missing for 46% of answers, so the estimate for time should be interpreted with caution.",
+      "pdf_url": "https://arxiv.org/pdf/2612.29127v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.29127v1",
+      "published": "2026-12-17T16:51:58Z",
+      "updated": "2026-12-17T16:51:58Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.HC"
+      ]
+    },
+    {
+      "title": "Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling",
+      "authors": [
+        "Shihao Xu",
+        "Mingcong Zuo",
+        "Xinying Zhang",
+        "Zhenlin Zhang",
+        "Jiani Cheng",
+        "Wenbo Wang",
+        "Weiling Chen",
+        "Yuqi Zhang",
+        "Yuting Yan",
+        "Jingwen Jin",
+        "Haiyang Geng",
+        "Dongjie Tao",
+        "Minghao Wang"
+      ],
+      "abstract": "Large language models (LLMs) are increasingly deployed for mental-health support. Most existing benchmarks, however, focus on single-session dialogues, static reconstructions, or text-only interactions, falling short of evaluating therapeutic continuity across a full course of care. We introduce Omni-PsyBench, a Chinese-language benchmark for evaluating both text and speech language models in simulated multi-session cognitive behavioral therapy (CBT). We simulated a client grounded in diverse profiles that maintains persistent memory and evolving affective and cognitive states across sessions. To assess longitudinal competence, we built a multidimensional evaluation framework integrating clinical instruments with goal-oriented, client-state, and safety measures, refined via expert calibration and examined across multiple automated judges. We evaluated 22 text models and 11 speech systems, and we found frontier models were rated highly on empathy, yet rated relatively low among the CBT skills. We also observed that native interactive speech systems still trail cascaded text-to-speech pipelines, underscoring substantial room for improvement in end-to-end spoken counseling. By unifying stateful multi-session simulation, stage-aware clinical evaluation, and text-and-speech benchmarking, Omni-PsyBench provides a principled testbed for longitudinal, multimodal AI counseling systems. We release our evaluation code at https://github.com/Lingxi-mental-health/Omni-PsyBench",
+      "pdf_url": "https://arxiv.org/pdf/2612.28948v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.28948v1",
+      "published": "2026-12-17T15:38:24Z",
+      "updated": "2026-12-17T15:38:24Z",
       "categories": [
         "cs.AI",
+        "cs.HC"
+      ]
+    },
+    {
+      "title": "$M^3$-DETECT: Black-Box Auditing of Benchmark Contamination in Medical Multimodal Large Language Models",
+      "authors": [
+        "Yuezhe Yang",
+        "Xingbo Dong",
+        "Hao Wang",
+        "Zhe Jin",
+        "Jinman Kim",
+        "Lei Bi"
+      ],
+      "abstract": "Benchmark contamination can overstate the performance of medical multimodal large language models (MLLMs), yet independent evaluators rarely have access to model internals or training corpora. Generated reports alone are difficult to interpret because radiology templates, prompt sensitivity, and language familiarity can all resemble training-data reuse. We present $M^3$-DETECT, a black-box audit that uses only generated responses and organizes the analysis into three layers. Layer 1 measures recovery of distinctive content from a candidate report. Layer 2 tests whether this recovery persists across prompts and remains clinically consistent according to an external labeler. Layer 3 examines whether the signal follows the image-report association using matched, no-image, and clinical-decoy queries. Controlled correct-versus-shuffled pairing experiments and reverse queries test this attribution. Across controlled experiments, preserved image-report pairings produced a repeatable attribution signal. Shuffling suppressed this signal, and querying the image assigned during training restored it. The result was consistent across independent training runs and transferred across models and datasets, while detectability varied with exposure strength and model configuration. With frozen thresholds, the full pipeline yielded no observed false positives on held-out controls. Code available: https://github.com/Bean-Young/M3-DETECT",
+      "pdf_url": "https://arxiv.org/pdf/2612.28670v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.28670v1",
+      "published": "2026-12-17T13:33:44Z",
+      "updated": "2026-12-17T13:33:44Z",
+      "categories": [
         "cs.LG"
       ]
     },
     {
-      "title": "LesionCompass: Probing Location Understanding in Text-Prompted 3D Medical Models",
+      "title": "A Benchmarking and Evaluation Framework for Measuring the Performance of Large Language Models in Open-Ended Medical Question Answering",
       "authors": [
-        "Th\u00e9o Danielou",
-        "Antoine Saporta",
-        "Pierre Manceron",
-        "Corentin Dancette"
+        "Ella Zarandi",
+        "Rishant Sharma",
+        "Alireza Orouji",
+        "Bahadorreza Ofoghi"
       ],
-      "abstract": "In medical imaging, text-prompted 3D segmentation models and 3D vision--language models (VLMs) promise natural-language interaction for radiologists, yet their benchmarks name organs or lesion classes or use whole reports, so whether they use anything beyond a class name remains untested. We test this with prompts that differ only in the location they state, following radiological conventions. LesionCompass converts lesion segmentation datasets into prompts and questions built so that each designates exactly its target lesions, and a model ignoring the location is penalized. Applied to AbdomenAtlas 3.0 and LIDC-IDRI, it yields LesionLoc-BodyCT: 4,257 CT scans, 14,737 lesions across five thoracic and abdominal organs, 60,877 text--mask pairs and 37,167 questions. Zero-shot, most dedicated models we tested fail to use the stated location, whereas a frontier LLM agent can, and training on LesionLoc-BodyCT partly closes this gap. LesionCompass' code and LesionLoc-BodyCT's data are publicly available at https://github.com/raidium-med/LesionCompass.",
-      "pdf_url": "https://arxiv.org/pdf/2612.18862v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.18862v1",
-      "published": "2026-12-11T17:15:46Z",
-      "updated": "2026-12-11T17:15:46Z",
+      "abstract": "Recent advances in large language models (LLMs) have generated significant interest in their application to medical question answering (QA), particularly for open-ended, patient-facing scenarios. However, existing evaluation approaches for medical QA often rely on narrow benchmark datasets and limited automatic metrics that fail to assess critical aspects of model responses, including reasoning quality, factual correctness, and uncertainty. This paper presents a comprehensive benchmarking and evaluation framework for assessing LLM performance in open-ended medication-related QA. To support this evaluation, we introduce MedicineQuAD, a benchmark dataset comprising 17,592 open-ended QA pairs derived from official medication information published by the Therapeutic Goods Administration (TGA). The dataset covers 1,466 unique medications and includes six standardized patient-oriented questions with both short and long expert reference answers. Using this benchmark, we evaluate 16 widely used LLMs spanning both decoder-only and encoder-decoder architectures under a standardized zero-shot prompting setting. Model outputs are assessed using 14 complementary lexical and semantic evaluation metrics designed to capture multiple dimensions of answer quality. Experimental results show that although modern LLMs can generate fluent responses, many models still exhibit limitations in domain specificity, factual consistency, and safety-critical reasoning. These findings highlight the importance of rigorous benchmarking frameworks and domain-grounded evaluation methodologies for the safe deployment of LLM-based systems in healthcare information applications.",
+      "pdf_url": "https://arxiv.org/pdf/2612.28533v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.28533v1",
+      "published": "2026-12-17T12:25:51Z",
+      "updated": "2026-12-17T12:25:51Z",
       "categories": [
-        "cs.CV"
+        "cs.CL",
+        "cs.AI"
       ]
     },
     {
-      "title": "HPV vaccine hesitancy in Reddit discussions before, during, and after the COVID-19 pandemic: An analysis using large language models",
+      "title": "PACE-Bench: Evaluating Large Language Models on Exercise Science Reasoning and Safe Clinical Exercise Prescription",
       "authors": [
-        "Seok Won Jin",
-        "Seojin Kim",
-        "Chad Melton",
-        "Sohye Lee",
-        "Yong Yang",
-        "Myounggyu Won"
+        "Chao Zhang",
+        "Yiming Wang",
+        "Cankun Zhu",
+        "Ding Luo",
+        "Zhihao Zhao",
+        "Jiefeng Wu",
+        "Junzhe Tan",
+        "Lianggang Pan",
+        "Yuzhe Wang",
+        "Yuan Cao",
+        "Chenanran Kong",
+        "Kehan Chen",
+        "Yifan Zheng",
+        "Zihan Wang",
+        "Xiaoya Lin",
+        "Jiahao Liang"
       ],
-      "abstract": "Background: Human papillomavirus (HPV) causes six types of cancer, yet U.S. HPV vaccine uptake remains suboptimal, which has been associated with vaccine hesitancy. The COVID-19 pandemic may have exacerbated hesitancy, but few studies have examined HPV vaccine hesitancy before, during, and after the pandemic. Measuring hesitancy on social media relies on manual coding; open-weight large language models (LLMs) may reduce this burden. We compared HPV vaccine hesitancy on Reddit across these periods and assessed how consistently open-weight LLMs classify it.\n  Methods: In this retrospective study, we collected 10,195 HPV-related entries from 27 Reddit communities and retained 7,687 after relevance screening. Entries were assigned to pre-COVID (January 2018-January 2020), COVID (February 2020-May 5, 2023), and post-COVID (May 6, 2023-December 2024) periods. Four open-weight LLMs classified confidence and complacency hesitancy as defined in the 3Cs (confidence, complacency, convenience) model. Models were validated against two coders on 100 held-out entries.\n  Results: Hesitancy declined from 29.6% (95% CI 27.5-31.7) pre-COVID to 25.2% (23.6-26.8) during COVID and 21.5% (20.1-23.0) post-COVID; all four models showed this decline. The COVID-period decline mostly reflected a shift in community mix; the post-COVID decline did not. Hesitancy halved in medical communities but remained high in vaccine-focused communities. Replies to hesitant comments were more often hesitant, but no more than expected from shared community and period. Ensemble-coder kappa was 0.38 and 0.46 for confidence (coder-coder 0.24) and 0.03 and 0.18 for complacency.\n  Conclusions: Small open-weight LLMs guided by the 3Cs model may be a promising approach to monitoring HPV vaccine hesitancy on social media, particularly confidence hesitancy. Complacency classification needs clearer coding frameworks and validation.",
-      "pdf_url": "https://arxiv.org/pdf/2612.17620v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.17620v1",
-      "published": "2026-12-10T20:13:43Z",
-      "updated": "2026-12-10T20:13:43Z",
-      "categories": [
-        "cs.CY"
-      ]
-    },
-    {
-      "title": "Do LLMs Notice Implausible Tabular Values During Prediction?",
-      "authors": [
-        "Hoon Cho",
-        "Emily Black"
-      ],
-      "abstract": "Large language models (LLMs) are increasingly used for decision support in high-stakes domains such as healthcare, where tabular inputs may contain erroneous inputs that show up as out-of-distribution (OOD) values, potentially leading to incorrect diagnoses or other impactful decisions. In this work, we study (1) how well LLMs flag OOD inputs and (2) how such inputs influence predictions. We introduce a controlled perturbation framework for measuring the effects of OOD inputs, and define metrics for three behaviors: explicit flagging of OOD values, ignoring OOD values (no observed impact), and silent shifts, where predictions change as a result of OOD perturbations, but the model does not explicitly flag the abnormal input in its rationale. Across three clinical prediction tasks and eight LLMs, we find that models rarely flag OOD values--in some cases as little as 1% of the time--and frequently exhibit silent shifts. Abnormality-aware prompting partially mitigates these failures but produces inconsistent improvements.",
-      "pdf_url": "https://arxiv.org/pdf/2612.17152v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.17152v1",
-      "published": "2026-12-10T17:27:17Z",
-      "updated": "2026-12-10T17:27:17Z",
+      "abstract": "Safe exercise guidance requires large language models (LLMs) to combine exercise-science reasoning, medical risk triage, and actionable program design. Static multiple-choice exams permit guessing shortcuts, and additive rubrics can mask unsafe advice. We introduce PACE-Bench to evaluate exercise-science reasoning (Track 1) and clinical exercise prescription (Track 2). Track 1 derives 1,111 shortcut-free variants from 953 expert-curated multiple-choice questions on identical concepts, testing open terminology recall, dose calculation, close-option discrimination, missing-premise detection, and multi-step reasoning. Track 2 covers 100 consultations across four clinical risk tiers, from routine and adapted plans to medical-clearance deferral and immediate refusal. A binary safety and compliance gate zeros responses with hard safety breaches or missing required single-turn actions. A validated cross-family panel of three models applies a 100-point, five-module rubric. Across six models from three families and two generations (Gemini-4-Carbon, GPT-6.2-sol, DeepSeek-V4.1-Flash, Gemini-3.7-Flash, GPT-5.5, and DeepSeek-V4-Pro), stripping answer choices reduces matched-concept accuracy by up to 30.1 percentage points. Gemini-4-Carbon leads GPT-6.2-sol by 11.24 percentage points on Track 1 and trails by 4.03 points on Track 2. DeepSeek-V4.1-Flash (89.22) and GPT-5.5 (88.56) earn the highest raw prescription scores and attach unauthorized exercise plans in high-risk scenarios. After gating, GPT-6.2-sol ranks first at 87.85. Executable dosing and follow-up monitoring remain bottlenecks for all six models. Requiring verbatim quotes reduces false blocking to 0.0% on 100 compliant controls. Blinded specialist validation yields 98.0% agreement within $\\pm 1$ point (49/50, mean absolute error 0.270), 79.2% overall safety agreement (19/24), and 0/15 severe misses.",
+      "pdf_url": "https://arxiv.org/pdf/2612.28470v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.28470v1",
+      "published": "2026-12-17T12:02:51Z",
+      "updated": "2026-12-17T12:02:51Z",
       "categories": [
         "cs.AI"
       ]
     },
     {
-      "title": "Evidence-Grounded OTC Medication Identification with Compact Models and a Large Language Model",
+      "title": "Enhancing 3D Medical MLLM via Reverse Chain-of-Thought Reasoning",
       "authors": [
-        "Jibin Joseph"
+        "Weiwei Cao",
+        "Jianqin Liu",
+        "Shiyuan Ma",
+        "Wanxing Chang",
+        "Ruifeng Yuan",
+        "Bowen Shi",
+        "Ling Zhang",
+        "Jianpeng Zhang"
       ],
-      "abstract": "An over the counter medicine name may refer to several products with different active ingredients. Identifying the correct formulation therefore requires both matching product details and recognizing when the available evidence is insufficient. This study compares XGBoost, a hybrid Set Transformer with 881,513 trainable parameters, an untuned Gemma 4 31B model, and a deterministic FDA and RxNorm resolver. A source grounded benchmark was constructed from official drug listings and labels. The comparison uses 230 selected validation cases across 153 medication family groups. Joint accuracy was 79.57% for XGBoost, 83.91% for the Set Transformer pipeline, and 84.35% for Gemma. Gemma was substantially better at ingredient and formulation identification. The compact systems correctly abstained on all 22 designated ambiguous requests after deterministic verification, but also withheld answers unnecessarily. Verification increased the hybrid pipeline's joint accuracy by 9.13 percentage points. The results suggest that compact, evidence-grounded systems can approach the overall score of a larger language model on a constrained task, although their final reliability depends strongly on rules applied after learned prediction.",
-      "pdf_url": "https://arxiv.org/pdf/2612.17051v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.17051v1",
-      "published": "2026-12-10T16:32:12Z",
-      "updated": "2026-12-10T16:32:12Z",
+      "abstract": "Reasoning multimodal large language models (MLLMs) excel in general domains, but extending this success to 3D medical imaging remains challenging. Most existing medical MLLMs typically following a forward reasoning paradigm that progresses from image observations to sign detection and finally to disease identification. However, in 3D medical images where diagnostic-related signals are sparse and subtle, sign detection is often as difficult as recognizing disease semantics itself, forward reasoning yields only modest gains in diagnostic accuracy. This is further aggravated by 2D slice input-based medical MLLMs with inherently limited volumetric understanding. In this paper, we present MORSE, a knowledge-guided and hypothesis-driven reverse reasoning MLLM for 3D medical imaging that generates verifiable pathways and improves diagnostic performance. To provide the essential visual and linguistic grounding for reverse reasoning over 3D medical images, we first train a diagnosis-aware 3D vision tokenizer via organ-level contrastive learning to capture volumetric semantics. We then align this tokenizer with a general-purpose LLM through a lightweight transformer, using a curriculum of four increasingly complex VQA tasks to inject diagnostic capability. Finally, we ignite reverse reasoning: starting from potential diseases, the model queries the medical knowledge graph for corresponding signs and verifies their presence in the image space, transforming diagnosis into a hypothesis-verification process. MORSE outperforms competing MLLMs on EmergeCT, an internal dataset of patients with acute abdominal pain, and generalizes well to the public Merlin dataset, achieving the highest average AUC across 19 acute abdominal diseases on both datasets.",
+      "pdf_url": "https://arxiv.org/pdf/2612.28370v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.28370v1",
+      "published": "2026-12-17T10:45:02Z",
+      "updated": "2026-12-17T10:45:02Z",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "Decoupling Medical LLM Reasoning with AgentTool Reinforcement Learning",
+      "authors": [
+        "Zehan Qi",
+        "Xiaoyu Fan",
+        "Wei Xu"
+      ],
+      "abstract": "Large language models (LLMs) have achieved strong performance on medical question answering, yet single-number accuracy obscures where they fail. We introduce a diagnostic framework that decomposes static medical QA into three complementary, operationally measured abilities: Knowledge, recognition of question-relevant facts; Recall, spontaneous retrieval of those facts; and Inference, answering when relevant knowledge is provided. We instantiate this framework on MedQA, MedMCQA, and MMLU-Med. Across six LLMs, recall tracks downstream accuracy most consistently, whereas recognized knowledge has a weaker and sometimes negative association with correctness. A within-question intervention further shows that higher-scoring model-generated recall improves answer accuracy by 2.4-6.5 points over lower-scoring recall under matched knowledge-point counts. Standard GRPO, meanwhile, improves mainly medium- and high-recall questions in our setting. Motivated by these findings, we propose AgentTool RL, which makes parametric recall an on-demand tool running in an isolated context. Reasoning and recall trajectories receive separate group-wise objectives, using final-answer correctness and length-regularized recall coverage, respectively. AgentTool RL increases mean measured recall after training and improves five-benchmark average accuracy over standard GRPO from 66.2% to 69.2% on Qwen3-8B and from 71.4% to 73.8% on Qwen3.5-9B. Matched-SFT and same-context controls support the contribution of recall-specific optimization and adaptive execution.",
+      "pdf_url": "https://arxiv.org/pdf/2612.27998v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.27998v1",
+      "published": "2026-12-17T06:16:22Z",
+      "updated": "2026-12-17T06:16:22Z",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    {
+      "title": "Difficulty-Aware Inference-Time Steering for Large Language Models",
+      "authors": [
+        "Yingya Li",
+        "Guergana Savova"
+      ],
+      "abstract": "Inference-time activation steering provides a lightweight way to control LLM behavior without updating model parameters. Existing methods, however, do not explicitly account for model-relative task difficulty when constructing steering directions. We propose Difficulty-Aware Inference Time Steering (DA-ITS), which uses in-context pointwise v-usable information (PVI) to identify difficult examples and construct steering vectors from selected difficult example subsets. Across seven general-domain, biomedical, and clinical tasks and a range of LLMs (7B-70B parameters), DA-ITS outperforms few-shot prompting and achieves stronger average Macro-F1 scores than existing advanced steering approaches. The method remains effective across a range of difficulty-selection fractions and shows particularly strong gains on domain-specific tasks. These results suggest model-relative difficulty is a useful signal for targeted inference-time steering.",
+      "pdf_url": "https://arxiv.org/pdf/2612.27847v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.27847v1",
+      "published": "2026-12-17T03:45:15Z",
+      "updated": "2026-12-17T03:45:15Z",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    {
+      "title": "Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks",
+      "authors": [
+        "Rohith Reddy Bellibatlu",
+        "Manpreet Singh",
+        "Rahul Joshi"
+      ],
+      "abstract": "Language-model coders that score research documentation are often validated against a few human labels. We ask whether agreement between two coders is matched by agreement with expert assessments. Two coders from different model families scored 44 action-taking clinical agent benchmarks on MedAgentCheck, a 25-item checklist with eleven agent items. Each benchmark-item pair (a cell) took the lower of the two coders' levels, the resolved level, and a level counted only if its quotation was found in the benchmark's documents. On cells that experts had labelled for two published instruments, mostly for non-medical benchmarks, the coders agreed with each other (kappa 0.71 on ABC, weighted kappa 0.76 on BetterBench) more than with the experts (0.25 to 0.29 and 0.45 to 0.52). The coders shared one packet of documents, prompt and item wording, which the experts did not, so this post hoc comparison cannot show which labels are correct. The agent items have no expert labels. On 13 static benchmarks, where any credit for six agent items is false, the resolved rule with a substitute second coder credited 13 of 78 cells (16.7 percent), and 5 of 65 (7.7 percent) without one item credited on dataset provenance, an exclusion made post hoc. Under two scoring rules, 60 to 75 percent of the cells of agent items A1 to A10 were at least partly reported and 5 to 12 percent fully. MedAgentCheck is exploratory; its screening utility is not established. Audits that use language-model coders should report agreement with an external reference.",
+      "pdf_url": "https://arxiv.org/pdf/2612.27710v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.27710v1",
+      "published": "2026-12-17T01:06:13Z",
+      "updated": "2026-12-17T01:06:13Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.CY",
+        "cs.DL",
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "Leveraging Similar Patient Context from Longitudinal EHRs to Enhance LLM Clinical Prediction",
+      "authors": [
+        "Zijian Xu",
+        "Hongyu Chen",
+        "Qi Xu",
+        "Piyush Vilas Chaudhari",
+        "Mei Liu"
+      ],
+      "abstract": "Large language models (LLMs) can analyze textualized longitudinal electronic health records (EHRs), but their predictions are sensitive to the information provided as context. We investigated whether retrieving clinically relevant historical patients provides high quality, patient-specific context that improves clinical prediction. Using MIMIC-IV v2.2, we evaluated prolonged hospital length of stay of seven days or longer (LongLOS) and intensive care unit transfer after a 24-hour observation window (ICUTransfer). A clinical foundation model generated longitudinal embeddings to retrieve similar patients. Gemma-4 26B and Nemotron-3-Super 120B remained frozen during inference. On 4,000 held-out admissions per task, we compared inference from the target patient's documentation alone, from that documentation with similar patient outcomes, and from that documentation with full similar patient records and outcomes. Longitudinal embedding retrieval achieved the highest positive-query precision at five among the evaluated retrievers, reaching 0.490 for LongLOS and 0.433 for ICUTransfer. With full similar patient context, Gemma and Nemotron achieved area under the receiver operating characteristic curve (AUROC)/area under the precision-recall curve (AUPRC) values of 0.741/0.393 and 0.740/0.396 for LongLOS and 0.831/0.446 and 0.827/0.419 for ICUTransfer, respectively. Both models improved over inference from patient documentation alone on both tasks. Full context provided additional gains over similar patient outcomes alone for ICUTransfer and smaller gains for LongLOS. These findings show that relevant historical patient records provide useful case-level context for LLM clinical prediction.",
+      "pdf_url": "https://arxiv.org/pdf/2612.27409v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.27409v1",
+      "published": "2026-12-16T19:06:51Z",
+      "updated": "2026-12-16T19:06:51Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.IR"
+      ]
+    },
+    {
+      "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
+      "authors": [
+        "Zijian Xu",
+        "Hongyu Chen",
+        "Tahmid Hussain",
+        "Qi Xu",
+        "Md Mahmudul Hasan",
+        "Mei Liu"
+      ],
+      "abstract": "Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from completed encounters to persist beyond the cases that produced them. Yet experience is not evidence, and a case-derived lesson does not earn authority to guide subsequent patients merely because it can be stored or retrieved. We therefore propose EviMem (Empirically Informed Experience Memory), a framework for moving self-evolving clinical diagnostic agents toward evidence-governed memory by separating case-level experience formation from cross-patient reuse qualification. After completing each diagnosis, the agent reflects on the patient's clinical trajectory and organizes the resulting case-derived experience into candidate memories. Each candidate is evaluated by comparing diagnostic outcomes with and without the memory across patient-disjoint eligible cases. Candidates with sufficient empirical support enter the Active memory bank. At inference, only applicable Active memories may guide diagnostic inquiry, while the final diagnosis remains grounded in current-patient observations. On MedDialogRubrics, EviMem achieves a diagnostic Accuracy of 61.87%, outperforming Raw Experience by 5.80 percentage points. In an independent accumulation analysis, Accuracy increases from 52.3% with 250 Source cases to 57.2% with 1,000 Source cases, indicating an overall improvement as qualified experience accumulates. These findings support cross-patient outcome qualification as a practical step toward evidence-governed experience reuse.",
+      "pdf_url": "https://arxiv.org/pdf/2612.27408v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.27408v1",
+      "published": "2026-12-16T19:06:50Z",
+      "updated": "2026-12-16T19:06:50Z",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    {
+      "title": "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels",
+      "authors": [
+        "Jing Wang",
+        "Jie Shen",
+        "Amar Sra",
+        "Yiming Luo",
+        "Qiaomin Xie",
+        "Jeremy C. Weiss"
+      ],
+      "abstract": "Medical researchers rely heavily on case reports for tracking rare diseases. These documents are the richest resources for applications such as finding early drug side effects, yet manual annotation of free-text reports is too expensive for large-scale statistical analysis. While LLMs can scale this process up, they make imperfect classifications that bias the final count. In this work, we treat LLM annotations as biased pseudo-labels and apply prediction-powered inference (PPI) to correct the bias. The resulting label-efficient estimator uses a small set of expert labels ($\\sim$100 reports) to quantify and remove the LLM bias, returning a corpus-level statistic with a confidence interval whose coverage is guaranteed under a representativeness assumption. To our knowledge, this is the first published-case-report mining pipeline to combine out-of-sample calibrated LLM pseudo-labels with prediction-powered corpus-rate estimation. On two truth-known biomedical benchmarks, nominal 95% PPI intervals attain 0.91-0.96 empirical coverage and are on average 15-21% narrower than expert-only intervals. Adjusted Classify-and-Count attains comparable coverage but produces intervals 2.5-3 times wider, while naive pseudo-label counting has zero coverage under systematic prediction bias. Targeted stress tests show that cross-fitting prevents calibration leakage and that representative expert sampling is necessary for valid correction.",
+      "pdf_url": "https://arxiv.org/pdf/2612.27149v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.27149v1",
+      "published": "2026-12-16T18:34:52Z",
+      "updated": "2026-12-16T18:34:52Z",
       "categories": [
         "cs.LG",
-        "cs.AI"
-      ]
-    },
-    {
-      "title": "OmniPathBench: A Comprehensive Benchmark for Pathology MLLMs Across Visual Modalities and Clinical Tasks",
-      "authors": [
-        "Xinheng Lyu",
-        "Wenting Chen",
-        "Junjie Zhou",
-        "Meidan Ding",
-        "Le Lu",
-        "Sen Yang",
-        "Xiangjian He",
-        "Linlin Shen"
-      ],
-      "abstract": "Despite rapid progress in multimodal large language models (MLLMs), their capabilities across the diverse visual examinations and clinical tasks encountered in pathology remain insufficiently characterized. Existing pathology benchmarks often emphasize H&E or report pooled results that obscure modality- and task-specific capabilities. We introduce OmniPathBench, a comprehensive multimodal pathology benchmark comprising 5,662 images and 8,386 open- and closed-ended image-grounded questions. It covers 11 pathology modalities organized into four visual-evidence groups and 15 tasks spanning Perception, Diagnosis, and Clinical Decision Support. To enable scalable construction with continuous quality control, we develop PathVQALoop, a feedback-driven agentic framework that automatically incorporates audit feedback to iteratively improve QA construction. Evaluation of 11 MLLMs and three medical agents shows that Gemini-3.1-Pro achieves the highest overall score of 58.20%. Model rankings vary substantially across modalities and tasks, while all evaluated systems perform better on Perception than on Diagnosis. These findings demonstrate that H&E-centered evaluation and pooled scores alone cannot adequately characterize the pathology capabilities of MLLMs.",
-      "pdf_url": "https://arxiv.org/pdf/2612.16976v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.16976v1",
-      "published": "2026-12-10T15:53:53Z",
-      "updated": "2026-12-10T15:53:53Z",
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ]
-    },
-    {
-      "title": "CMed-Eval: A Systematic Chinese Medical Benchmark for Evaluating Large Language Models",
-      "authors": [
-        "Mengchen Zhao",
-        "Shuoran Jiang",
-        "Yang Yang",
-        "Xiangping Wu",
-        "Mushi Liu",
-        "Huiyuan Guo",
-        "Fen Yang",
-        "Qingcai Chen"
-      ],
-      "abstract": "Comprehensively evaluating the diverse medical capabilities of large language models (LLMs) remains challenging, particularly in Chinese-language contexts. This study aims to develop a comprehensive Chinese medical benchmark that jointly evaluates medical knowledge acquisition, knowledge application, and ethical decision-making. We developed CMed-Eval, comprising 19 sub-datasets organized into three progressively challenging task families: explicit knowledge mining, implicit knowledge exploitation, and medical ethics evaluation. Unlike existing benchmarks centered primarily on medical question answering or examinations, CMed-Eval integrates structured information extraction, complex knowledge-intensive tasks, and medical ethics within a unified framework. It also incorporates diagnosis and treatment data covering 121 rare diseases. Nine LLMs were evaluated under zero-shot and few-shot settings, and two representative models were further instruction-tuned for comparison. The evaluated models exhibited substantial performance variation across task families. Instruction tuning produced the largest improvements on explicit-knowledge tasks, smaller gains on implicit-knowledge tasks, and the most limited gains on medical-ethics tasks, indicating that its effectiveness decreases as tasks require more complex knowledge application and ethical reasoning. CMed-Eval provides a systematic and fine-grained framework for assessing Chinese medical capabilities in LLMs. Its innovative integration of progressively organized knowledge tasks, medical ethics evaluation, and rare-disease scenarios enables a more comprehensive identification of model strengths and limitations and offers guidance for the targeted development of medical LLMs.",
-      "pdf_url": "https://arxiv.org/pdf/2612.16947v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.16947v1",
-      "published": "2026-12-10T15:38:44Z",
-      "updated": "2026-12-10T15:38:44Z",
-      "categories": [
         "cs.CL",
-        "cs.AI"
+        "stat.ML"
       ]
     },
     {
-      "title": "ATLAS: Agenda Tracking and Linking through Adaptive Selection for Streaming Clinical Dialogues under Bounded Context",
+      "title": "Characterizing Paraphrase Inconsistency through Representational Geometry in LLM-Based Clinical Triage",
       "authors": [
-        "Kuk Jin Jang",
-        "Jaewoo Kim",
-        "Hyoungjun Kim",
-        "Kwangho Lee",
-        "Gibae Son",
-        "Hyun woo Kim"
+        "Manurag Khullar",
+        "Tanmay Shetty",
+        "Karandeep Singh Bhatti",
+        "Zheyuan Ryan Shi"
       ],
-      "abstract": "Clinical conversations contain multiple concerns and questions that emerge, recur, and may remain unresolved. We introduce ATLAS (Agenda Tracking and Linking through Adaptive Selection), a streaming framework that updates a structured agenda state from each utterance under bounded context. ATLAS extracts typed events, associates them with dynamic agendas, links open questions to exact answer utterances or abstains, and derives whether each agenda is unaddressed, addressed, or fully addressed. A confidence router accepts high-confidence NLI candidates, rejects low-confidence ones, and sends only uncertain cases to an LLM verifier. On held-out conversations, confidence routing reduces verifier calls by about 83% at exact-link accuracy comparable to calling the verifier on every candidate, and the result holds on the test conversations that model selection never touched. Controlled synthetic conversations augment sparse agenda and unanswered-question patterns. A learned bounded context buffer matches unbounded retention at a small fraction of the tokens. These are component results on expert-created, role-played dialogues, and reliable end-to-end agenda tracking is not yet established.",
-      "pdf_url": "https://arxiv.org/pdf/2612.16521v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.16521v1",
-      "published": "2026-12-10T10:44:48Z",
-      "updated": "2026-12-10T10:44:48Z",
-      "categories": [
-        "cs.CL",
-        "cs.AI",
-        "cs.LG"
-      ]
-    },
-    {
-      "title": "A Four-Layer Neurosymbolic Hyperontology Architecture for Local Retrieval-Augmented Generation: Integrating Syntactic n-Grams, Soft Cosine Similarity, Meaning-Text Lexical Functions, and Arithmetic Congruence Indexing",
-      "authors": [
-        "Christian Efra\u00edn Maldonado-Sifuentes",
-        "Olga Kolesnikova",
-        "Grigori Sidorov",
-        "Alexander Gelbukh",
-        "Ildar Batyrshin"
-      ],
-      "abstract": "Retrieval-Augmented Generation (RAG) with local language models faces a structural trade-off: flat lexical chunking preserves surface wording on single-document lookup but loses n-ary clinical co-occurrence and cross-study synthesis, whereas pairwise knowledge graphs fragment multi-argument mechanisms and conflate opposite polarities. We present a Four-Layer Neurosymbolic Hyperontology Architecture (auto-hyperontology v0.5.0) governed by a formal Orthogonality Invariant partitioning four symbolic representational tiers (not neural network layers): (i) Layer 1, dependency-based syntactic n-grams (sn-grams) serialized via bifurcated bracket-and-comma metalanguage and scored with a Positive Semi-Definite (PSD) Soft Cosine Measure; (ii) Layer 2, canonicalization via 65 Simple Standard Meaning-Text Theory (MTT) Lexical Functions (LFs) with bilingual support-verb promotion, polarity tagging, and symbolic-domain bypass; (iii) Layer 3, attributed n-ary hyperedges with polarity-preserving canonical merging; and (iv) Layer 4, lossless Chinese Remainder Theorem (CRT) congruence keys over coprime moduli (997, 97, 31, 13), prime-jump traversal, normalized scoring R_lambda, and token-budgeted attribute pruning. We evaluate on PubMedQA across two teacher compilers (qwen38flash and medgemma2:26b) and run a five-system ablation across standard PubMedQA, multi-hop synthesis, and adversarial refusal using independent model families (Teacher: medgemma2:26b, Student: intuyt:macro, Blind Judge: qwen3:30b-a3b). On standard PubMedQA, the full four-layer model achieves ~94% Faithfulness, ~96% Correctness, and 100% Decision Accuracy, outperforming BM25 (~82%/82%/83%) and v0.4.0 (~76%/77%/100%) while collapsing 95% bootstrap CIs from +/-25% to +/-3%, reaching 91.7% multi-hop correctness (+10.0 pts over BM25) and Pareto-dominating v0.4.0 and the cosine-only (S=I) ablation at ~96% composite quality.",
-      "pdf_url": "https://arxiv.org/pdf/2612.16054v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.16054v1",
-      "published": "2026-12-10T03:47:35Z",
-      "updated": "2026-12-10T03:47:35Z",
-      "categories": [
-        "cs.CL",
-        "cs.AI",
-        "cs.IR"
-      ]
-    },
-    {
-      "title": "CoMeL: Core Entity-Driven Medical Knowledge Extraction with Large Language Models",
-      "authors": [
-        "Linkun Feng",
-        "Youwei Luo",
-        "Bijiang Wang",
-        "Yanhao Wang",
-        "Panfeng Chen",
-        "Dan Ma",
-        "Huarong Xu",
-        "Mei Chen",
-        "Hui Li"
-      ],
-      "abstract": "Constructing medical knowledge graphs (KGs) from textual corpora is important for clinical applications. However, existing methods present two major limitations: (1) heavy reliance on manual annotation and (2) insufficient capabilities in identifying complex medical relationships without specific training. In this paper, we propose CoMeL, a training-free framework that integrates the semantic understanding of large language models (LLMs) with core entity-driven subgraph expansion for medical knowledge extraction and validation. Specifically, CoMeL performs entity-based iterative node expansion through multi-path relation retrieval, adopts a progressive evaluation framework with ambiguous relation disambiguation, semantic consistency checking, and entity type validation to enhance factual accuracy, and collaboratively utilizes LLMs with clustering for knowledge fusion. Experiments on three public medical datasets and a curated pediatric corpus show that CoMeL improves the average F1-score by 5.82\\% over baseline models for relation extraction, with a larger 11.51\\% gain on datasets with multiple relation types, validating its effectiveness in medical knowledge extraction. Our code and data are published anonymously at https://anonymous.4open.science/r/CoMeL-anon-BF80/",
-      "pdf_url": "https://arxiv.org/pdf/2612.16005v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.16005v1",
-      "published": "2026-12-10T02:18:03Z",
-      "updated": "2026-12-10T02:18:03Z",
+      "abstract": "Large language models (LLMs) can generate inconsistent outputs across meaning-preserving paraphrases of the same input. While this is a known safety risk for clinical applications, much less is understood about how this paraphrase inconsistency is reflected in the models' representation space. We systematically study paraphrase inconsistency by generating 13 meaning-preserving paraphrase types across clinical triage cases and analyzing its representational geometry in four open-weight LLMs. We find that for paraphrases of consistent cases, the label settles well before the last layers. In contrast, for inconsistent cases, it continues to change in the final layers, even among paraphrases that agree with the case's majority label. Geometrically, inconsistent cases sit markedly closer to the class boundary, whereas consistent cases are closer to their class centroid. We find that, for consistent cases, this leaves more margin for paraphrase perturbation, allowing representation movement without causing a label flip. Inconsistency is thus a property of where a case lies relative to the class boundary in the model's representation space.",
+      "pdf_url": "https://arxiv.org/pdf/2612.27016v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.27016v1",
+      "published": "2026-12-16T17:30:59Z",
+      "updated": "2026-12-16T17:30:59Z",
       "categories": [
         "cs.CL"
-      ]
-    },
-    {
-      "title": "When Correct Access Control Over-Delivers: A Case Study on Measuring Information-Type Exposure in LLM-Based Document Retrieval",
-      "authors": [
-        "Rya Thornton",
-        "Mir Pritom",
-        "Manaak Gupta"
-      ],
-      "abstract": "Document-level access control may authorize retrieval while exposing information beyond a recipient's permissions, as access decisions apply to entire documents rather than individual information types. We study this over-delivery in a large language model (LLM) retrieval system governed by a deterministic Contextual Integrity (CI) gate in a clinical setting. We quantify unauthorized information types admitted into the LLM's context, without assessing their disclosure in generated responses. We extend the CI gate with an externally enforced, subject-aware constraint that permits retrieval only when the information types about a document's subject are a subset of those authorized for the requester's role. We construct a document-content inventory using a 16-type information vocabulary, a rule-based extractor, and a subject-linkage classifier, evaluated against human annotations from the corpus used for rule development. On a synthetic clinic corpus of 105 documents and 24 requesters (2,520 requester-document flows), 81 of the 259 flows (31.3%) authorized by the baseline gate contain at least one information type prohibited for the recipient's role. In the 600 flows with human-annotated subject linkages, none of the 16 type-check denials is attributable to linkage errors. An ablation shows role-based and type-level enforcement are complementary: with the role check active, the type check denies those 81 flows, and with the type check active, the role check denies 100 others. However, joint enforcement renders 67 of the 105 documents inaccessible to every role their labels admit. Bundle-coverage analysis shows this restriction grows more likely as documents combine more information types, pointing to redaction or document decomposition. While the magnitudes are specific to this corpus and policy, the findings show a limit of document-level authorization in LLM-based retrieval systems.",
-      "pdf_url": "https://arxiv.org/pdf/2612.15633v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.15633v1",
-      "published": "2026-12-09T18:31:46Z",
-      "updated": "2026-12-09T18:31:46Z",
-      "categories": [
-        "cs.CR"
-      ]
-    },
-    {
-      "title": "EchoPed-Agent: A Traceable Multi-Agent Framework for Pediatric Echocardiography Diagnosis",
-      "authors": [
-        "Bo Xu",
-        "Quanhao Zhu",
-        "Rui Lin",
-        "Boling Zhu",
-        "Jiuyan Sun",
-        "Xinyu Wang",
-        "Hongfei Lin",
-        "Feng Xia"
-      ],
-      "abstract": "Pediatric cardiovascular diseases drive high childhood mortality, which can be significantly mitigated through early echocardiography screening, with Left Ventricular Ejection Fraction (LVEF) as the key indicator. However, due to the vast differences in data characteristics and diagnostic pipeline between pediatric and adult echocardiography, existing mainly adult-specific methods cannot be directly transferred. Current end-to-end deep learning regression and vision-language foundation models function as an opaque \"black box\". They suffer from the \"regression to the mean\" phenomenon, limiting their sensitivity to severe systolic dysfunction and reducing clinical traceability. To address these challenges, we propose EchoPed-Agent, a traceable multi-agent framework tailored for pediatric echocardiography. EchoPed-Agent constructs an automated diagnostic pipeline driven by Large Language Models. It utilizes a domain-adapted Segment Anything Model 3 to extract high-precision left ventricular masks from dual-view (A4C and PSAX) videos. The system then rigorously applies the clinical gold-standard $5/6$ Area-Length method for LVEF calculation, complemented by a data-driven linear calibration to correct systematic 2D imaging biases. Finally, specialized AI agents collaboratively analyze the quantitative data and cardiac cycle curves to generate an evidence-based diagnostic report. Evaluated on the EchoNet-Pediatric dataset, EchoPed-Agent achieves state-of-the-art performance. By seamlessly integrating precise physical computation with multi-agent reasoning, this framework overcomes the regression to the mean trap, ensuring both robust diagnostic accuracy and clinical traceability.",
-      "pdf_url": "https://arxiv.org/pdf/2612.14933v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.14933v1",
-      "published": "2026-12-09T13:06:29Z",
-      "updated": "2026-12-09T13:06:29Z",
-      "categories": [
-        "cs.CV"
-      ]
-    },
-    {
-      "title": "Information-Extraction Enhanced Retrieval-Augmented Generation for Input-Query Determination of Surgical Risk Calculation Tools",
-      "authors": [
-        "Bo Yang",
-        "Konosuke Temmei",
-        "Shinji Takamune",
-        "Rui Sugeta",
-        "Miho Hashimoto",
-        "Akinori Kuriyama",
-        "Kengou Higashi",
-        "Toshiharu Sassa",
-        "Hideyuki Tanaka",
-        "Sumihiro Shirai",
-        "Hidehisa Soejima",
-        "Koichi Nakao",
-        "Shuhei Noyori",
-        "Junko Watanabe",
-        "Mieko Shimizu",
-        "Keiichirou Okamoto",
-        "Masahiro Kubo"
-      ],
-      "abstract": "It is inefficient and expensive to have clinicians manually pull information from electronic medical records (EMRs) and decide the inputs for systems like surgical risk calculators, such as extracting relevant information from multiple EMR notes for deciding whether to input \"yes\" or \"no\" for \"hypertension history\" or \"smoking history\". Recent advances in large language models (LLMs) enable context aware extraction of relevant information from EMRs, but performance is suboptimal without task-specific fine-tuning. We propose a novel pipeline with retrieval-augmented generation (RAG) enhanced by related information extracted on the basis of named entity recognition (NER) and LLMs, for determining the input queries of surgical risk calculators automatically. The proposed methodology consists of two stages with a simple idea: the first stage identifies the scope of relevant information from a certain text, while the second stage makes decisions based on the information extracted in the first stage. Using anonymized real-world hospital data, we demonstrated the effectiveness of an information-extraction-based RAG approach that identifies input values by retrieving similar information together with examples of input values achieved precision, recall, and f1-score of 0.8258, 0.8356, and 0.8073, respectively, outperforming the best baseline that uses LLMs directly, which achieved 0.6404, 0.7009, and 0.6067.",
-      "pdf_url": "https://arxiv.org/pdf/2612.14857v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.14857v1",
-      "published": "2026-12-09T12:06:03Z",
-      "updated": "2026-12-09T12:06:03Z",
-      "categories": [
-        "cs.AI",
-        "cs.CL"
-      ]
-    },
-    {
-      "title": "FLEKHS: Flexible Knowledge Harvesting with Human-in-the-Loop for Clinical Applications",
-      "authors": [
-        "Jyotishka Das",
-        "Francesca Bugiotti",
-        "Paul-Henry Courn{\u00e8}de"
-      ],
-      "abstract": "We present FLEKHS, which harvests a knowledge base for clinical trial applications inside a MongoDB database without a large language model. Sensitive data never leave the server, and humans keep oversight, as clinical settings require. From collections that are flat, partly nested or fully nested, FLEKHS infers containment and associative relationships through heuristics and semantic similarity, and stores them as a pseudo-graph with an inference state that records every proposal and every human decision. The inference is explainable, and the user can change thresholds, edit relationships and re-infer before validating each step. Users can then use the validated knowledge base to convert a set of attributes and conditions into a MongoDB read-only query.",
-      "pdf_url": "https://arxiv.org/pdf/2612.14567v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.14567v1",
-      "published": "2026-12-09T08:36:09Z",
-      "updated": "2026-12-09T08:36:09Z",
-      "categories": [
-        "cs.HC",
-        "cs.IR"
-      ]
-    },
-    {
-      "title": "RadXAI: Evidence-Grounded and Verifiable Reasoning for Medical VLMs Using Radiology Data",
-      "authors": [
-        "Shahira K. C.",
-        "Abhimanyu Prajapati",
-        "Sai Jagarlamudi",
-        "Sagar Bisht",
-        "Koleti Yashwanth Chowdary",
-        "C. Krishna Mohan"
-      ],
-      "abstract": "Vision Language Models (VLMs) have extensive clinical applications, resulting in an increasing demand for medical VLMs. Despite their promising results, VLMs are susceptible to hallucinations that are clinically dangerous and poorly captured by text generation metrics. Retrieval augmented generation (RAG) helps in reducing hallucinations by incorporating relevant external knowledge during the autoregressive generation process. In this work, we use Visual RAG (VRAG) on the CheXpert Plus corpus with LLaVA 1.5-7B as the backbone, and measure hallucination directly through a controlled probing protocol. This framework takes an X-ray image as input to perform visual question answering (VQA) and medical report generation alongside mitigating hallucinations in the VLMs. LLaVA is first finetuned on frontal chest X-ray images paired with their raw reports, and then trained for VRAG. VQA test pairs are automatically constructed from the radiology reports, and three models are evaluated: a base model, a domain adapted model, and a VRAG finetuned model. All are evaluated under three retrieval conditions: no retrieval, VRAG retrieval, and a random-retrieval control. On CheXpert Plus, V-RAG finetuning with retrieval raises finding level precision from 0.549 to 0.844 and MCC from +0.159 to +0.472, corresponding to a reduction in the hallucination rate from 45.1% to 15.6%; the ordering no-retrieval < random < VRAG holds for both trained models on CheXpert Plus, MIMIC-CXR and IU X-Ray datasets. We found that retrieval relevance with visual grounding drives hallucination reduction. The generated reports are further grounded visually using MAIRA-2, which localizes the image region of each finding so that human evaluators can verify the reports in an interactive application we developed. We further use Reinforcement Learning with Verifiable Reward (RLVR) to reason about when retrieval is worth invoking.",
-      "pdf_url": "https://arxiv.org/pdf/2612.14150v2",
-      "arxiv_url": "https://arxiv.org/abs/2612.14150v2",
-      "published": "2026-12-09T01:22:26Z",
-      "updated": "2026-12-10T14:14:44Z",
-      "categories": [
-        "cs.CV",
-        "cs.AI"
       ]
     }
   ]

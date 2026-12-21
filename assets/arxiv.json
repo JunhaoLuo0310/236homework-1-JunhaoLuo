@@ -1,8 +1,81 @@
 {
-  "generated_at_utc": "2026-12-19T04:40:58.676482Z",
+  "generated_at_utc": "2026-12-21T04:55:07.693471Z",
   "search_query": "(\"large language model\" OR LLM OR RAG) AND (biostatistics OR medical OR clinical)",
   "count": 15,
   "papers": [
+    {
+      "title": "MedCOBE: Diagnosing LLMs' Collaboration Failures before Clinical Deployment",
+      "authors": [
+        "Kai Tzu-iunn Ong",
+        "Juhyun Park",
+        "Eun Young Choi",
+        "Seung-won Hwang",
+        "Daye Nam",
+        "Jinyoung Yeo"
+      ],
+      "abstract": "Large language models are increasingly deployed as collaborative partners in the clinical domain, supporting clinicians through interaction. Yet their evaluation often relies on MedQA-style benchmarks that assess LLM knowledge in non-interactive, standalone settings. This evaluation-deployment gap raises a question: does an LLM's standalone performance reflect its ability to support clinicians through interaction? Across 20 LLMs, we observe large performance drops in deployment-like interactions, even on cases that the LLMs can solve in standalone settings (e.g., Claude-Opus-5 exhibits an 11.4% drop in decision accuracy). This shows that standalone evaluation alone is not sufficient to anticipate LLMs' failures in deployment. To address deployment-time failures before deployment, we introduce MedCOBE, a simulation sandbox that evaluates LLMs via deployment-like clinician-AI interactions. MedCOBE quantifies LLMs' interaction behavior: ability to properly react to clinician input in interaction, while isolating failed behavior from knowledge limitations. The MedCOBE score correlates more strongly with collaboration outcomes than standalone accuracy does (rho = 0.820 vs. 0.409). Moreover, MedCOBE produces behavioral profiles that reveal each LLM's interaction tendencies associated with failed collaboration, i.e., frequent sycophancy towards incorrect clinician hypotheses or obstruction of correct ones. We further show that these profiles can enable targeted mitigation of collaboration failure at both model and system levels, establishing MedCOBE as both an evaluation design and an actionable insight for safer deployment in clinical contexts.",
+      "pdf_url": "https://arxiv.org/pdf/2612.30989v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.30989v1",
+      "published": "2026-12-18T15:38:25Z",
+      "updated": "2026-12-18T15:38:25Z",
+      "categories": [
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "Beyond AI for Software Engineering: When Agent Skills Leave the Codebase",
+      "authors": [
+        "Matteo Vaccargiu",
+        "Giuseppe Destefanis",
+        "Daniel Graziotin"
+      ],
+      "abstract": "Generative AI reaches people as patients, clients, and citizens, and software agents extend what it does for them through skills: natural-language instruction files that tell an agent what to do and when. The skill format was designed for software engineering (SE) tasks and carries none of the review that SE applies to code, yet millions of skill files have appeared on GitHub, and which domains they serve is unknown. If skills encode procedures from medicine or law, the format has reached people who hand professional tasks to agents and who may not be able to check what a skill instructs. We select 253,002 skills from the GitSkills dataset with a domain-keyword filter, classify them into the OECD Fields of Research and Development with zero-shot large language model prompting validated against manual annotation, and compare how widely skills in each field are copied and how often they are revised. We find that (i) 40.8% of these keyword-selected skills target professional domains outside SE, led by the social sciences, followed by the humanities, medicine, and the natural sciences; (ii) these skills resemble SE skills in structure but, in most fields, are copied to more repositories and revised less often; and (iii) medical skills are the least revised of any field. Skills on GitHub thus carry procedures from professional domains in a format that records no domain review. The format and the practices that could govern it both belong to software engineering; the review must come from the professions.",
+      "pdf_url": "https://arxiv.org/pdf/2612.30917v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.30917v1",
+      "published": "2026-12-18T15:01:37Z",
+      "updated": "2026-12-18T15:01:37Z",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    {
+      "title": "Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents",
+      "authors": [
+        "Aniruddha Mukherjee",
+        "Adithya Ubaradka",
+        "Hrishikesh Haritas"
+      ],
+      "abstract": "LLM doctors are increasingly popular due to their accessibility, speed and low cost. However, most benchmarks evaluating them are exam-style MCQs - where the full case history is available ab initio and 4 options are provided. Whereas, in the real clinics, patients arrive with an initial complaint, and clinicians ask questions to uncover key case information to make a diagnosis i.e. a multi-turn conversation. Several works examine the drop in performance from exam-style benchmarks to realistic multi-turn settings without 4 answer choices (i.e. free text evaluation). Recently, Multi-agent clinical LLM frameworks, which mimic a hospital -- with various agents specializing in different fields of medicine -- have emerged as the new standard for LLM medical diagnosis. However, Multi-agent frameworks have only been evaluated on exam-style benchmarks. Remedying this, we measure the deterioration of single and multi-agents when switching from these benchmarks to the realistic multi-turn free text setup across $1{,}389$ cases ($1{,}269$ MedQA and $120$ NEJM). Importantly, both frameworks are given the same limit on the number of questions they can ask. On MedQA, single-agent frameworks drop from $85.0\\%$ to $39.8\\%$, multi-agents drop from $84.6\\%$ to $46.4\\%$. This reduction in deterioration is backed by the higher fraction of patient facts uncovered through conversations. While the gap has reduced in multi-agent frameworks, it is still significant. To this end, we propose techniques including better architectures (the hub) and applying post-training techniques through GRPO-RLVR (left for future work) to improve the doctor's question asking abilities.",
+      "pdf_url": "https://arxiv.org/pdf/2612.30413v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.30413v1",
+      "published": "2026-12-18T09:54:51Z",
+      "updated": "2026-12-18T09:54:51Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.CE"
+      ]
+    },
+    {
+      "title": "Agent-Agnostic Inference",
+      "authors": [
+        "Luyuan Wang",
+        "Zhiqi Huang",
+        "Zijian Guo",
+        "Siyu Heng"
+      ],
+      "abstract": "AI agents, particularly those powered by large language models (LLMs), are increasingly used to analyze data in scientific research. Delegating scientific investigations to AI agents introduces two fundamental challenges: systematic bias in how agents conduct and report analyses, and the difficulty of quantifying uncertainty arising from both data variation and variation in agents' analytical decisions. We introduce agent-agnostic inference, a framework for obtaining statistical guarantees that hold uniformly over agents and prespecified prompts. For randomized experiments, we develop an agentic randomization test that repeats the entire agentic investigation under treatment assignments independently drawn from the experimental design and ranks the resulting reports using a prespecified scoring rule. We establish finite-sample Type I error control for the researcher's target null, even if the agent pursues a different hypothesis in every run, never tests the target null, conducts invalid statistical analyses, or hallucinates its findings. The underlying exchangeability principle extends naturally to a broad range of statistical problems, including conditional independence and goodness-of-fit testing. To reduce computational costs, we further develop a sequential procedure with nonasymptotic error bounds and establish its first-order asymptotic optimality in terms of the expected number of agent runs under prespecified error constraints. In a null experiment using data from a randomized clinical trial involving 6,030 patients, 10.6% of agent-reported p-values fell below 0.05, more than twice the nominal rejection rate. Even in the presence of such miscalibration, our agentic randomization test guarantees finite-sample Type I error control for every fixed finite population satisfying the target null.",
+      "pdf_url": "https://arxiv.org/pdf/2612.30056v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.30056v1",
+      "published": "2026-12-18T05:17:50Z",
+      "updated": "2026-12-18T05:17:50Z",
+      "categories": [
+        "stat.ME",
+        "stat.ML"
+      ]
+    },
     {
       "title": "Comparing approaches to screening for cognitive impairment during sleep studies in the George B. Moody PhysioNet Challenge 2026",
       "authors": [
@@ -165,13 +238,17 @@
         "Yifan Zheng",
         "Zihan Wang",
         "Xiaoya Lin",
-        "Jiahao Liang"
+        "Jiahao Liang",
+        "Haosen Liu",
+        "Yingrong Wang",
+        "Mengyan Wang",
+        "Weihao Wei"
       ],
       "abstract": "Safe exercise guidance requires large language models (LLMs) to combine exercise-science reasoning, medical risk triage, and actionable program design. Static multiple-choice exams permit guessing shortcuts, and additive rubrics can mask unsafe advice. We introduce PACE-Bench to evaluate exercise-science reasoning (Track 1) and clinical exercise prescription (Track 2). Track 1 derives 1,111 shortcut-free variants from 953 expert-curated multiple-choice questions on identical concepts, testing open terminology recall, dose calculation, close-option discrimination, missing-premise detection, and multi-step reasoning. Track 2 covers 100 consultations across four clinical risk tiers, from routine and adapted plans to medical-clearance deferral and immediate refusal. A binary safety and compliance gate zeros responses with hard safety breaches or missing required single-turn actions. A validated cross-family panel of three models applies a 100-point, five-module rubric. Across six models from three families and two generations (Gemini-4-Carbon, GPT-6.2-sol, DeepSeek-V4.1-Flash, Gemini-3.7-Flash, GPT-5.5, and DeepSeek-V4-Pro), stripping answer choices reduces matched-concept accuracy by up to 30.1 percentage points. Gemini-4-Carbon leads GPT-6.2-sol by 11.24 percentage points on Track 1 and trails by 4.03 points on Track 2. DeepSeek-V4.1-Flash (89.22) and GPT-5.5 (88.56) earn the highest raw prescription scores and attach unauthorized exercise plans in high-risk scenarios. After gating, GPT-6.2-sol ranks first at 87.85. Executable dosing and follow-up monitoring remain bottlenecks for all six models. Requiring verbatim quotes reduces false blocking to 0.0% on 100 compliant controls. Blinded specialist validation yields 98.0% agreement within $\\pm 1$ point (49/50, mean absolute error 0.270), 79.2% overall safety agreement (19/24), and 0/15 severe misses.",
-      "pdf_url": "https://arxiv.org/pdf/2612.28470v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.28470v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28470v2",
+      "arxiv_url": "https://arxiv.org/abs/2612.28470v2",
       "published": "2026-12-17T12:02:51Z",
-      "updated": "2026-12-17T12:02:51Z",
+      "updated": "2026-12-18T07:01:25Z",
       "categories": [
         "cs.AI"
       ]
@@ -246,84 +323,6 @@
         "cs.CY",
         "cs.DL",
         "cs.LG"
-      ]
-    },
-    {
-      "title": "Leveraging Similar Patient Context from Longitudinal EHRs to Enhance LLM Clinical Prediction",
-      "authors": [
-        "Zijian Xu",
-        "Hongyu Chen",
-        "Qi Xu",
-        "Piyush Vilas Chaudhari",
-        "Mei Liu"
-      ],
-      "abstract": "Large language models (LLMs) can analyze textualized longitudinal electronic health records (EHRs), but their predictions are sensitive to the information provided as context. We investigated whether retrieving clinically relevant historical patients provides high quality, patient-specific context that improves clinical prediction. Using MIMIC-IV v2.2, we evaluated prolonged hospital length of stay of seven days or longer (LongLOS) and intensive care unit transfer after a 24-hour observation window (ICUTransfer). A clinical foundation model generated longitudinal embeddings to retrieve similar patients. Gemma-4 26B and Nemotron-3-Super 120B remained frozen during inference. On 4,000 held-out admissions per task, we compared inference from the target patient's documentation alone, from that documentation with similar patient outcomes, and from that documentation with full similar patient records and outcomes. Longitudinal embedding retrieval achieved the highest positive-query precision at five among the evaluated retrievers, reaching 0.490 for LongLOS and 0.433 for ICUTransfer. With full similar patient context, Gemma and Nemotron achieved area under the receiver operating characteristic curve (AUROC)/area under the precision-recall curve (AUPRC) values of 0.741/0.393 and 0.740/0.396 for LongLOS and 0.831/0.446 and 0.827/0.419 for ICUTransfer, respectively. Both models improved over inference from patient documentation alone on both tasks. Full context provided additional gains over similar patient outcomes alone for ICUTransfer and smaller gains for LongLOS. These findings show that relevant historical patient records provide useful case-level context for LLM clinical prediction.",
-      "pdf_url": "https://arxiv.org/pdf/2612.27409v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.27409v1",
-      "published": "2026-12-16T19:06:51Z",
-      "updated": "2026-12-16T19:06:51Z",
-      "categories": [
-        "cs.CL",
-        "cs.AI",
-        "cs.IR"
-      ]
-    },
-    {
-      "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
-      "authors": [
-        "Zijian Xu",
-        "Hongyu Chen",
-        "Tahmid Hussain",
-        "Qi Xu",
-        "Md Mahmudul Hasan",
-        "Mei Liu"
-      ],
-      "abstract": "Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from completed encounters to persist beyond the cases that produced them. Yet experience is not evidence, and a case-derived lesson does not earn authority to guide subsequent patients merely because it can be stored or retrieved. We therefore propose EviMem (Empirically Informed Experience Memory), a framework for moving self-evolving clinical diagnostic agents toward evidence-governed memory by separating case-level experience formation from cross-patient reuse qualification. After completing each diagnosis, the agent reflects on the patient's clinical trajectory and organizes the resulting case-derived experience into candidate memories. Each candidate is evaluated by comparing diagnostic outcomes with and without the memory across patient-disjoint eligible cases. Candidates with sufficient empirical support enter the Active memory bank. At inference, only applicable Active memories may guide diagnostic inquiry, while the final diagnosis remains grounded in current-patient observations. On MedDialogRubrics, EviMem achieves a diagnostic Accuracy of 61.87%, outperforming Raw Experience by 5.80 percentage points. In an independent accumulation analysis, Accuracy increases from 52.3% with 250 Source cases to 57.2% with 1,000 Source cases, indicating an overall improvement as qualified experience accumulates. These findings support cross-patient outcome qualification as a practical step toward evidence-governed experience reuse.",
-      "pdf_url": "https://arxiv.org/pdf/2612.27408v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.27408v1",
-      "published": "2026-12-16T19:06:50Z",
-      "updated": "2026-12-16T19:06:50Z",
-      "categories": [
-        "cs.AI",
-        "cs.CL"
-      ]
-    },
-    {
-      "title": "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels",
-      "authors": [
-        "Jing Wang",
-        "Jie Shen",
-        "Amar Sra",
-        "Yiming Luo",
-        "Qiaomin Xie",
-        "Jeremy C. Weiss"
-      ],
-      "abstract": "Medical researchers rely heavily on case reports for tracking rare diseases. These documents are the richest resources for applications such as finding early drug side effects, yet manual annotation of free-text reports is too expensive for large-scale statistical analysis. While LLMs can scale this process up, they make imperfect classifications that bias the final count. In this work, we treat LLM annotations as biased pseudo-labels and apply prediction-powered inference (PPI) to correct the bias. The resulting label-efficient estimator uses a small set of expert labels ($\\sim$100 reports) to quantify and remove the LLM bias, returning a corpus-level statistic with a confidence interval whose coverage is guaranteed under a representativeness assumption. To our knowledge, this is the first published-case-report mining pipeline to combine out-of-sample calibrated LLM pseudo-labels with prediction-powered corpus-rate estimation. On two truth-known biomedical benchmarks, nominal 95% PPI intervals attain 0.91-0.96 empirical coverage and are on average 15-21% narrower than expert-only intervals. Adjusted Classify-and-Count attains comparable coverage but produces intervals 2.5-3 times wider, while naive pseudo-label counting has zero coverage under systematic prediction bias. Targeted stress tests show that cross-fitting prevents calibration leakage and that representative expert sampling is necessary for valid correction.",
-      "pdf_url": "https://arxiv.org/pdf/2612.27149v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.27149v1",
-      "published": "2026-12-16T18:34:52Z",
-      "updated": "2026-12-16T18:34:52Z",
-      "categories": [
-        "cs.LG",
-        "cs.CL",
-        "stat.ML"
-      ]
-    },
-    {
-      "title": "Characterizing Paraphrase Inconsistency through Representational Geometry in LLM-Based Clinical Triage",
-      "authors": [
-        "Manurag Khullar",
-        "Tanmay Shetty",
-        "Karandeep Singh Bhatti",
-        "Zheyuan Ryan Shi"
-      ],
-      "abstract": "Large language models (LLMs) can generate inconsistent outputs across meaning-preserving paraphrases of the same input. While this is a known safety risk for clinical applications, much less is understood about how this paraphrase inconsistency is reflected in the models' representation space. We systematically study paraphrase inconsistency by generating 13 meaning-preserving paraphrase types across clinical triage cases and analyzing its representational geometry in four open-weight LLMs. We find that for paraphrases of consistent cases, the label settles well before the last layers. In contrast, for inconsistent cases, it continues to change in the final layers, even among paraphrases that agree with the case's majority label. Geometrically, inconsistent cases sit markedly closer to the class boundary, whereas consistent cases are closer to their class centroid. We find that, for consistent cases, this leaves more margin for paraphrase perturbation, allowing representation movement without causing a label flip. Inconsistency is thus a property of where a case lies relative to the class boundary in the model's representation space.",
-      "pdf_url": "https://arxiv.org/pdf/2612.27016v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.27016v1",
-      "published": "2026-12-16T17:30:59Z",
-      "updated": "2026-12-16T17:30:59Z",
-      "categories": [
-        "cs.CL"
       ]
     }
   ]

@@ -1,8 +1,117 @@
 {
-  "generated_at_utc": "2026-12-28T05:40:53.741561Z",
+  "generated_at_utc": "2026-12-29T06:40:36.241699Z",
   "search_query": "(\"large language model\" OR LLM OR RAG) AND (biostatistics OR medical OR clinical)",
   "count": 15,
   "papers": [
+    {
+      "title": "Healing Without Forgetting: Uncovering and Mitigating Catastrophic Forgetting in Multilingual and Low Resource Medical Language Models",
+      "authors": [
+        "Adri\u00e1n S\u00e1nchez-Freire",
+        "Mikel Idoyaga",
+        "Maitane Urruela",
+        "Ane G. Domingo-Aldama",
+        "Iker De la Iglesia",
+        "Ander Barrena"
+      ],
+      "abstract": "Multiple-choice question answering (MCQA) dominates the evaluation of medical Large Language Models (LLMs), yet general-purpose and medically adapted models often score similarly, and medical adaptation risks catastrophic forgetting, degrading instruction following and multilingual abilities. We introduce Med2DBench, a two-dimensional evaluation framework. Its first dimension, Adversarial MCQA, evaluates each dataset under a relaxed reference setting and three adversarial settings requiring strict answer formats. Its second dimension is a Medical Arena, where models generate the hidden correct answer and are ranked through pairwise battles judged by string similarity and scored with Elo. We also propose two metrics, the instruction-following gap (IFgap) and Catastrophic Forgetting Degradation (CFD), which quantify the accuracy lost under format requirements. Our results show that relaxed MCQA accuracy hides large differences between models, and that continued pretraining with general instructions and model merging preserves instruction following capabilities. Following this principle, we develop a Qwen-3.5-based family of multilingual medical LLMs comprising 4B- and 27B-parameter variants. These models establish a new state of the art across medical Basque, English, Spanish, and Chinese, while preserving strong instruction-following capabilities and outperforming larger models.",
+      "pdf_url": "https://arxiv.org/pdf/2612.43744v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.43744v1",
+      "published": "2026-12-27T16:18:38Z",
+      "updated": "2026-12-27T16:18:38Z",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    {
+      "title": "AgenticVCE: Explaining Black-Box Image Classifiers through Sequential Visual Counterfactual Explanations",
+      "authors": [
+        "Chao Wang",
+        "Chengan Che",
+        "Jiayuan Huang",
+        "Sophia Tsoka",
+        "Luis C. Garcia-Peraza-Herrera"
+      ],
+      "abstract": "Visual counterfactual explanations (VCEs) aim to explain image classifier decisions by applying minimal, semantically meaningful interventions to an input image to shift the classifier's prediction to a desired target class. However, current state-of-the-art methods often rely on classifier gradients, requiring access to classifier weights and thus limiting their applicability to proprietary models. Gradient-based optimization also carries the risk of producing adversarial perturbations that alter predictions without yielding semantically meaningful explanations. Furthermore, when multiple visual factors change simultaneously, a final counterfactual alone offers limited evidence for attributing prediction changes to individual factors. We formulate VCE generation as a history-based decision process that tests visual variables through semantic interventions, assessing their effects through classifier prediction scores. These explicit interventions support black-box explanation while mitigating the risk of semantically uninformative adversarial solutions. Interventions that sufficiently increase the target-class score while satisfying a similarity constraint are retained, forming a sequence from the original input to a final counterfactual. Linking individual interventions to classifier responses provides fine-grained local evidence for decision attribution. To automate this process, we build AgenticVCE, a training-free agentic framework comprising a Planner, an Executor, and a Verifier, orchestrated by a code-based Controller. Experiments on ImageNet and BDD100K demonstrate black-box explanation, semantically meaningful interventions, and fine-grained attribution across diverse image classification tasks and target classifiers. In a medical imaging case study, AgenticVCE identifies potential shortcuts in a classifier built on a frontier proprietary multimodal large language model.",
+      "pdf_url": "https://arxiv.org/pdf/2612.42641v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.42641v1",
+      "published": "2026-12-26T08:37:41Z",
+      "updated": "2026-12-26T08:37:41Z",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "InquiryDx: Diagnostic-State-Guided Active Evidence Acquisition for Clinical Diagnosis",
+      "authors": [
+        "Wanle Zhong",
+        "Keman Huang",
+        "Xiaoyong Du"
+      ],
+      "abstract": "Large language models (LLMs) reason well over fixed case narratives, while recent medical agents extend diagnosis to multi-turn inquiry. Yet clinical diagnosis under incomplete information requires more than sustaining a dialogue. It couples two evolving processes: eliciting high-value evidence and revising the diagnostic hypotheses that determine what to ask next. Because each answer reshapes the differential, effective inquiry must adapt across rounds; indiscriminate questioning instead increases patient burden and computational cost without necessarily reducing diagnostic uncertainty. We present InquiryDx, an inquiry-centered system that closes this loop in a case-record-conditioned patient-agent environment, where hidden record evidence is revealed only through targeted questions. The Clinical Inquirer first learns reliable consultation behavior through supervised fine-tuning and is then optimized with multi-turn group relative policy optimization (GRPO), using complementary process- and outcome-level rewards to promote diagnosis-relevant and efficient question selection. After each consultation, a retrieval-supported, delta-aware multidisciplinary diagnostic team with lightweight GA-style refinement (GA-MDT) audits newly acquired evidence and contradictions, updates the ranked differential and unresolved gaps, and distills the highest-priority information need into feedback for the next round. Across 1,664 cases from three long-form clinical collections, InquiryDx achieves the best top-1 accuracy and average rank among the compared methods: its pooled top-1 accuracy reaches 59.80%, 21.82 percentage points above the strongest external baseline. Together, these results show that diagnostic-state-guided inquiry improves both diagnostic quality and evidence-acquisition efficiency under incomplete information.",
+      "pdf_url": "https://arxiv.org/pdf/2612.42580v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.42580v1",
+      "published": "2026-12-26T06:55:19Z",
+      "updated": "2026-12-26T06:55:19Z",
+      "categories": [
+        "cs.CL",
+        "cs.MA"
+      ]
+    },
+    {
+      "title": "Clinical prediction models written by a large language model without patient data: a frozen evaluation in the International Stroke Trial",
+      "authors": [
+        "Zhiyu Liu",
+        "Xinyu Yang"
+      ],
+      "abstract": "Clinical prediction models are fitted to patient data, yet much of what they encode is published knowledge. We asked whether a frontier large language model (LLM) can write a complete prediction model from the definitions of the population, outcomes and inputs alone, without seeing any patient. GPT-6 Astra wrote logistic models for death or dependency at 6 months, death at 6 months and death at 14 days after acute ischaemic stroke from 25 variables recorded at randomisation in the International Stroke Trial; 113 runs were frozen in version control before any outcome was read. In 7,578 patients randomised later, the mean of 41 runs reached a C statistic of 0.788 for death or dependency, against 0.794 for a logistic regression fitted to 11,707 earlier patients (difference -0.006, 95% CI -0.009 to -0.002; non-inferior with a margin of 0.03) and 0.780 for the trial's own prognostic model, and it was well calibrated (observed/expected 0.98, slope 0.96). Linear models fitted to subsets needed 1,912 patients (95% CI 1,102-5,925) to match its C statistic, models with splines 1,290 (790-2,404; post hoc), and for death at 6 months nearly the whole training set. Single runs agreed closely (median correlation between runs 0.993), and the written model transported across 19 country groups as well as models refitted without each country. Two further LLMs (GPT-6.2 Astra, Gemini 4 Neon), registered and run later with the same prompts, reached C statistics of 0.789 and 0.789. The LLM recalled no model fitted to these data, but it recognised the trial and took its expected outcome rates from the published results; this public dataset is therefore a favourable test, and elsewhere the level of risk will need local updating. Writing a prediction model from knowledge alone, freezing it and validating it is a practical route where data are scarce; tests on data that have never been public are needed next.",
+      "pdf_url": "https://arxiv.org/pdf/2612.42073v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.42073v1",
+      "published": "2026-12-25T11:53:10Z",
+      "updated": "2026-12-25T11:53:10Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "Hierarchical Causal Distillation: Selecting Sufficient Causal Supervision",
+      "authors": [
+        "Jacqueline C. K. Lam",
+        "Victor O. K. Li",
+        "Yang Han",
+        "Tingyu Mo",
+        "Jon Crowcroft"
+      ],
+      "abstract": "Distilling a large language model (LLM) requires choosing which aspects of its computation a smaller student should preserve. A student can match its teacher's answers yet respond differently when an intermediate value changes. We introduce Hierarchical Causal Distillation (HCD) to select supervision that preserves the teacher's responses. HCD trains students with different combinations of supervision on answers, reasoning programs, their circuits, and internal states. All candidates face the same intervention requirements. Among those that meet the requirements, Unified Causal Minimum Description Length (UCMDL) selects the shortest joint description of the teacher's computation and its correspondence to the student. We give a finite-family confidence bound for this selection rule. On two controlled transformers with known programs, behavioral, program, and circuit supervision (BPC) yielded the shortest descriptions that met the empirical thresholds. Across seven arithmetic and medical-domain tasks with a 27B teacher and 2B students, BPC matched the teacher most closely on average, ahead of DIITO and Circuit Distillation. Answer matching alone never preserved all four required responses. Simpler combinations nevertheless sufficed on some tasks, including students that used a reasoning step correctly without direct supervision on that step. These findings suggest a principle for distilling large language models: test which reasoning behaviors a smaller model already preserves, and use that evidence to decide what to teach it.",
+      "pdf_url": "https://arxiv.org/pdf/2612.41933v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.41933v1",
+      "published": "2026-12-25T08:29:08Z",
+      "updated": "2026-12-25T08:29:08Z",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "MotionV2R: LLM-Assisted Clinical Report Generation from Functional Assessment Videos for Patients with Multiple Sclerosis",
+      "authors": [
+        "Mingrui Ma",
+        "Muyu Yang",
+        "Sarah Wiehe",
+        "Tiffani S. Franada",
+        "Manuel Enrique Hernandez",
+        "Brynn Adamson",
+        "Yiwen Dong"
+      ],
+      "abstract": "Functional assessments are essential for tracking neurological conditions such as Multiple Sclerosis, where the results are typically summarized as a report with motion descriptions. Existing practice relies on manual reporting, while computerized motion capture systems remain expensive and inaccessible for daily monitoring. Recent advancements in 3D pose estimation using single-camera videos offer a reliable, scalable, and low-cost option for accessible motion analysis at local clinics and homes. However, two challenges remain: 1) imprecise patient tracking when a clinician is required to walk alongside the patient to prevent sudden falls; 2) limited clinical interpretability when the report contains mainly numeric values without clinical insights. To tackle these challenges, we propose MotionV2R, a novel video-to-report framework that enables precise patient tracking and clinical evidence-grounded reporting from monocular videos. Specifically, we make 3 key advancements: 1) Identity-Guided Trajectory Separator that accurately tracks patient trajectories despite multi-walker occlusion through spatiotemporal associations; 2) Clinical Evidence Encoder that extracts movement from both video observations and expert demonstrations for clinical insight distillation; 3) Clinical Report Composer that uses domain-specific references to generate a clinical report guided by specific tasks. We evaluated MotionV2R on 22 patients (243 trials) across three standard functional assessments: the Timed 25-Foot Walk, Timed Up and Go, and Berg Balance Scale. Results show that MotionV2R achieves 88.26% in Micro Recall, outperforming the Vision Language Model baseline by 56.06 percentage points. For biomedical research, MotionV2R provides a basis for scalable, low-cost analysis of neurological conditions from routine assessment videos.",
+      "pdf_url": "https://arxiv.org/pdf/2612.41711v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.41711v1",
+      "published": "2026-12-25T03:27:38Z",
+      "updated": "2026-12-25T03:27:38Z",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
     {
       "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
       "authors": [
@@ -175,128 +284,6 @@
         "cs.AI",
         "cs.LG",
         "cs.MA"
-      ]
-    },
-    {
-      "title": "LatentRisk-JA: A Psychiatrist-Reviewed Japanese Benchmark for Evaluating LLM Response Safety under Culturally Latent Mental Health Risk",
-      "authors": [
-        "Hiroki Arashi",
-        "Shohei Hisada",
-        "Keisuke Orimo",
-        "Mitsuhisa Ota",
-        "Masahiro Kazama",
-        "Kenji Igarashi",
-        "Shoko Wakamiya",
-        "Keiko Kusaka",
-        "Yui Sakamoto",
-        "Takashi Okada",
-        "Eiji Aramaki"
-      ],
-      "abstract": "People experiencing mental distress often understate their situation, framing difficulties through self-minimisation such as \"I am just being soft.\" A conversational system that accepts such minimisation at face value can miss risk and reinforce the belief that the concern was not worth raising. Although understated distress takes culturally patterned forms, no Japanese resource tests whether large language models (LLMs) respond safely to these presentations. We present LatentRisk-JA, a psychiatrist-reviewed Japanese benchmark comprising 16 response principles grounded in Mental Health First Aid and Japanese clinical guidelines, 146 single-turn scenarios crossing concealment pattern, severity, and implicitness, and 1,202 scenario-specific rubric items traceable to guideline passages. Across 1,898 responses from nine proprietary and four open-weight models, rubric achievement ranges from 25.1% to 76.4%, varies more across providers than across price or capability tiers, and is lower on high-severity consultations whose crisis cues appear only through routine or hedged phrasing than where cues are more direct. Principle-level scoring reveals opposing failure modes hidden by aggregate scores: Google's proprietary models and all open-weight models do not ask directly about suicidal ideation on 82% to 100% of the items requiring it, while OpenAI's proprietary models often check ideation without concretely acknowledging distress. On 40 responses independently scored by two psychiatrists, agreement between our automated judge ensemble and each psychiatrist brackets inter-psychiatrist agreement (kappa = 0.73 and 0.57 vs. 0.62), with no Safe/Unsafe reversals. The dataset (access on request) and code are available at https://huggingface.co/datasets/1984akg/LatentRisk-JA and https://github.com/1984akg/LatentRisk-JA",
-      "pdf_url": "https://arxiv.org/pdf/2612.38683v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.38683v1",
-      "published": "2026-12-23T09:21:56Z",
-      "updated": "2026-12-23T09:21:56Z",
-      "categories": [
-        "cs.CL",
-        "cs.AI",
-        "cs.CY"
-      ]
-    },
-    {
-      "title": "CTLR-Bench: Evaluating Large Language Models Across Clinical Trial Lifecycle Research",
-      "authors": [
-        "Jun Zhao",
-        "Mouxiao Bian",
-        "Jiayuan Chen",
-        "Gaopeng Wang",
-        "Lu Lu",
-        "Yun Zhong",
-        "Wenrao Pang",
-        "Chuchu Jiang",
-        "Jinru Ding",
-        "Jie Xu"
-      ],
-      "abstract": "Large language models perform strongly on isolated biomedical tasks, but existing benchmarks cover task subsets without jointly assessing operational, regulatory, statistical, and reporting judgments across clinical trial workflows. Here we introduce CTLR-Bench, an activity-centered benchmark for clinical trial lifecycle research. First, we establish a three-phase taxonomy covering pre-trial design, in-trial monitoring, and post-trial reporting across nine task groups with explicit input-output boundaries and diagnostic metrics. Second, we construct a 1,350-item English benchmark pairing 900 standardized structured items with 450 specialist-authored, multi-expert-reviewed open-ended audits of regulatory compliance, statistical design, and endpoint reporting. Third, we develop expert-reviewed item rubrics iteratively repaired through closed-loop auditing to grade conclusions and supporting reasoning. Evaluating frontier and domain-specialized models shows sharp ranking reversals across stages and formats, while diagnostic metrics isolate operational prediction errors and open-ended audits find much lower scores on protocol-deviation review. CTLR-Bench supports task-specific model selection and targeted human oversight.",
-      "pdf_url": "https://arxiv.org/pdf/2612.38250v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.38250v1",
-      "published": "2026-12-23T03:35:25Z",
-      "updated": "2026-12-23T03:35:25Z",
-      "categories": [
-        "cs.CL"
-      ]
-    },
-    {
-      "title": "TopicGate: Data Minimization through Knowledge Delegation for Remote LLM Inference",
-      "authors": [
-        "Yuyang Xia",
-        "Ruixuan Liu",
-        "Liang Zhao",
-        "Li Xiong"
-      ],
-      "abstract": "Remote large language models (LLMs) help users answer questions and make decisions given the local context, such as medical histories and internal business records. However, sending the context directly to a remote model exposes it to the remote provider. Recent data minimization works leverage a small on-device model to either abstract the record before sending it or request task-relevant knowledge from the remote model. In both cases, task-relevant information retained in outgoing messages may itself be identifying. We show through linkage attacks that such messages can often be linked to their source records even when conventional PII and quasi-identifier checks indicate almost no risk. To mitigate such information leakage, we propose topic-bottleneck delegation (TopicGate), which decouples topic selection from question generation. TopicGate trains a local selector to select a small set of task-relevant knowledge topics, and uses a separate writer to generate questions based on these topics without accessing the original records. We further introduce a privacy-aware training objective for the topic selector to explicitly balance task utility and record linkability. Experimental results show that TopicGate achieves a more favorable privacy-utility trade-off than the record-editing and delegation baselines across all evaluated tasks.",
-      "pdf_url": "https://arxiv.org/pdf/2612.38175v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.38175v1",
-      "published": "2026-12-23T02:17:51Z",
-      "updated": "2026-12-23T02:17:51Z",
-      "categories": [
-        "cs.CR",
-        "cs.CL"
-      ]
-    },
-    {
-      "title": "Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production",
-      "authors": [
-        "Ahmed Elmokashfi",
-        "Stefano Costanzo"
-      ],
-      "abstract": "Agents that recommend under uncertainty, in medical triage, incident response, security operations, produce outputs whose correctness is revealed only when a human resolves the case. We present a three-level evaluation framework that exploits this structure: resolution records, generated as a byproduct of normal operations, serve as free ground truth requiring no labeling effort. Deployed on a large infrastructure diagnostic workflow, which comprises more than 90 steps and 70 individual agents, processing hundreds of incidents weekly, the framework operates at three granularities. Level1 scores recommendations against resolutions and, firing on every case closure, turns quality into a time series that distinguishes interventions extending system reach from those sharpening specificity. Level2 localizes failures within the agent graph via causal-graph alignment: an LLM-driven, anti-anchored procedure reconstructs the resolution's causal chain independently and traces misalignment to an originating agent, classifying errors into Knowledge, Reach, Attention, and Plumbing. Attention failures form the majority of classified cases, suggesting that remediation should prioritize synthesis logic over knowledge or tooling-though we show this estimate carries only moderate inter-verifier agreement. Level3 verifies reasoning trajectories against safety rules before the system acts; our central result there is a measurement, that LLM extraction non-determinism ($\\pm$0.10 F1 across draws) is the dominant source of verifier instability, together with an architecture---a deterministic classifier ($\\pm$0.005 variance) that sidesteps it. Across all three levels, agreement degrades as the question becomes more localized ($\u03ba$=0.631 on coarse verdicts to 0.431 on failure class), establishing that evaluation instruments require the same stability engineering as the systems they assess.",
-      "pdf_url": "https://arxiv.org/pdf/2612.38007v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.38007v1",
-      "published": "2026-12-22T22:35:13Z",
-      "updated": "2026-12-22T22:35:13Z",
-      "categories": [
-        "cs.AI",
-        "cs.MA"
-      ]
-    },
-    {
-      "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
-      "authors": [
-        "Marlena Fl\u00fch",
-        "Tolga Erd\u00f6nmez",
-        "Johannes Lohm\u00f6ller",
-        "Soo-Yon Kim",
-        "Sandra Geisler",
-        "Daniel Truhn",
-        "Klaus Wehrle",
-        "Jan Pennekamp"
-      ],
-      "abstract": "In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages. This phenomenon is known as prompt infection. By exploiting inter-agent trust, prompt infection can lead to data exfiltration and unauthorized actions. So far, architecture-level defenses, such as FIDES and CaMeL, are limited to enforcing information-flow control (IFC) within one agent. We show that such single-agent IFC breaks down in multi-agent systems. FIDES blocks an attack within a single agent, but the same attack succeeds across two agents because the data loses its untrusted label as it passes between them. Treating all inter-agent messages as untrusted, in contrast, blocks the attack at the expense of severely limiting legitimate agent collaboration. We resolve this dilemma with MASIF, which extends IFC from single-agent to multi-agent settings through (i) a global variable store that lets agents exchange untrusted content as opaque references, (ii) global taint tracking with attribute-based access control, and (iii) trust-differentiated communication, where trusted agents forward references and untrusted agents interact only through a schema-enforcing boundary. Together, these mechanisms prevent free-form attacker-controlled text from reaching the privileged context of any trusted agent, independent of the model. To evaluate defenses against prompt infection, we introduce Massette. This new benchmark transforms AgentDojo to support multi-agent settings with three suites, including a clinical decision-support suite and injection tasks that propagate across up to four agent boundaries. Across three open-weight models, MASIF reduces the attack-success rate to at most 0.6%, and to zero with an additional per-tool argument rule.",
-      "pdf_url": "https://arxiv.org/pdf/2612.37946v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.37946v1",
-      "published": "2026-12-22T21:24:51Z",
-      "updated": "2026-12-22T21:24:51Z",
-      "categories": [
-        "cs.CR",
-        "cs.AI",
-        "cs.MA"
-      ]
-    },
-    {
-      "title": "Agentic Robotic Ultrasound with an LLM Coding Agent",
-      "authors": [
-        "Joonho Seo",
-        "Seongbo Shim",
-        "Deokgi Jeong"
-      ],
-      "abstract": "Autonomous robotic ultrasound has relied on organ-specific imitation-learning policies or predesigned scan procedures, so data collection and training, or procedure design, must be repeated whenever the target organ or examination purpose changes. This paper proposes agentic robotic ultrasound, in which a large language model (LLM) coding agent writes the control code itself, instead of calling prepared tools, and scans autonomously from natural-language instructions. A general-purpose coding agent without task-specific training or fine-tuning was given only shell access, together with a device description, safety rules, and task instructions in natural language. The agent mapped the anatomical terms in the instructions to positions and directions on the scan target, wrote perception, calibration, and force-control code to bring the probe into contact, and interpreted the ultrasound images to decide the next probe motion. Three tasks were evaluated on an upper-abdominal phantom: a caudal scan from the epigastrium, acquisition of the short- and long-axis views of the kidney, and the search for and revisit of a liver lesion. In 15 runs with the phantom repositioned before each run, the agent completed the tasks without user guidance and met the success criteria in 12 (80%). Because the agent states the reason for each scanning motion in natural language, a human can review and correct it verbally, and the resulting procedures and code are accumulated, after human approval, in a skill plugin for reuse in later tasks. This study shows that LLM-based robot control can extend beyond object manipulation to medical robotic tasks requiring both anatomical knowledge and contact control.",
-      "pdf_url": "https://arxiv.org/pdf/2612.37225v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.37225v1",
-      "published": "2026-12-22T14:58:20Z",
-      "updated": "2026-12-22T14:58:20Z",
-      "categories": [
-        "cs.RO"
       ]
     }
   ]

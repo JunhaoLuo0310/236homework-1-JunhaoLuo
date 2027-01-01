@@ -1,289 +1,278 @@
 {
-  "generated_at_utc": "2026-12-29T06:40:36.241699Z",
+  "generated_at_utc": "2027-01-01T06:08:07.663393Z",
   "search_query": "(\"large language model\" OR LLM OR RAG) AND (biostatistics OR medical OR clinical)",
   "count": 15,
   "papers": [
     {
-      "title": "Healing Without Forgetting: Uncovering and Mitigating Catastrophic Forgetting in Multilingual and Low Resource Medical Language Models",
+      "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
       "authors": [
-        "Adri\u00e1n S\u00e1nchez-Freire",
-        "Mikel Idoyaga",
-        "Maitane Urruela",
-        "Ane G. Domingo-Aldama",
-        "Iker De la Iglesia",
-        "Ander Barrena"
+        "Qing Xu",
+        "Zhen Chen"
       ],
-      "abstract": "Multiple-choice question answering (MCQA) dominates the evaluation of medical Large Language Models (LLMs), yet general-purpose and medically adapted models often score similarly, and medical adaptation risks catastrophic forgetting, degrading instruction following and multilingual abilities. We introduce Med2DBench, a two-dimensional evaluation framework. Its first dimension, Adversarial MCQA, evaluates each dataset under a relaxed reference setting and three adversarial settings requiring strict answer formats. Its second dimension is a Medical Arena, where models generate the hidden correct answer and are ranked through pairwise battles judged by string similarity and scored with Elo. We also propose two metrics, the instruction-following gap (IFgap) and Catastrophic Forgetting Degradation (CFD), which quantify the accuracy lost under format requirements. Our results show that relaxed MCQA accuracy hides large differences between models, and that continued pretraining with general instructions and model merging preserves instruction following capabilities. Following this principle, we develop a Qwen-3.5-based family of multilingual medical LLMs comprising 4B- and 27B-parameter variants. These models establish a new state of the art across medical Basque, English, Spanish, and Chinese, while preserving strong instruction-following capabilities and outperforming larger models.",
-      "pdf_url": "https://arxiv.org/pdf/2612.43744v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.43744v1",
-      "published": "2026-12-27T16:18:38Z",
-      "updated": "2026-12-27T16:18:38Z",
-      "categories": [
-        "cs.CL"
-      ]
-    },
-    {
-      "title": "AgenticVCE: Explaining Black-Box Image Classifiers through Sequential Visual Counterfactual Explanations",
-      "authors": [
-        "Chao Wang",
-        "Chengan Che",
-        "Jiayuan Huang",
-        "Sophia Tsoka",
-        "Luis C. Garcia-Peraza-Herrera"
-      ],
-      "abstract": "Visual counterfactual explanations (VCEs) aim to explain image classifier decisions by applying minimal, semantically meaningful interventions to an input image to shift the classifier's prediction to a desired target class. However, current state-of-the-art methods often rely on classifier gradients, requiring access to classifier weights and thus limiting their applicability to proprietary models. Gradient-based optimization also carries the risk of producing adversarial perturbations that alter predictions without yielding semantically meaningful explanations. Furthermore, when multiple visual factors change simultaneously, a final counterfactual alone offers limited evidence for attributing prediction changes to individual factors. We formulate VCE generation as a history-based decision process that tests visual variables through semantic interventions, assessing their effects through classifier prediction scores. These explicit interventions support black-box explanation while mitigating the risk of semantically uninformative adversarial solutions. Interventions that sufficiently increase the target-class score while satisfying a similarity constraint are retained, forming a sequence from the original input to a final counterfactual. Linking individual interventions to classifier responses provides fine-grained local evidence for decision attribution. To automate this process, we build AgenticVCE, a training-free agentic framework comprising a Planner, an Executor, and a Verifier, orchestrated by a code-based Controller. Experiments on ImageNet and BDD100K demonstrate black-box explanation, semantically meaningful interventions, and fine-grained attribution across diverse image classification tasks and target classifiers. In a medical imaging case study, AgenticVCE identifies potential shortcuts in a classifier built on a frontier proprietary multimodal large language model.",
-      "pdf_url": "https://arxiv.org/pdf/2612.42641v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.42641v1",
-      "published": "2026-12-26T08:37:41Z",
-      "updated": "2026-12-26T08:37:41Z",
+      "abstract": "Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical operators express this knowledge explicitly as formulas, but were set aside because every formula had to be designed by hand. We argue that they were constrained not only by their expressiveness, but also by slow human exploration, a bottleneck that large language models (LLMs) can now ease. To this end, we propose ReClassic, an LLM-guided segmentation framework that discovers algorithms from classical operators. Our contributions are threefold. (1) Segmentation as Algorithm Search: We formulate segmentation as algorithm search, where each algorithm extracts evidence, forms regions, and adjusts boundaries with classical operators. (2) LLM-Guided Refinement: We design an iterative process that locates which of these three stages fails, and guides the LLM to revise its operators and formulas, while the coefficients are fitted by numerical optimization. (3) Complexity-Regularized Selection: We introduce an objective that balances accuracy against algorithm complexity, measured by the magnitude of its coefficients, and suppresses the formula terms whose accuracy gain cannot outweigh the complexity they add. At inference, the resulting algorithms require neither neural networks nor LLM calls. Remarkably, ReClassic matches or exceeds seven deep networks in Dice on ultrasound, microscopy, and laparoscopic images, while running at 15 to 32 ms per image on a single CPU thread. With one to five annotated images, it surpasses all seven networks on every dataset, and achieves the highest average Dice among all methods. These results suggest that, in the LLM era, classical operators can return as an accurate, transparent, and lightweight solution for medical image segmentation.",
+      "pdf_url": "https://arxiv.org/pdf/2612.50249v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.50249v1",
+      "published": "2026-12-31T11:07:17Z",
+      "updated": "2026-12-31T11:07:17Z",
       "categories": [
         "cs.CV"
       ]
     },
     {
-      "title": "InquiryDx: Diagnostic-State-Guided Active Evidence Acquisition for Clinical Diagnosis",
+      "title": "Extraction and Standardisation of Vaccine Reactions from Social Media Using Large Language Models",
       "authors": [
-        "Wanle Zhong",
-        "Keman Huang",
-        "Xiaoyong Du"
+        "Sedigh Khademi",
+        "Christopher Palmer",
+        "Muhammad Javed",
+        "Hazel Clothier",
+        "Jim Buttery",
+        "Gerardo Luis Dimaguila"
       ],
-      "abstract": "Large language models (LLMs) reason well over fixed case narratives, while recent medical agents extend diagnosis to multi-turn inquiry. Yet clinical diagnosis under incomplete information requires more than sustaining a dialogue. It couples two evolving processes: eliciting high-value evidence and revising the diagnostic hypotheses that determine what to ask next. Because each answer reshapes the differential, effective inquiry must adapt across rounds; indiscriminate questioning instead increases patient burden and computational cost without necessarily reducing diagnostic uncertainty. We present InquiryDx, an inquiry-centered system that closes this loop in a case-record-conditioned patient-agent environment, where hidden record evidence is revealed only through targeted questions. The Clinical Inquirer first learns reliable consultation behavior through supervised fine-tuning and is then optimized with multi-turn group relative policy optimization (GRPO), using complementary process- and outcome-level rewards to promote diagnosis-relevant and efficient question selection. After each consultation, a retrieval-supported, delta-aware multidisciplinary diagnostic team with lightweight GA-style refinement (GA-MDT) audits newly acquired evidence and contradictions, updates the ranked differential and unresolved gaps, and distills the highest-priority information need into feedback for the next round. Across 1,664 cases from three long-form clinical collections, InquiryDx achieves the best top-1 accuracy and average rank among the compared methods: its pooled top-1 accuracy reaches 59.80%, 21.82 percentage points above the strongest external baseline. Together, these results show that diagnostic-state-guided inquiry improves both diagnostic quality and evidence-acquisition efficiency under incomplete information.",
-      "pdf_url": "https://arxiv.org/pdf/2612.42580v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.42580v1",
-      "published": "2026-12-26T06:55:19Z",
-      "updated": "2026-12-26T06:55:19Z",
-      "categories": [
-        "cs.CL",
-        "cs.MA"
-      ]
-    },
-    {
-      "title": "Clinical prediction models written by a large language model without patient data: a frozen evaluation in the International Stroke Trial",
-      "authors": [
-        "Zhiyu Liu",
-        "Xinyu Yang"
-      ],
-      "abstract": "Clinical prediction models are fitted to patient data, yet much of what they encode is published knowledge. We asked whether a frontier large language model (LLM) can write a complete prediction model from the definitions of the population, outcomes and inputs alone, without seeing any patient. GPT-6 Astra wrote logistic models for death or dependency at 6 months, death at 6 months and death at 14 days after acute ischaemic stroke from 25 variables recorded at randomisation in the International Stroke Trial; 113 runs were frozen in version control before any outcome was read. In 7,578 patients randomised later, the mean of 41 runs reached a C statistic of 0.788 for death or dependency, against 0.794 for a logistic regression fitted to 11,707 earlier patients (difference -0.006, 95% CI -0.009 to -0.002; non-inferior with a margin of 0.03) and 0.780 for the trial's own prognostic model, and it was well calibrated (observed/expected 0.98, slope 0.96). Linear models fitted to subsets needed 1,912 patients (95% CI 1,102-5,925) to match its C statistic, models with splines 1,290 (790-2,404; post hoc), and for death at 6 months nearly the whole training set. Single runs agreed closely (median correlation between runs 0.993), and the written model transported across 19 country groups as well as models refitted without each country. Two further LLMs (GPT-6.2 Astra, Gemini 4 Neon), registered and run later with the same prompts, reached C statistics of 0.789 and 0.789. The LLM recalled no model fitted to these data, but it recognised the trial and took its expected outcome rates from the published results; this public dataset is therefore a favourable test, and elsewhere the level of risk will need local updating. Writing a prediction model from knowledge alone, freezing it and validating it is a practical route where data are scarce; tests on data that have never been public are needed next.",
-      "pdf_url": "https://arxiv.org/pdf/2612.42073v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.42073v1",
-      "published": "2026-12-25T11:53:10Z",
-      "updated": "2026-12-25T11:53:10Z",
-      "categories": [
-        "cs.LG",
-        "cs.AI"
-      ]
-    },
-    {
-      "title": "Hierarchical Causal Distillation: Selecting Sufficient Causal Supervision",
-      "authors": [
-        "Jacqueline C. K. Lam",
-        "Victor O. K. Li",
-        "Yang Han",
-        "Tingyu Mo",
-        "Jon Crowcroft"
-      ],
-      "abstract": "Distilling a large language model (LLM) requires choosing which aspects of its computation a smaller student should preserve. A student can match its teacher's answers yet respond differently when an intermediate value changes. We introduce Hierarchical Causal Distillation (HCD) to select supervision that preserves the teacher's responses. HCD trains students with different combinations of supervision on answers, reasoning programs, their circuits, and internal states. All candidates face the same intervention requirements. Among those that meet the requirements, Unified Causal Minimum Description Length (UCMDL) selects the shortest joint description of the teacher's computation and its correspondence to the student. We give a finite-family confidence bound for this selection rule. On two controlled transformers with known programs, behavioral, program, and circuit supervision (BPC) yielded the shortest descriptions that met the empirical thresholds. Across seven arithmetic and medical-domain tasks with a 27B teacher and 2B students, BPC matched the teacher most closely on average, ahead of DIITO and Circuit Distillation. Answer matching alone never preserved all four required responses. Simpler combinations nevertheless sufficed on some tasks, including students that used a reasoning step correctly without direct supervision on that step. These findings suggest a principle for distilling large language models: test which reasoning behaviors a smaller model already preserves, and use that evidence to decide what to teach it.",
-      "pdf_url": "https://arxiv.org/pdf/2612.41933v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.41933v1",
-      "published": "2026-12-25T08:29:08Z",
-      "updated": "2026-12-25T08:29:08Z",
-      "categories": [
-        "cs.LG"
-      ]
-    },
-    {
-      "title": "MotionV2R: LLM-Assisted Clinical Report Generation from Functional Assessment Videos for Patients with Multiple Sclerosis",
-      "authors": [
-        "Mingrui Ma",
-        "Muyu Yang",
-        "Sarah Wiehe",
-        "Tiffani S. Franada",
-        "Manuel Enrique Hernandez",
-        "Brynn Adamson",
-        "Yiwen Dong"
-      ],
-      "abstract": "Functional assessments are essential for tracking neurological conditions such as Multiple Sclerosis, where the results are typically summarized as a report with motion descriptions. Existing practice relies on manual reporting, while computerized motion capture systems remain expensive and inaccessible for daily monitoring. Recent advancements in 3D pose estimation using single-camera videos offer a reliable, scalable, and low-cost option for accessible motion analysis at local clinics and homes. However, two challenges remain: 1) imprecise patient tracking when a clinician is required to walk alongside the patient to prevent sudden falls; 2) limited clinical interpretability when the report contains mainly numeric values without clinical insights. To tackle these challenges, we propose MotionV2R, a novel video-to-report framework that enables precise patient tracking and clinical evidence-grounded reporting from monocular videos. Specifically, we make 3 key advancements: 1) Identity-Guided Trajectory Separator that accurately tracks patient trajectories despite multi-walker occlusion through spatiotemporal associations; 2) Clinical Evidence Encoder that extracts movement from both video observations and expert demonstrations for clinical insight distillation; 3) Clinical Report Composer that uses domain-specific references to generate a clinical report guided by specific tasks. We evaluated MotionV2R on 22 patients (243 trials) across three standard functional assessments: the Timed 25-Foot Walk, Timed Up and Go, and Berg Balance Scale. Results show that MotionV2R achieves 88.26% in Micro Recall, outperforming the Vision Language Model baseline by 56.06 percentage points. For biomedical research, MotionV2R provides a basis for scalable, low-cost analysis of neurological conditions from routine assessment videos.",
-      "pdf_url": "https://arxiv.org/pdf/2612.41711v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.41711v1",
-      "published": "2026-12-25T03:27:38Z",
-      "updated": "2026-12-25T03:27:38Z",
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ]
-    },
-    {
-      "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
-      "authors": [
-        "Mika Littor",
-        "Aakanksha Naik",
-        "Eric Horvitz",
-        "Tom Hope"
-      ],
-      "abstract": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual cases, anticipate severe outcomes, and generate insights. We build EdgeCase-EHR, a knowledge base of case reports reformulated into realistic single-hospitalization electronic health record notes linked to outcomes and authors' insights. Because retrospective reports mix visits and hindsight, we develop Case2EHR, a pipeline with verified corrections to limit temporal leakage and misattribution. We introduce insight generation, a single-case discovery task testing whether LLMs, given only one hospital record and no cues, identify what is unusual and state implications, hypotheses, and research questions. We evaluate 15 LLMs on admission-time outcome prediction and insight generation using post-cutoff reports. GPT-6.3 Astra reaches only 16.7-20.4% precision on sepsis and acute organ failure, and models miss most authors' insights, especially on mechanisms and research questions. Fine-tuning open LLMs improves prediction and beats zero-shot prompting on acute organ failure. We hope our work will help turn reported anomalies into a continually updated library for training and evaluating AI at the edge of medical understanding.",
-      "pdf_url": "https://arxiv.org/pdf/2612.41423v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.41423v1",
-      "published": "2026-12-24T18:54:27Z",
-      "updated": "2026-12-24T18:54:27Z",
-      "categories": [
-        "cs.CL",
-        "cs.AI",
-        "cs.DL"
-      ]
-    },
-    {
-      "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support",
-      "authors": [
-        "Tyler Morris",
-        "Carter Whitworth",
-        "Jennifer Martindale-Adams",
-        "Linda O. Nichols",
-        "Sharon Bowland",
-        "Yunhe Feng",
-        "Xiaopeng Zhao",
-        "Wenjun Zhou"
-      ],
-      "abstract": "Informal caregivers of persons with Alzheimer's disease and related dementias often need timely, practical, and emotionally supportive guidance, yet existing large language model (LLM) evaluations for healthcare primarily emphasize clinical correctness, retrieval faithfulness, or general text quality. These criteria are necessary but insufficient for dementia caregiver support, where a response may be factually accurate while still being too abstract, emotionally insensitive, difficult to understand, or unrealistic for home-based care. We introduce DemenCare, a caregiver-centric evaluation framework with pilot human evaluation for assessing LLM-generated educational support for informal dementia caregivers. DemenCare defines ten metrics across five categories: safety, actionability, empathy, clarity, and grounding. We conduct two human rating studies comparing peer-written and LLM-generated answers to informal caregiver questions. The results show that AI-generated responses generally receive higher ratings than sampled peer-written responses on most dimensions. Additionally, we find that grounding alone does not guarantee stronger empathy, redirection, or crisis-sensitive support. In particular, retrieval-augmented generation (RAG) answers score higher than baseline LLM answers on reading level and are otherwise rated similarly, with no gain in empathy or redirection. DemenCare provides a literature-informed candidate metric set, an operational scoring rubric, and pilot evidence about its use for developing and auditing AI systems for informal dementia caregiver support, without implying readiness for autonomous clinical deployment. The present evaluation covers 45 answers spanning 25 unique caregiver questions and should be read as hypothesis-generating rather than as a comprehensive benchmark.",
-      "pdf_url": "https://arxiv.org/pdf/2612.41344v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.41344v1",
-      "published": "2026-12-24T18:00:43Z",
-      "updated": "2026-12-24T18:00:43Z",
-      "categories": [
-        "cs.CL",
-        "cs.AI",
-        "cs.HC"
-      ]
-    },
-    {
-      "title": "Role-aware clinical question answering using Large Language Models in Intensive Care: Dataset Development and Experimental Evaluation",
-      "authors": [
-        "Shweta Dayal",
-        "Ahmad Aghaebrahimian"
-      ],
-      "abstract": "Background. Existing clinical question answering (QA) systems generally provide answers without considering the professional role of the user. In an intensive care unit (ICU), physicians, nurses, and medical students have different responsibilities. Therefore, the same clinical question may require a different answer for each role. Existing clinical QA datasets lack parallel role-specific answers, and previous studies using role prompting have reported mixed results. Methods. Questions were generated from 41 intensive care guidelines published under CC BY licences. Each question had three answers, one for a physician, one for an ICU nurse, and one for a medical student. Role definitions were based on CanMEDS, the ANA Scope of Practice, and GMC Outcomes for Graduates. A multistage filtering pipeline assessed faithfulness, comprehensiveness, professional scope, fluency, and role differentiation. The dataset was split by question into training (n=1,076), development (n=153), and test (n=308) sets. Qwen3-8B was fine-tuned using QLoRA. Six experimental conditions were evaluated on the same 286 test questions. Role separation was measured using a cross-target margin based on BERTScore F1, comparing each answer against its own and the other two references. Faithfulness was assessed in four conditions by checking individual claims against the source guideline. Statistical significance was assessed using paired Wilcoxon signed-rank tests, and confidence intervals were calculated using 10,000 paired bootstrap resamples. Results. ICU-RoleQA contains 1,537 questions and 4,611 role-specific reference answers. There was no role separation in the base model (margin 0.000; ranking accuracy 33.3%). Prompting increased the margin to 0.082 (95% CI: 0.080-0.085), while role boundary violations among nurse and student answers decreased from 35.8% to 9.4%.",
-      "pdf_url": "https://arxiv.org/pdf/2612.41123v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.41123v1",
-      "published": "2026-12-24T15:27:54Z",
-      "updated": "2026-12-24T15:27:54Z",
+      "abstract": "Social media offers a complementary source for vaccine safety surveillance, capturing first-person adverse event reports in colloquial language. We present a pipeline that extracts vaccine adverse event mentions from social media posts, together with normalised clinical versions of each reaction, and maps these to the Medical Dictionary for Regulatory Activities (MedDRA). A fixed-logic mapping stage combines exact lexical lookup and SapBERT embedding similarity, with a SNOMED CT fallback, and works unchanged with any extraction model. We compared a commercial model (GPT-5 Nano) with two locally deployable open-weight models (Llama 3.1-8B, Qwen 2.5-7B) on vaccine-related posts from Reddit, Bluesky, YouTube and X. A mapping evaluation, in which an expert checked a stratified, reweighted sample of 283 of the 2,123 unique normalised reactions against their source posts, found 79.1% accuracy at the Lowest Level Term (LLT) and 89.4% at the Preferred Term (PT). Errors split almost evenly between extraction and mapping; with well-formed extractions, PT accuracy reached 94.3%. Accuracy was highest on reactions extracted by GPT-5 Nano (90.5% LLT, 93.0% PT), followed by Llama 3.1-8B (76.4%, 91.2%) and Qwen 2.5-7B (71.6%, 83.2%). An end-to-end evaluation scored all three models against expert annotation of 380 Reddit posts, counting missed and spurious reactions as well as miscoded ones. PT-level F1 was 0.67 for GPT-5 Nano, 0.56 for Llama 3.1-8B and 0.43 for Qwen 2.5-7B. GPT-5 Nano identified 85% of the gold reactions; the two open-weight models together identified 84%. GPT-5 Nano and Llama 3.1-8B lost more reactions at coding than by missing them, whereas Qwen 2.5-7B lost most by missing them. An ensemble of open-weight models could therefore match the commercial model's coverage, offering a practical, privacy-preserving alternative, with coding accuracy the main target for improvement.",
+      "pdf_url": "https://arxiv.org/pdf/2612.50026v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.50026v1",
+      "published": "2026-12-31T08:00:08Z",
+      "updated": "2026-12-31T08:00:08Z",
       "categories": [
         "cs.CL"
       ]
     },
     {
-      "title": "Prototype-Grounded World Model for Tooth Alignment with Joint-Embedding Predictive Architecture",
+      "title": "Living Evidence: a large language model-assisted platform for traceable, continuously updated evidence synthesis",
       "authors": [
-        "Yeying Fan",
-        "Tianle Dai",
-        "Yukun Wang",
-        "Changsong Lei",
-        "Shaofeng Wang",
-        "Huankun Sheng",
-        "Ming Li",
-        "YongJin Liu"
+        "Mengshan Zhao",
+        "Hao Dai",
+        "Haoran Ding",
+        "Tien-yu Chang",
+        "Grace Schmitt",
+        "Grace Montana",
+        "Jiale Zhang",
+        "Shuyan Luo",
+        "Xing He",
+        "Jingchuan Guo",
+        "Jiang Bian"
       ],
-      "abstract": "3D tooth alignment is a critical task in digital orthodontics, as it has important implications for oral health and quality of life. Existing methods primarily predict a single post-treatment tooth arrangement from initial geometry, overlooking the effects of different treatment intentions on treatment processes and outcomes. In clinical practice, orthodontists draw on previous cases to inform clinical judgments and formulate treatment intentions. Inspired by this practice, we propose a prototype-grounded world model for tooth alignment that rolls out post-treatment tooth arrangements under different treatment intentions, while supporting clinician-in-the-loop interaction during the rollout. Specifically, an LLM-based policy agent proposes candidate treatment intentions. Prototype-grounded dynamics integrates target-state prediction based on the joint-embedding predictive architecture (JEPA) with hierarchical retrieval from a tooth-action prototype bank, leveraging historical action patterns to bridge abstract treatment intentions and concrete tooth actions. Finally, inference independently rolls out post-treatment arrangements under alternative treatment intentions. Extensive ablation and comparative experiments demonstrate the effectiveness and superiority of our method, highlighting its potential in orthodontic treatment.",
-      "pdf_url": "https://arxiv.org/pdf/2612.40207v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.40207v1",
-      "published": "2026-12-24T02:42:39Z",
-      "updated": "2026-12-24T02:42:39Z",
+      "abstract": "Objective: To build and validate the Living Evidence, an open-source platform that uses large language models to retrieve evidence from literature search to a dashboard of comparable findings. Materials and Methods: The researcher sets the question and makes the final decisions. The platform finds studies, extracts each estimate with a supporting quote and checks it against the source, codes populations, drugs and outcomes to standard vocabularies (SNOMED CT, RxNorm and Anatomical Therapeutic Chemical classes), and groups the estimates into clinical questions, without pooling them. In screening, extraction, source checking and coding, two models work independently and a third adjudicates. We ran it on observational studies of glucagon-like peptide-1 receptor agonists and cancer. Results: Of 371 initial records, the platform included 109 studies and kept 3,726 effect estimates. Those that fitted a clinical question formed 459 questions, 97 of them with two or more studies. Screening sensitivity was 81.6% (95% CI, 73.9%-87.4%) and specificity 97.2% compared to the human reviewers. On 15 randomly sampled papers, the platform extracted 88.9% of the estimates printed in the articles. The source check confirmed 98.3% of estimates. Reviewers accepted 17 of 20 adjudicated codes (85%). Conclusion: Living Evidence makes evidence synthesis faster to run and easier to keep up to date: it finds and reads the literature, organizes the results by clinical question, and keeps every estimate traceable to its source, while researchers make the final decisions. Released as open-source software, it offers a practical tool for building and maintaining living evidence syntheses.",
+      "pdf_url": "https://arxiv.org/pdf/2612.49624v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.49624v1",
+      "published": "2026-12-31T02:42:50Z",
+      "updated": "2026-12-31T02:42:50Z",
       "categories": [
-        "cs.CV"
+        "cs.IR"
       ]
     },
     {
-      "title": "Coding rare failure modes in field reports when a fine-tuned classifier and a large language model agree",
+      "title": "Quantifying Prompt-Induced Structural Uncertainty in LLM Reasoning with Markov Models: A Case Study in Clinical Depression Detection",
       "authors": [
-        "Jongkwan Choi"
+        "Giuliano Lorenzoni",
+        "Paulo Alencar",
+        "Donald Cowan"
       ],
-      "abstract": "Failures are counted by mode from codes on field reports, and a fine-tuned classifier seldom assigns the codes of rare failure modes. A large language model (LLM) given the code list can name rare codes without training reports, but also places them on many other reports. We propose an agreement rule: a rare code is placed only when it is the highest-ranked rare code within the classifier's top five and an LLM that answers without seeing this ranking names it. We test it with two open-weight LLMs on about 1.5 million cleaned medical device and aircraft service difficulty reports, filed from January 2025 to October 2026 under codes seen in training. The rule places 1.4 to 2.4 times as many rare codes correctly as the classifier, without more false placements, with LLM calls on 0.65% to 3.7% of reports. It finds more rare failure modes in three of four stream-years, with fewer false alarms in all four. For the reports without a rare code, a selection model that chooses among the coders' candidate codes raises accuracy over the classifier by 0.9 to 3.3 points when the LLM answers every report. Rare codes below the classifier's top five are not placed.",
-      "pdf_url": "https://arxiv.org/pdf/2612.40128v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.40128v1",
-      "published": "2026-12-24T00:56:26Z",
-      "updated": "2026-12-24T00:56:26Z",
+      "abstract": "Large Language Models (LLMs) can generate different reasoning traces under repeated stochastic inference, while prompting strategies can reshape their structure. Yet prompting evaluations typically focus on output-level metrics such as accuracy or F1, revealing little about prompt-induced uncertainty in generated reasoning structure. We propose an empirical Markovian abstraction to characterize structural variation in observable, model-generated rationale traces through transitions between discrete semantic categories. This descriptive representation does not assume that the underlying autoregressive generation mechanism is Markovian over those categories. The framework characterizes prompt-conditioned transition diversity, trajectory length, recurrence, finite-sample structural variability, and inter-strategy divergence without interpreting these quantities as model confidence or latent epistemic uncertainty. On the DAIC-WOZ clinical interview dataset, we compare Direct Instruction (DI), Structured Reasoning (SR), and Chain-of-Thought (CoT) under in-sample and out-of-sample evaluation. The strategies exhibit distinct observed structural profiles: DI produces more concentrated transition dynamics and shorter trajectories, CoT exhibits greater transition diversity and longer trajectories, and SR occupies an intermediate regime. These patterns remain qualitatively consistent across evaluation regimes and controlled ablations. Results illustrate how complementary trace descriptors reveal prompt-conditioned structural variation not summarized by output-level performance alone; they do not establish reasoning faithfulness or a ranking of decision reliability. In sensitive domains such as depression-related clinical interview analysis, such structural observability offers a complementary basis for auditing prompt-dependent behavior without implying clinical validity or decision reliability.",
+      "pdf_url": "https://arxiv.org/pdf/2612.49431v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.49431v1",
+      "published": "2026-12-30T22:37:01Z",
+      "updated": "2026-12-30T22:37:01Z",
       "categories": [
-        "cs.LG",
-        "cs.CL"
+        "cs.AI"
       ]
     },
     {
-      "title": "Close Enough to Be Dangerous: Structural Shortcuts Behind Large Language Models' Knowledge of ICD Codes",
+      "title": "TRIAGE: Trustworthy Retrieval-based Interpretability with Abstention for Grounded Explanations in Clinical Decision Support System",
       "authors": [
-        "Kevin H. Guo",
-        "Chao Yan",
-        "Zhijun Yin",
-        "Bradley Malin"
+        "Lorenzo Mannocci",
+        "Francesca Naretto",
+        "Anna Monreale"
       ],
-      "abstract": "Language models (LMs) are widely explored to assign and interpret the medical codes that underlie clinical documentation, billing, and research, but remain limited by inaccurate or imprecise coding. We investigate these failures and show that LMs' apparent familiarity with coding reflects structural shortcuts drawn from broad disease categories rather than knowledge of the lower-level subdivisions where clinical details reside. Specifically, we pair real codes with look-alike variants that substitute fictitious characters across hierarchical subdivision, category, and chapter levels, finding that models accept codes with fictitious subdivisions almost as often as real codes. Through activation patching, we provide mechanistic evidence that models rely primarily on category-level representations rather than subdivisions. In addition, we demonstrate how open-ended generation and chain-of-thought reasoning can exacerbate shortcuts, while common safeguards, from uncertainty monitoring to activation steering, may fail to reliably detect or mitigate them. Lastly, we demonstrate how such shortcuts may drive biases toward certain country-specific code sets over others. As LMs witness rapid adoption in healthcare, our work highlights the risk of subtle, shortcut-driven errors that may propagate across patient records, claims, and care, underscoring the need for more rigorous evaluation and localized safeguards in clinical deployment.",
-      "pdf_url": "https://arxiv.org/pdf/2612.40022v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.40022v1",
-      "published": "2026-12-23T21:55:01Z",
-      "updated": "2026-12-23T21:55:01Z",
+      "abstract": "The ability to explain Artificial Intelligence systems is increasingly important in healthcare, where predictive models support high-stakes decisions but can remain difficult for clinicians to interpret. Traditional explanation methods provide useful insights, but their outputs may still be difficult to understand. Large Language Models can address this limitation by generating natural-language explanations, but introduce risks related to hallucinations and limited traceability. Retrieval-Augmented Generation can mitigate some of these risks by grounding generation in external medical knowledge. In this work, we propose TRIAGE, a modular framework for explainable clinical decision support combining traditional Machine Learning models and feature-based explainers with a generative enhancer and a selector governing the final output. The selector abstains when the available evidence is insufficient or conflicting. We evaluate TRIAGE on five healthcare classification datasets, comparing black-boxes, local explainers, and enhancer configurations. Our results show that traditional Machine Learning models provide more reliable predictions and explanations. Traditional black-box models achieve stronger performance on the disease class than LLM- or RAG-based enhancers, reaching a best average F1-score of 0.673 compared with 0.476. Sensitivity and ablation analyses further show that the selector regulates the contribution of the different components: stricter enhancer consistency requirements generally shift the system toward the traditional pipeline, while removing this criterion increases enhancer exposure and can reduce predictive performance.",
+      "pdf_url": "https://arxiv.org/pdf/2612.48712v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.48712v1",
+      "published": "2026-12-30T15:58:12Z",
+      "updated": "2026-12-30T15:58:12Z",
       "categories": [
-        "cs.CL",
         "cs.AI",
         "cs.LG"
       ]
     },
     {
-      "title": "SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation",
+      "title": "\"No Errors Found\": Review Verdicts Shift the Threshold at Which Large Language Models Flag Medical Errors",
       "authors": [
-        "Sicheng Yang",
-        "Hongqiu Wang",
-        "Haipeng Zhou",
-        "Fei Song",
-        "Jiashu Xu",
-        "Rui Tang",
-        "Long Bai",
-        "Guang Yang",
-        "Nassir Navab",
-        "Yike Guo",
-        "Lei Zhu"
+        "Nahid Hossain",
+        "Md Faisal Kabir"
       ],
-      "abstract": "Medical image segmentation involves outlining structures across diverse imaging modalities and organs. Existing approaches often rely on task-specific networks or dedicated mask decoders to predict whether each pixel belongs to the target. We found that tracing a boundary one point at a time naturally aligns with the autoregressive generation of large language models. We developed SegScale, a vision-language model that takes an image and a text prompt as input and generates the target's boundary coordinates directly as text. Training and evaluation spanned 270 datasets across 12 imaging modalities. During the training stage, we used 3.62 million images with 16.15 million annotations drawn from 246 datasets after filtering and deduplication. We tested SegScale on 774,619 image-target pairs from 34 public subsets, 77 internal subsets and 24 external datasets. Our results suggest that larger models and more training data improve segmentation performance. We improved mask overlap through reinforcement learning and visualised how the model's attention shifted as it traced each boundary. SegScale demonstrated strong segmentation performance across all three benchmarks. By framing segmentation as next-token prediction, SegScale offers a simple and effective way to make segmentation a native capability of vision-language models, enabling it to benefit directly from advances in training, post-training and inference within the rapidly evolving large language model ecosystem.",
-      "pdf_url": "https://arxiv.org/pdf/2612.39464v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.39464v1",
-      "published": "2026-12-23T16:32:17Z",
-      "updated": "2026-12-23T16:32:17Z",
+      "abstract": "Large language models (LLMs) are proposed as a second check for errors in clinical notes, and health systems that keep patient data on site need open-weight models. Benchmarks omit the author, signature and review status that accompany a note in deployment. In a controlled experiment, only an uninformative metadata header varied; text, task and model were fixed. Signal detection theory separated discrimination (telling erroneous from correct text) from the criterion (readiness to flag), and a factorial design separated verdict from reviewer. Across 19 open-weight configurations, 4,182 examination-derived texts and 2.55 million responses, approval made all 16 responsive configurations less willing to flag errors; suspected-error headers did the opposite. In 11 of 16, approval changed more decisions than identical reruns, which changed up to 15% even under greedy decoding. In the 10 discriminating configurations, approval raised the criterion by 0.18 (95% confidence interval 0.13 to 0.24) with discrimination statistically equivalent, and \"no errors found\" lowered sensitivity by 4.6 percentage points. Balanced accuracy rose slightly, so accuracy-based evaluation would reward the shift. The verdict, not the signature, drove it in free text, Fast Healthcare Interoperability Resources (FHIR), JavaScript Object Notation (JSON) and Health Level Seven (HL7) version 2 alike, even when attributed to software. Two obvious fixes fell short: the system message offered no isolation, and an ignore instruction removed only 42% of the approval shift. Shown a prior verdict, a detector is least vigilant where an error already passed one check, so upstream review verdicts should be withheld from it.",
+      "pdf_url": "https://arxiv.org/pdf/2612.48673v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.48673v1",
+      "published": "2026-12-30T15:37:47Z",
+      "updated": "2026-12-30T15:37:47Z",
       "categories": [
-        "cs.CV"
+        "cs.CL"
       ]
     },
     {
-      "title": "SPRINTing ahead: Practical guidance for readying public data for longitudinal analyses",
+      "title": "PrivSpec: Interpretable Privacy Auditing of Text Obfuscation via Sparse Autoencoders",
       "authors": [
-        "Sophia Yazzourh",
-        "Janie Coulombe",
-        "Erica E. M. Moodie",
-        "Dany El-Riachi",
-        "Fanxing Du",
-        "Tianze Jiao"
+        "Zixuan Zhang",
+        "Jinxin Zuo",
+        "Jinxiang Pang",
+        "Yueming Lu",
+        "Fenghua Li"
       ],
-      "abstract": "Publicly available clinical trial databases are valuable resources for developing and evaluating statistical methods for longitudinal data, as well as studying clinical and epidemiological questions beyond the original study objectives. However, preparing analysis-ready longitudinal datasets often requires extensive preprocessing, which is not always documented in reproducible workflows, limiting accessibility and reuse. We present a reproducible workflow for longitudinal data preparation, illustrated using the Systolic Blood Pressure Intervention Trial (SPRINT). Starting from the original BioLINCC release, the workflow integrates repeated clinical measurements, harmonizes antihypertensive medications, reconstructs patient and treatment histories, and addresses missing covariates through multiple imputation. The resulting dataset includes 7,704 participants across seven standardized visits during the first year after randomization. We also investigate large language model-assisted medication harmonization, achieving 97.0% agreement with expert classifications among medication names classified by both approaches. To illustrate the dataset's utility, we use generalized estimating equations to examine associations between cumulative treatment exposure and systolic blood pressure, and Q-learning to explore individualized treatment recommendations under different regression approaches and clinical objectives. The detailed workflow and accompanying R code support reproducible analyses of SPRINT data while providing a transferable template for preparing other publicly available clinical trial datasets.",
-      "pdf_url": "https://arxiv.org/pdf/2612.39176v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.39176v1",
-      "published": "2026-12-23T14:18:52Z",
-      "updated": "2026-12-23T14:18:52Z",
+      "abstract": "As large language models (LLMs) advance in contextual reasoning, publicly released unstructured texts containing sensitive information, such as clinical notes, industrial logs, and social media posts, face growing inference-time privacy risks, demanding reliable measurement of text obfuscation efficacy and residual leakage. However, existing auditing methods, including surface matching, black-box LLM judges, and dense representation probes, generalize poorly to unseen obfuscators or open-vocabulary secrets and fail to provide interpretable localization of the semantic concepts or text spans driving exposure. We present PrivSpec, an interpretable privacy auditing framework built on pretrained sparse autoencoders (SAEs) that combines format-aligned counterfactual controls with privacy-specificity weighting to isolate secret-related sparse concepts while suppressing background context and positional sink noise without manual rules. Reusing the same frozen features and weights in a single forward pass, PrivSpec applies unsupervised log-compressed aggregation to jointly output risk scores and annotation-free token-level attribution for compliance review and targeted remediation. Across two independent auditing backbones and multilingual benchmarks, PrivSpec improves open-vocabulary risk ranking by up to 6.5 percentage points in ROC-AUC over regularized dense linear probes and achieves up to 0.947 ROC-AUC under zero-retraining transfer to unseen obfuscators while avoiding the score collapse of supervised probes. Its token-level attribution also improves implicit quasi-identifier localization by 12.8 percentage points over dense projection and guides iterative redaction to reduce attack success rate on compromised texts from 100% to 35%-55%, while its risk scoring attains 80%-90% high-risk triage precision under a 10% review budget.",
+      "pdf_url": "https://arxiv.org/pdf/2612.48374v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.48374v1",
+      "published": "2026-12-30T12:43:19Z",
+      "updated": "2026-12-30T12:43:19Z",
       "categories": [
-        "stat.AP",
-        "stat.ME"
+        "cs.CR",
+        "cs.CL",
+        "cs.LG"
       ]
     },
     {
-      "title": "Interrogate, Then Read: Selective Observation Access for LLM Agents",
+      "title": "Detecting and Mitigating Confabulation in Long-Form Biomedical Summaries",
       "authors": [
-        "BHVSP Subrahmanyam",
-        "Saiankit Shankar",
-        "Neeraj Choudhary"
+        "Adi Simhi",
+        "Tal Haklay",
+        "Vineet Verma",
+        "Dakota Robarts",
+        "Karin Noy",
+        "Mayur Khanna",
+        "Pei-Yun Sabrina Hsueh",
+        "Yonatan Belinkov",
+        "Hendrik Luuk"
       ],
-      "abstract": "LLM agents often read an entire tool output to make a single next- action decision, even when most of it is irrelevant. In Interrogate, Then Read (ITR), the agent first sees a handle for the observation and asks a small set of typed questions about it. An open-weight System 1 decision model reads the observation and returns answer probabilities. A lightweight controller uses these probabilities, ob- servation length and, in one variant, action uncertainty to estimate whether reading the full text is worth its cost. We train the con- troller on paired decisions made with and without full observations. On web shopping, clinical records and a science simulator, we com- pare task completion, input tokens, and end-to-end latency against full reading, fixed confidence thresholds, and short summaries. The study examines when typed interrogation saves context and when errors in the System 1 model make direct reading necessary. Code is available at: https://anonymous.4open.science/r/interrogate-then- read-9705/",
-      "pdf_url": "https://arxiv.org/pdf/2612.38798v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.38798v1",
-      "published": "2026-12-23T10:37:26Z",
-      "updated": "2026-12-23T10:37:26Z",
+      "abstract": "LLMs paired with retrieval-augmented generation are increasingly deployed to synthesize biomedical literature for drug development and clinical decision support. However, models tend to produce unfaithful statements that are hard to detect. A question-answering dataset with retrieved literature evidence was constructed from 1,403 gene-function queries. We developed an exhaustive confabulation taxonomy with mutually exclusive subtypes, including injection of out-of-context entities and unsupported recombination of in-context entities. An automated faithfulness adjudication and subtyping pipeline, validated against human annotations of 221 statements from five reviewers, quantified the effects of attention-head ablation and mitigation instructions on confabulation. Faithfulness judgments agreed with concordant reviewer labels in 83.6% of cases. Subtype assignments agreed with expert annotations in 81.0% of repeated assessments. A prompt combining a general request for faithfulness with subtype-specific instructions significantly reduced the rate of unfaithful statements compared with a generic mitigation instruction. Verbose instructions increased unfaithful statements per question through longer responses, without evidence of further improvement per statement. Subtype-specific instructions reduced injection proportionally more than recombination, with significant differences persisting after response-length matching. Single-head mean ablation significantly affected confabulation correction and introduction in some heads when all ablation episodes were included, but not when restricted to ablations that changed the targeted text, indicating that head-specific contributions must be assessed among text-changing ablations. The mitigation findings support a functional distinction between injection and recombination, and favor combining generic with concise subtype-specific instructions.",
+      "pdf_url": "https://arxiv.org/pdf/2612.48158v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.48158v1",
+      "published": "2026-12-30T10:11:28Z",
+      "updated": "2026-12-30T10:11:28Z",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    {
+      "title": "SAGE: Schema-Aware Generation of Differentially Private Synthetic Tabular Data with Small Language Models",
+      "authors": [
+        "Antonio Pelusi",
+        "Stefano Braghin",
+        "Alberto Trombetta"
+      ],
+      "abstract": "Sensitive tabular records, such as clinical, financial, or census data, are valuable for research but often cannot be shared. Synthetic data is an alternative, and differential privacy (DP) limits the influence that any single record can have. We present SAGE, a configurable pipeline that turns small language models (SLMs) into tabular data synthesizers with optional DP, designed to keep the generated records valid even under the noise of DP training. SAGE serializes each record as a JSON object inside the chat template of an instruction-tuned SLM, fine-tunes it with low-rank adapters (LoRA), optionally with DP-SGD under a Renyi accountant, and generates data with a schema-aware rejection loop that discards every invalid sample, so that the released table conforms to the typed schema by construction. An automatic validation module scores fidelity, privacy, and utility, including a membership inference attack. We run SAGE on eight SLMs and one large language model (LLM) as a control, four public benchmarks, and four DP levels plus a run without DP (180 configurations), and compare it with two baselines, CTGAN and GReaT. On average 99.1% of generated samples are accepted (schema-valid and not a repeat), and 98.7% at epsilon=1. On the released table, the membership inference attack stays close to random guessing (AUC 0.48 to 0.51), with and without DP. A loss attack with access to the model (a reference outside the release setting) falls from 0.518 without DP to 0.497-0.501 with DP (lower at epsilon=1 in 35 of 36 model-dataset pairs), a trend that the attack on the table does not show. Downstream utility reaches 96.7% of the real-data score without DP and 85.8% at epsilon=1; without DP it is above that of CTGAN on all four benchmarks and above that of GReaT on two. The 20 billion parameter LLM with reasoning does not outperform the SLMs, which run without reasoning.",
+      "pdf_url": "https://arxiv.org/pdf/2612.48084v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.48084v1",
+      "published": "2026-12-30T09:27:15Z",
+      "updated": "2026-12-30T09:27:15Z",
+      "categories": [
+        "cs.CR",
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "xSleep-RAG: Retrieval-Augmented Generation for Explainable Sleep Foundation Models",
+      "authors": [
+        "Young-Seok Kweon",
+        "Gi-Hwan Shin"
+      ],
+      "abstract": "Sleep is essential to human health. Recent sleep foundation models use overnight polysomnography (PSG) to predict a range of diseases and have shown strong predictive performance. Even with strong performance across a cohort, individual risk scores can be difficult to interpret and trust without clinical context and supporting evidence. To provide this context, we propose xSleep-RAG, a retrieval-augmented generation framework that connects disease scores from a pretrained sleep foundation model with relevant clinical literature. The model uses a PSG recording and the subject's age and sex to produce a separate score for each disease. When a user asks about the six-year risk of a particular disease, xSleep-RAG extracts the disease name and uses embedding-based retrieval and reranking to identify the corresponding model output. It then selects the corresponding score, searches PubMed for studies on sleep and the requested disease, and ranks the retrieved articles by relevance. A language model uses the selected score and retrieved abstracts to produce a qualitative risk statement and a separate clinical explanation with citations. On the Sleep Heart Health Study dataset, disease extraction achieved 98.92% accuracy and medical entity linking achieved 100% accuracy among correctly extracted queries. Using the five highest-ranked articles, xSleep-RAG achieved 79.40% citation recall, 60.92% citation precision, and 68.94% citation F1. xSleep-RAG thus adds clinical context to sleep-based disease predictions through explanations that cite the supporting literature.",
+      "pdf_url": "https://arxiv.org/pdf/2612.47513v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.47513v1",
+      "published": "2026-12-30T00:29:52Z",
+      "updated": "2026-12-30T00:29:52Z",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    {
+      "title": "Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models",
+      "authors": [
+        "Yu Geng",
+        "Li Liu",
+        "William K. Cheung"
+      ],
+      "abstract": "Adverse drug events (ADEs) pose a significant challenge to patient safety and call for advanced methods to identify and extract them from clinical notes. We investigate two innovative approaches to improving ADE extraction. The first uses biomedical knowledge graphs to guide model training through embedding space mapping. The second uses GPT to augment the training data and thereby distill knowledge from a large language model (LLM). Extensive experiments on the 2018 n2c2 dataset demonstrate that both approaches improve ADE detection while maintaining or improving model efficiency. Our findings suggest that integrating external knowledge and using LLMs for data augmentation can significantly improve both the accuracy and the memory efficiency of ADE extraction.",
+      "pdf_url": "https://arxiv.org/pdf/2612.47103v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.47103v1",
+      "published": "2026-12-29T18:18:09Z",
+      "updated": "2026-12-29T18:18:09Z",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    {
+      "title": "An Audited LLM Framework and Synthetic Text Dataset for Structuring Rectal Cancer MRI Narratives",
+      "authors": [
+        "Maria Batrakova",
+        "Ana Miguel Sim\u00f5es",
+        "Jo\u00e3o Abrantes",
+        "Pedro Gouveia",
+        "Jo\u00e3o Santinha"
+      ],
+      "abstract": "Objective: To develop an auditable framework and paired synthetic dataset for evaluating the conversion of rectal cancer MRI staging narratives into structured reports. Materials and Methods: A template based on European Society of Gastrointestinal and Abdominal Radiology recommendations, reviewed by a senior radiology resident, guided rule-based generation of structured records, of which 1,000 were selected by stratified sampling. To simulate reporting variation, the records incorporate conditional missing values, implicit nulls and unit conversions from cm to mm. Narratives were generated with GPT-4.1 and audited with DeepSeek-R1-0528, which rewrote those with major mismatches (n=14). Human review covered the generation rules and 20 structured-narrative pairs. Six model configurations (one proprietary, five open-weight) were scored on extracting the structured fields from a pre-release version of the corpus. Results: The released CSV file pairs 1,000 narratives with 25 structured target fields; code and metadata are open. Mean F1 ranged from 0.68 to 0.91 across the 24 categorical and numeric fields and from 0.70 to 0.91 across the mandatory subset, and cosine similarity for the single free-text field from 0.85 to 0.92; Phi-4, BioMistral-7B-DARE and Llama-3.3-70B-Instruct performed within 0.03 F1 of the proprietary baseline. Discussion: The corpus targets post-interpretation structuring of the radiologist's documented narrative and contains text only. Agreement with generated labels does not establish accuracy on real clinical narratives. Conclusion: The framework and corpus provide an openly available synthetic resource for stress-testing narrative-to-schema extraction, pending validation on real reports.",
+      "pdf_url": "https://arxiv.org/pdf/2612.46971v2",
+      "arxiv_url": "https://arxiv.org/abs/2612.46971v2",
+      "published": "2026-12-29T17:11:26Z",
+      "updated": "2026-12-30T22:41:55Z",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    {
+      "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+      "authors": [
+        "Shiyao Xie",
+        "Ao Jiao",
+        "Zhengli Xu",
+        "Lijuan Hu",
+        "Anran Jia",
+        "Shuai Zhen",
+        "Chunxiao Guo",
+        "Qianrui Fan",
+        "Sangyu Li",
+        "Lihong Liu",
+        "Jian Du",
+        "Xiangyu Zhao"
+      ],
+      "abstract": "Objective: To evaluate how large language models translate clinical knowledge into case-specific assessments and management recommendations, and whether executable guideline support improves this knowledge-to-action fidelity. Methods: We developed AMLbench, a 165-question guideline-grounded benchmark, and Guideline2Action, an executable guideline tool separating clinical findings, decision rules and actions. Seven large language models were studied under five workflows, including retrieval-augmented generation (RAG) and two Guideline2Action-augmented conditions. Claim-level scoring separated knowledge, clinical assessment, management and safety; stage-wise analyses compared model-derived and expert-annotated inputs, graph outputs and final responses. Results: Across 106 reasoning cases, Guideline2Action-augmented generation achieved 70.6% claim coverage versus 50.2% for unaugmented generation and 60.6% for RAG. Guideline2Action-augmented verification reached 67.7% versus 50.5% with self-verification. Management claims had the lowest coverage (routine cases: 64.2%; complex cases: 38.9%). With expert-annotated inputs, 89.8% of reference claims were covered; model-derived inputs achieved 72.3% criterion-level consistency, and some reference-consistent graph outputs were omitted from final answers. Discussion: Knowledge, assessment and management claims revealed three connected demands in clinical reasoning. Executable guideline support increased coverage across all claim types, while stage-wise analysis revealed different failure modes at the patient-interpretation and tool-integration interfaces. Conclusion: Reliable translation from clinical knowledge to management recommendations requires attention to both tool execution and downstream use of its outputs. These findings warrant evaluation in independent clinical settings.",
+      "pdf_url": "https://arxiv.org/pdf/2612.47207v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.47207v1",
+      "published": "2026-12-29T15:20:34Z",
+      "updated": "2026-12-29T15:20:34Z",
       "categories": [
         "cs.AI",
-        "cs.LG",
-        "cs.MA"
+        "cs.CL"
+      ]
+    },
+    {
+      "title": "Large language models reflect clinical relatedness and social stigma, not patient-perceived illness control",
+      "authors": [
+        "Sangzin Ahn"
+      ],
+      "abstract": "Medical sociology distinguishes clinical pathology (disease), social judgment (sickness), and first-person experience (illness). Large language models (LLMs) can be prompted for these perspectives, yet whether role prompting captures social stigma or patient experience remains unclear. Ten LLMs chose which of two conditions was closer to a reference condition, with five text encoders as unprompted embedding baselines. Choices were compared with clinical relatedness, stigma (44 conditions), and patient Brief Illness Perception Questionnaire scores (47 conditions). For stigma and patient perceptions, LLM choices under clinician, public, and patient prompts were mapped into similarity spaces. Follow-up analyses added single-dimension prompts and direct ratings. Against 50% chance, LLM agreement was 73.4% to 76.8% for clinical relatedness, 60.9% to 73.0% for stigma (public prompt), and 52.6% to 57.0% for patient perceptions (patient prompt). Encoders showed a similar gradient (down to 52.5% to 55.8%), and every patient-perception 95% confidence interval included 50%. Public prompts raised stigma alignment over clinician prompts in half the LLMs ($R^2$ 0.608 to 0.683) and separated remitted from active states in most ($p < 0.05$). No patient prompt predicted personal or treatment control (single-dimension agreement 49.7% to 50.8%). Direct ratings tracked expected duration ($\u03c1$ 0.723 to 0.756) and symptom identity (0.605 to 0.671), whereas personal and treatment control correlations adjusted for consequences, symptoms, and duration were non-significant (0.098 to 0.219). Public prompts can steer LLMs toward societal stigma, whereas patient prompts do not capture how much control patients report. Patient role prompts should not replace patient-reported data.",
+      "pdf_url": "https://arxiv.org/pdf/2612.46770v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.46770v1",
+      "published": "2026-12-29T15:09:42Z",
+      "updated": "2026-12-29T15:09:42Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "Guideline-Grounded Neuro-Symbolic Inference for Explainable Endometrial Cancer Staging",
+      "authors": [
+        "Rushitha Santhoshi Mamidala",
+        "Adrian Kohut",
+        "John Michael Templeton",
+        "Ankur Mali"
+      ],
+      "abstract": "The 2023 revision of the FIGO staging system for endometrial cancer integrates molecular classification with anatomical and histopathological criteria. Because revised stages cannot be derived from earlier stages by a fixed mapping, existing cohorts must be restaged case by case, and automated restaging is clinically useful only if accurate, adaptable to guideline revisions, and verifiable by clinicians. We present EndoRetoMaton(ERM), to our knowledge the first neuro-symbolic approach to endometrial cancer staging, within a pipeline that assigns FIGO 2023 stages to unstructured pathology reports. A vLM transcribes scanned reports and a locally deployed LLM extracts the staging-relevant findings and classifies the extent of disease, which determines the guideline prompt and the knowledge base(KB). ERM assigns stage by coupling the LLM with a retrieval automaton constructed over a KB of FIGO 2023 staging cases and interpolates the retrieved next-token distribution with that of the LLM at every decoding step. Staging knowledge is held outside the model parameters, where it can be revised without retraining and each token traced to its supporting KB entries. We show analytically that interpolation is a bounded and selective correction of the LLM: with interpolation weight \u03bb, retrieval can change a decoding decision only if the margin of the LLM is below \u03bb/(1 - \u03bb), and when the retrieved entries encode valid stages, it does not increase the probability of a label outside the guideline. On 95 held-out TCGA reports annotated by gynecologic oncologists, the full system attains a substage accuracy of 92.63%, versus 56.84% without guidelines and 90.53% with guidelines but no retrieval. Error analysis traces residual errors to hierarchical staging criteria, weak stage boundaries, missing findings in legacy reports, and reference-label variability.",
+      "pdf_url": "https://arxiv.org/pdf/2612.45919v2",
+      "arxiv_url": "https://arxiv.org/abs/2612.45919v2",
+      "published": "2026-12-29T04:35:26Z",
+      "updated": "2026-12-30T17:53:55Z",
+      "categories": [
+        "cs.AI"
       ]
     }
   ]
